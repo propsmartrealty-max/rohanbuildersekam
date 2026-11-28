@@ -215,11 +215,11 @@
       "openingHours": "Mo-Su 09:30-19:00",
       "currenciesAccepted": "INR",
       "paymentAccepted": "Cheque, Demand Draft, RTGS, NEFT, Home Loan",
-      "numberOfBedrooms": [
-        2,
-        3,
-        4
-      ],
+      "numberOfBedrooms": {
+        "@type": "QuantitativeValue",
+        "minValue": 2,
+        "maxValue": 4
+      },
       "developer": {
         "@id": "https://rohanbuildersekam.com/#developer"
       },
@@ -543,9 +543,9 @@
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "INR",
-        "lowPrice": "14500000",
-        "highPrice": "31000000",
-        "offerCount": "120",
+        "lowPrice": 14500000,
+        "highPrice": 31000000,
+        "offerCount": 120,
         "priceValidUntil": "2026-12-31"
       }
     },
