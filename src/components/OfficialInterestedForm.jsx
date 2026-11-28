@@ -35,9 +35,6 @@ export default function OfficialInterestedForm() {
 
   return (
     <section id="interested" className="py-16 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-80 h-80 bg-[#E8D5C4] -top-10 -left-10 animate-blob" />
-      <div className="glass-orb w-72 h-72 bg-[#C8DECE] -bottom-10 -right-10 animate-blob [animation-delay:4s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="glass-panel-glow rounded-3xl p-6 sm:p-10 border border-white/90 shadow-xl shadow-stone-900/5">

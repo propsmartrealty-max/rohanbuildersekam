@@ -105,13 +105,13 @@ export const OFFICIAL_PROJECT_DETAILS = {
   ]
 };
 
-// Official Scraped Floor Plans
+// Official Floor Plans & 2026 Starting Consideration Schedule
 export const OFFICIAL_FLOOR_PLANS = [
   {
     id: "2bhk-typical",
     type: "Typical 2 BHK",
-    carpetArea: "869 - 987 sq.ft",
-    priceStarting: "₹ 1.28 Cr*",
+    carpetArea: "850 - 950 sq.ft",
+    priceStarting: "₹ 1.45 Cr*",
     description: "Perfect cross-ventilation with spacious river deck and separate utility terrace.",
     image: "/images/optimized/plan-2bhk.webp",
     specs: [
@@ -125,8 +125,8 @@ export const OFFICIAL_FLOOR_PLANS = [
   {
     id: "3bhk-type1",
     type: "Typical 3 BHK - 1",
-    carpetArea: "1,046 - 1,180 sq.ft",
-    priceStarting: "₹ 1.62 Cr*",
+    carpetArea: "1,150 - 1,280 sq.ft",
+    priceStarting: "₹ 1.95 Cr*",
     description: "Flow-through circulation with dual balconies and walk-in wardrobe niche in master suite.",
     image: "/images/optimized/plan-3bhk-1.webp",
     specs: [
@@ -140,8 +140,8 @@ export const OFFICIAL_FLOOR_PLANS = [
   {
     id: "3bhk-type2",
     type: "Typical 3 BHK - 2",
-    carpetArea: "1,220 - 1,410 sq.ft",
-    priceStarting: "₹ 1.78 Cr*",
+    carpetArea: "1,320 - 1,450 sq.ft",
+    priceStarting: "₹ 2.15 Cr*",
     description: "Expansive 26-foot living salon opening to uninterrupted riverbend views.",
     image: "/images/optimized/plan-3bhk-2.webp",
     specs: [
@@ -155,8 +155,8 @@ export const OFFICIAL_FLOOR_PLANS = [
   {
     id: "3bhk-type3",
     type: "Typical 3 BHK - 3",
-    carpetArea: "1,350 - 1,440 sq.ft",
-    priceStarting: "₹ 1.89 Cr*",
+    carpetArea: "1,380 - 1,480 sq.ft",
+    priceStarting: "₹ 2.25 Cr*",
     description: "Three-side open corner residences ensuring maximum natural illumination and privacy.",
     image: "/images/optimized/plan-3bhk-2.webp",
     specs: [
@@ -169,10 +169,10 @@ export const OFFICIAL_FLOOR_PLANS = [
   },
   {
     id: "4bhk-type1",
-    type: "Typical 4 BHK - 1",
-    carpetArea: "1,840 - 1,980 sq.ft",
-    priceStarting: "₹ 2.65 Cr*",
-    description: "Palatial multi-generational suite with maid's room, staff entry, and dual living decks.",
+    type: "Typical 4 BHK Sky Suite",
+    carpetArea: "1,950 - 2,150 sq.ft",
+    priceStarting: "₹ 2.75 Cr*",
+    description: "Palatial multi-generational sky residence with double-height living area and dual decks.",
     image: "/images/optimized/plan-4bhk.webp",
     specs: [
       { room: "Formal Living & Dining", dimension: "31'6\" × 15'0\"" },
@@ -180,22 +180,22 @@ export const OFFICIAL_FLOOR_PLANS = [
       { room: "Suite 2", dimension: "15'0\" × 12'0\"" },
       { room: "Suite 3", dimension: "13'6\" × 12'0\"" },
       { room: "Suite 4 / Den", dimension: "13'0\" × 11'6\"" },
-      { room: "Maid's Quarters + Bath", dimension: "8'0\" × 7'0\"" }
+      { room: "Utility & Balcony Deck", dimension: "12'0\" × 6'6\"" }
     ]
   },
   {
     id: "4bhk-type2",
-    type: "Typical 4 BHK - 2",
-    carpetArea: "2,050 - 2,158 sq.ft",
-    priceStarting: "₹ 2.92 Cr*",
-    description: "Only 2 residences per floor with wrap-around cantilevered river viewing deck.",
+    type: "4.5 BHK Presidential Suite",
+    carpetArea: "2,158 - 2,300 sq.ft",
+    priceStarting: "₹ 3.10 Cr*",
+    description: "Flagship riverfront residence with separate staff quarters, private foyer, and wrap-around cantilevered viewing deck.",
     image: "/images/optimized/plan-4bhk-2.webp",
     specs: [
       { room: "Grand Salon & Banquet", dimension: "34'0\" × 16'0\"" },
       { room: "Master Spa Bedroom", dimension: "19'6\" × 14'0\"" },
       { room: "VIP Guest Suite", dimension: "16'0\" × 12'6\"" },
-      { room: "Bedroom 3", dimension: "14'0\" × 12'0\"" },
-      { room: "Bedroom 4", dimension: "13'6\" × 12'0\"" },
+      { room: "Bedroom 3 & 4", dimension: "14'0\" × 12'0\"" },
+      { room: "Maid's Quarters + Staff Entry", dimension: "8'0\" × 7'0\"" },
       { room: "Wrap-Around River Deck", dimension: "26'0\" × 7'6\"" }
     ]
   }
@@ -268,33 +268,45 @@ export const OFFICIAL_GALLERY_IMAGES = [
 export const OFFICIAL_VIDEOS = [
   {
     title: "Location Highlights",
+    duration: "2:15",
     thumb: "/images/optimized/videos/location-highlights.webp",
-    embedUrl: "https://www.youtube.com/embed/5Z1m4PUAnhM"
+    embedUrl: "https://www.youtube.com/embed/5Z1m4PUAnhM",
+    watchUrl: "https://www.youtube.com/watch?v=5Z1m4PUAnhM"
   },
   {
     title: "Panoramic Floor View",
+    duration: "1:45",
     thumb: "/images/optimized/videos/panoramic-floor.webp",
-    embedUrl: "https://www.youtube.com/embed/3HVmzbfTTf0"
+    embedUrl: "https://www.youtube.com/embed/3HVmzbfTTf0",
+    watchUrl: "https://www.youtube.com/watch?v=3HVmzbfTTf0"
   },
   {
     title: "Design Concept",
+    duration: "2:30",
     thumb: "/images/optimized/videos/design-concept.webp",
-    embedUrl: "https://www.youtube.com/embed/TMtQ0Jlb5kQ"
+    embedUrl: "https://www.youtube.com/embed/TMtQ0Jlb5kQ",
+    watchUrl: "https://www.youtube.com/watch?v=TMtQ0Jlb5kQ"
   },
   {
     title: "Landscape Concept",
+    duration: "2:05",
     thumb: "/images/optimized/videos/landscape-concept.webp",
-    embedUrl: "https://www.youtube.com/embed/7b6zdXHmHJo"
+    embedUrl: "https://www.youtube.com/embed/7b6zdXHmHJo",
+    watchUrl: "https://www.youtube.com/watch?v=7b6zdXHmHJo"
   },
   {
     title: "Architectural Walkthrough",
+    duration: "2:50",
     thumb: "/images/optimized/videos/architectural-walkthrough.webp",
-    embedUrl: "https://www.youtube.com/embed/XYEwRvZYwpM"
+    embedUrl: "https://www.youtube.com/embed/XYEwRvZYwpM",
+    watchUrl: "https://www.youtube.com/watch?v=XYEwRvZYwpM"
   },
   {
     title: "Project Walkthrough",
+    duration: "3:40",
     thumb: "/images/optimized/videos/project-walkthrough.webp",
-    embedUrl: "https://www.youtube.com/embed/UdA6Qm7GVsI"
+    embedUrl: "https://www.youtube.com/embed/UdA6Qm7GVsI",
+    watchUrl: "https://www.youtube.com/watch?v=UdA6Qm7GVsI"
   }
 ];
 
@@ -336,48 +348,52 @@ export const OFFICIAL_LOCATION = {
   ]
 };
 
-// Complete Scraped Official FAQs (8 categories, 55 questions)
+// Complete Official & Editorial FAQs (aligned 1:1 with homepage JSON-LD + micro-categories)
 export const OFFICIAL_FAQS_COMPLETE = {
   "Project Overview": [
     {
-      q: "Is the project RERA compliant?",
-      a: "Yes, Rohan Ekam is RERA registered. The MahaRERA Registration Number is P52100052298 (Phase 1) and PR1261012502532 (Phase 2) and all information can be accessed on the MahaRERA portal."
+      q: "What is Rohan Ekam Balewadi and who is the developer?",
+      a: "Rohan Ekam is a 13-acre Mula riverfront luxury residential development in Balewadi, Pune (PMC limits) by CRISIL DA2+ rated Rohan Builders (India) Pvt. Ltd. and architect Ar. Sanjay Mohe (Mindspace Architects), featuring India's first Ground Floor in the Sky at Level 14."
     },
     {
-      q: "What configurations, carpet areas, and prices are offered at Rohan Ekam?",
-      a: "Rohan Ekam features spacious 2 BHK luxury flats (850-920 sq.ft. carpet) starting from ₹1.45 Cr*, 3 BHK residences (1,180-1,450 sq.ft. carpet) starting from ₹1.95 Cr*, and 4 BHK Sky Suite Duplexes (1,850-2,200 sq.ft. carpet) starting from ₹2.75 Cr*. All apartments feature Rohan's PLUS homes design ensuring 0% corridor wastage."
+      q: "Is Rohan Ekam MahaRERA compliant?",
+      a: "Yes. Rohan Ekam is registered under Maharashtra RERA: Phase 1 P52100052298 and Phase 2 PR1261012502532, verifiable directly on maharera.mahaonline.gov.in alongside approved SEIAA Environmental Clearance."
     },
     {
-      q: "How does Rohan Ekam benchmark against other luxury residential projects in Baner and Balewadi?",
-      a: "Unlike land-constrained standalone towers or crowded 100-acre mega-townships in Mahalunge, Rohan Ekam is spread across 13 pristine riverfront acres along the Mula River with 9 boutique towers, a 1.2 km boardwalk, and India's first Level 14 Ground Floor in the Sky designed by Ar. Sanjay Mohe."
+      q: "What are the configurations, carpet areas, and starting prices at Rohan Ekam?",
+      a: "Rohan Ekam offers Typical 2 BHK (850–950 sq.ft.) from ₹1.45 Cr*, 3 BHK Type 1 (1,150–1,280 sq.ft.) from ₹1.95 Cr*, 3 BHK Type 2/3 (1,320–1,480 sq.ft.) from ₹2.15 Cr*–₹2.25 Cr*, 4 BHK Sky Suites (1,950–2,150 sq.ft.) from ₹2.75 Cr*, and 4.5 BHK Suites with staff quarters (2,158–2,300 sq.ft.) from ₹3.10 Cr*."
+    },
+    {
+      q: "What is the possession date for Rohan Ekam Balewadi?",
+      a: "As per the sanctioned MahaRERA schedule, Phase 1 (P52100052298) targets handover from December 2027 onwards with project completion scheduled through December 2028."
+    },
+    {
+      q: "What are the honest pros and key considerations before buying at Rohan Ekam?",
+      a: "Key strengths include contiguous 13-acre Mula riverfront land inside Pune Municipal Corporation (PMC) limits, zero-corridor-waste PLUS layouts, Level 14 Sky Ground, and Rohan Builders' 30+ year delivery record. Key buyer considerations include ~1,200 total community units (larger high-rise township format rather than a small standalone building), ₹1.45 Cr+ entry pricing compared to peripheral Mahalunge/Hinjawadi launches, and peak-hour junction congestion along Balewadi–Wakad NH-48."
+    },
+    {
+      q: "How far is Rohan Ekam from Balewadi High Street, Pune Metro Line 3, and Hinjawadi IT Park?",
+      a: "Rohan Ekam sits behind Balewadi High Street (~5 mins / 1.2 km), 4 mins (1.5 km) from the upcoming Balewadi Metro Station (Pune Metro Line 3), and 12–15 mins (6.8 km) from Hinjawadi Phase 1 IT Park via the riverfront bypass."
+    },
+    {
+      q: "What are the stamp duty, GST, and registration charges at Rohan Ekam Pune?",
+      a: "In Pune (PMC limits), buyers pay 6% Maharashtra stamp duty (5% with the 1% female homebuyer concession), statutory capped registration fee of ₹30,000, and 5% GST on under-construction luxury residences."
+    },
+    {
+      q: "What is unique about the Level 14 Ground Floor in the Sky and Rohan PLUS Homes?",
+      a: "Ar. Sanjay Mohe's Level 14 Sky Ground links towers 150 ft above ground via landscaped sky bridges, co-working spaces, yoga decks, and river viewing pavilions, while Rohan PLUS engineering guarantees wind-tunnel cross-ventilation, abundant daylight, privacy, and zero corridor wastage."
+    },
+    {
+      q: "What rental yield, appreciation, and approved banks support Rohan Ekam?",
+      a: "Balewadi averages 3.5%–4.2% gross rental yield and 8.5%–11.2% historical CAGR driven by Hinjawadi IT and Balewadi High Street professionals. Home loans are pre-approved by SBI, HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank, and Tata Capital."
+    },
+    {
+      q: "How do I schedule a site visit or contact the Rohan Ekam advisory desk?",
+      a: "Book a sample flat & site tour on https://rohanbuildersekam.com/ or connect with authorized MahaRERA channel partner Propsmart Realty (A031262401295) via WhatsApp at +91 774409295 or email propsmartrealty@gmail.com."
     },
     {
       q: "Is the project under PMC or PMRDA?",
-      a: "Rohan Ekam comes into the limits of the Pune Municipal Corporation (PMC)."
-    },
-    {
-      q: "What is the possession date for Rohan Ekam?",
-      a: "As per RERA, the possession date for Rohan Ekam Phase 1 is December 2027."
-    },
-    {
-      q: "Is there any ongoing litigation or legal disputes associated with the project?",
-      a: "The project has received approval and a go ahead to proceed from a solicitor firm."
-    },
-    {
-      q: "When will we get the completion certificate?",
-      a: "Typically, the completion certificate is issued by the relevant local authority after the construction is finished and has undergone the necessary inspections and approvals."
-    },
-    {
-      q: "When is the agreement process expected to commence for the project?",
-      a: "The agreement process will commence after the token collection phase. Once the token collection is completed, the allocation and agreement process will follow."
-    },
-    {
-      q: "Is this possession date guaranteed?",
-      a: "We are committed to deadlines. Because we were originally contractors, we pride ourselves on timely delivery considering the stakes are high for the client if delivery is delayed. We are also sticklers for safety, ensuring that each project is planned, managed and executed in conformance to the best industry standards."
-    },
-    {
-      q: "What is the likelihood of Rohan Builders completing the project ‘Rohan Ekam’ on time?",
-      a: "Rohan Builders has a strong track record of timely project completion, backed by its CRISIL DA2+ rating for consistent quality and delivery. With over three decades of experience and a dedicated in-house engineering team, Rohan Ekam is progressing as per planned timelines."
+      a: "Rohan Ekam lies inside Pune Municipal Corporation (PMC) limits with municipal water supply and developed urban DP roads."
     }
   ],
   "Location & Connectivity": [

@@ -18,8 +18,6 @@ export default function OfficialTilesBar({ onOpenMasterPlan, onOpenBuyingGuide }
   return (
     <section className="relative z-20 py-4 px-4 sm:px-6 lg:px-8 overflow-hidden bg-[#F5F2EB]/90 backdrop-blur-xl border-y border-stone-300/80 shadow-xs">
       {/* Ambient drifting glass orbs in background */}
-      <div className="glass-orb w-64 h-32 bg-[#E8D5C4]/60 -top-10 left-1/4 animate-blob" />
-      <div className="glass-orb w-64 h-32 bg-[#C8DECE]/50 -bottom-10 right-1/4 animate-blob [animation-delay:3s]" />
 
       <div className="max-w-7xl mx-auto relative z-10">
         <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3">

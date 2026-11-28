@@ -82,9 +82,6 @@ export default function PlusPhilosophySimulator() {
 
   return (
     <section id="plus-philosophy" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#E8D5C4] -top-20 -left-20 animate-blob" />
-      <div className="glass-orb w-[400px] h-[400px] bg-[#C8DECE] -bottom-20 -right-20 animate-blob [animation-delay:4s]" />
 
       <div className="absolute inset-0 arch-dots-pattern opacity-30 pointer-events-none" />
 
@@ -107,27 +104,20 @@ export default function PlusPhilosophySimulator() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl mx-auto mb-10">
           {pillars.map((pillar) => {
             const isSelected = activePillar === pillar.id;
-            const Icon = 
-              pillar.id === 'ventilation' ? Wind :
-              pillar.id === 'light' ? Sun :
-              pillar.id === 'privacy' ? EyeOff : Maximize;
 
             return (
               <button
                 key={pillar.id}
                 onClick={() => setActivePillar(pillar.id)}
                 aria-label={`Select ${pillar.name} architecture pillar`}
-                className={`p-4 rounded-2xl border text-left transition-all duration-300 shadow-sm glass-card-hover glass-shimmer min-h-[44px] ${
+                className={`p-4 rounded-2xl border text-left transition-all duration-300 shadow-sm min-h-[44px] ${
                   isSelected
-                    ? 'glass-panel-glow border-stone-900 ring-2 ring-stone-900/10 scale-102'
+                    ? 'glass-panel-glow border-stone-900 ring-2 ring-stone-900/10'
                     : 'glass-panel border-white/80 hover:border-stone-400'
                 }`}
               >
-                <div className="flex items-center justify-between mb-2">
-                  <span className={`text-2xl font-serif font-black ${isSelected ? 'text-amber-800' : 'text-stone-600'}`}>
-                    {pillar.letter}
-                  </span>
-                  <Icon className={`w-5 h-5 ${isSelected ? 'text-stone-900 animate-bounce' : 'text-stone-600'}`} />
+                <div className={`text-2xl font-serif font-black mb-1 ${isSelected ? 'text-amber-800' : 'text-stone-600'}`}>
+                  {pillar.letter}
                 </div>
                 <div className={`text-sm font-bold ${isSelected ? 'text-stone-900' : 'text-stone-700'}`}>
                   {pillar.name}
@@ -161,7 +151,7 @@ export default function PlusPhilosophySimulator() {
               <div className="my-6 flex-1 flex flex-col items-center justify-center">
                 <div className="relative w-full max-w-md h-52 border-2 border-dashed border-stone-300 rounded-xl bg-[#FAF8F5] p-4 flex flex-col justify-between overflow-hidden">
                   <div className="absolute inset-0 flex flex-col justify-around pointer-events-none opacity-60">
-                    {[1, 2, 3, 4, 5].map((line) => (
+                    {[1, 2, 3].map((line) => (
                       <div
                         key={line}
                         className="h-1 bg-gradient-to-r from-transparent via-cyan-600 to-transparent rounded-full animate-flowWind"

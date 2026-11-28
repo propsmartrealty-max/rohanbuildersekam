@@ -15,13 +15,10 @@ export default function AmenitiesShowcase({ onOpenVipModal }) {
     return matchesCategory && matchesSearch;
   });
   const isCollapsed = activeCategory === 'All' && searchQuery === '' && !showAllAmenities;
-  const visibleAmenities = isCollapsed ? filteredAmenities.slice(0, 12) : filteredAmenities;
+  const visibleAmenities = isCollapsed ? filteredAmenities.slice(0, 6) : filteredAmenities;
 
   return (
     <section id="amenities" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#E8D5C4] -top-20 left-10 animate-blob" />
-      <div className="glass-orb w-[420px] h-[420px] bg-[#C8DECE] -bottom-20 right-10 animate-blob [animation-delay:4s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
@@ -113,14 +110,14 @@ export default function AmenitiesShowcase({ onOpenVipModal }) {
           ))}
         </div>
 
-        {activeCategory === 'All' && searchQuery === '' && filteredAmenities.length > 12 && (
+        {activeCategory === 'All' && searchQuery === '' && filteredAmenities.length > 6 && (
           <div className="text-center mt-8">
             <button
               onClick={() => setShowAllAmenities(!showAllAmenities)}
               aria-label={showAllAmenities ? 'Show fewer project amenities' : `View all ${filteredAmenities.length} project amenities`}
               className="px-6 py-3 rounded-full bg-stone-900 hover:bg-stone-800 text-white text-xs font-bold uppercase tracking-wider transition-all duration-300 shadow-md min-h-[44px]"
             >
-              {showAllAmenities ? 'Show Featured 12 Amenities' : `Explore All ${filteredAmenities.length} Amenities`}
+              {showAllAmenities ? 'Show Featured 6 Amenities' : `Explore All ${filteredAmenities.length} Amenities`}
             </button>
           </div>
         )}

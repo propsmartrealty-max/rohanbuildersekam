@@ -8,9 +8,6 @@ export default function OfficialBrochureStrip() {
 
   return (
     <section className="relative py-8 bg-[#F5F2EB] border-t border-b border-stone-300/80 overflow-hidden">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-64 h-24 bg-[#E8D5C4] top-0 right-1/4 animate-blob" />
-      <div className="glass-orb w-64 h-24 bg-[#C8DECE] bottom-0 left-1/4 animate-blob [animation-delay:3s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="glass-panel-glow rounded-3xl p-6 sm:p-7 border border-white/90 shadow-xl shadow-stone-900/5 flex flex-col sm:flex-row items-center justify-between gap-5 glass-shimmer">

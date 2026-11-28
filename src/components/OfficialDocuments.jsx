@@ -5,9 +5,6 @@ import { ShieldCheck, Download, FileText, ExternalLink, QrCode } from 'lucide-re
 export default function OfficialDocuments() {
   return (
     <section id="documents" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#E8D5C4] -top-24 left-1/3 animate-blob" />
-      <div className="glass-orb w-80 h-80 bg-[#C8DECE] -bottom-10 right-10 animate-blob [animation-delay:5s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}

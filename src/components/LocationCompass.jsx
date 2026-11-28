@@ -21,9 +21,6 @@ export default function LocationCompass() {
 
   return (
     <section id="location" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#E8D5C4] -top-20 -left-20 animate-blob" />
-      <div className="glass-orb w-[420px] h-[420px] bg-[#C8DECE] -bottom-20 -right-20 animate-blob [animation-delay:4s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
@@ -67,24 +64,20 @@ export default function LocationCompass() {
             </div>
 
             <div className="flex flex-wrap glass-panel p-1.5 rounded-2xl border border-white/90 gap-1.5 shadow-sm">
-              {categories.map((cat) => {
-                const Icon = cat.icon;
-                return (
+              {categories.map((cat) => (
                   <button
                     key={cat.key}
                     onClick={() => setActiveCategory(cat.key)}
                     aria-label={`Filter landmarks by category: ${cat.label}`}
-                    className={`px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all duration-300 flex items-center gap-1.5 min-h-[44px] ${
+                    className={`px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all duration-300 min-h-[44px] ${
                       activeCategory === cat.key
                         ? 'bg-stone-900 text-white shadow-md shadow-stone-900/10'
                         : 'text-stone-700 hover:text-stone-950 hover:bg-white/70'
                     }`}
                   >
-                    <Icon className="w-3.5 h-3.5" />
-                    <span>{cat.label}</span>
+                    {cat.label}
                   </button>
-                );
-              })}
+              ))}
             </div>
           </div>
         </div>
@@ -193,39 +186,24 @@ export default function LocationCompass() {
                 <span className="text-xs text-amber-800 font-mono font-semibold">Proximity from Rohan Ekam</span>
               </div>
 
-              <div className="space-y-2.5">
+              <ul className="space-y-2.5">
                 {currentList.map((item, idx) => (
-                  <div
+                  <li
                     key={idx}
-                    className="p-3.5 rounded-2xl glass-panel border border-white/90 hover:border-amber-700/40 transition-all flex items-center justify-between shadow-xs glass-card-hover glass-shimmer"
+                    className="p-3.5 rounded-2xl glass-panel border border-white/90 flex items-center justify-between gap-3 shadow-xs text-xs sm:text-sm font-semibold text-stone-900"
                   >
-                    <div className="flex items-center gap-3">
-                      <div className="p-2 rounded-xl bg-white/80 text-stone-900 border border-stone-200/80 shadow-xs">
-                        <MapPin className="w-4 h-4 text-amber-700" />
-                      </div>
-                      <span className="text-xs sm:text-sm font-semibold text-stone-900">
-                        {item.name}
-                      </span>
-                    </div>
-                    <span className="text-xs font-mono font-bold text-stone-900 glass-panel px-3 py-1 rounded-xl border border-stone-300">
-                      {item.time}
-                    </span>
-                  </div>
+                    <span>{item.name}</span>
+                    <span className="text-xs font-mono font-bold text-amber-800 whitespace-nowrap">{item.time}</span>
+                  </li>
                 ))}
-              </div>
+              </ul>
 
               {/* Transit Highway & Metro Connectivity Strip */}
-              <div className="mt-5 p-3.5 rounded-2xl bg-amber-900/5 border border-amber-900/10 text-xs text-stone-700 space-y-1">
-                <div className="font-semibold text-stone-900 flex items-center gap-1.5">
-                  <Sparkles className="w-3.5 h-3.5 text-amber-800" />
-                  <span>Key Arterial &amp; Transit Milestones</span>
-                </div>
-                <div className="grid grid-cols-2 gap-2 text-[11px] pt-1 text-stone-600">
-                  <div>• Mumbai-Pune Expressway: <strong>5 Mins</strong></div>
-                  <div>• Upcoming Metro Line 3: <strong>4 Mins</strong></div>
-                  <div>• Hinjawadi IT Park Phase 1: <strong>12 Mins</strong></div>
-                  <div>• Baner Main Road: <strong>7 Mins</strong></div>
-                </div>
+              <div className="mt-5 p-3.5 rounded-2xl bg-amber-900/5 border border-amber-900/10 text-xs text-stone-700">
+                <strong className="text-stone-900 block mb-1">Key Arterial &amp; Transit Milestones</strong>
+                <p className="text-[11px] text-stone-700 leading-relaxed">
+                  Mumbai-Pune Expressway: <strong>5 Mins</strong> • Pune Metro Line 3: <strong>4 Mins</strong> • Hinjawadi IT Park Phase 1: <strong>12 Mins</strong> • Baner Main Road: <strong>7 Mins</strong>
+                </p>
               </div>
             </div>
           </div>

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { OFFICIAL_FLOOR_PLANS } from '../data/projectData';
-import { Maximize2, Compass, Layers, Check, Sparkles, ArrowRight, Eye, X, Download } from 'lucide-react';
+import { Maximize2, Layers, Sparkles, ArrowRight, X } from 'lucide-react';
 
 export default function ResidencesFloorPlans({ onOpenVipModal }) {
   const [selectedPlanId, setSelectedPlanId] = useState(OFFICIAL_FLOOR_PLANS[0].id);
@@ -10,9 +10,6 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
 
   return (
     <section id="residences" className="py-20 relative overflow-hidden bg-[#F5F2EB]">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#E8D5C4] top-10 -right-20 animate-blob" />
-      <div className="glass-orb w-80 h-80 bg-[#C8DECE] -bottom-10 left-10 animate-blob [animation-delay:5s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
@@ -139,20 +136,11 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
                 ))}
               </div>
 
-              <div className="space-y-2.5 mt-5 text-xs text-stone-700">
-                <div className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-emerald-700" />
-                  <span>100% Cross-Ventilated (Wind-Tested)</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-emerald-700" />
-                  <span>Deep sun-shading overhang balconies</span>
-                </div>
-                <div className="flex items-center gap-2">
-                  <Check className="w-4 h-4 text-emerald-700" />
-                  <span>Zero direct sightlines to adjacent towers</span>
-                </div>
-              </div>
+              <ul className="space-y-2 mt-5 text-xs text-stone-700">
+                <li>✓ 100% Cross-Ventilated (Wind-Tested)</li>
+                <li>✓ Deep sun-shading overhang balconies</li>
+                <li>✓ Zero direct sightlines to adjacent towers</li>
+              </ul>
 
               <button
                 onClick={onOpenVipModal}
@@ -165,6 +153,44 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
               </button>
             </div>
           </div>
+        </div>
+
+        {/* Complete Visible All-Configurations & Price Matrix for Parity & Instant Scanning */}
+        <div className="mt-10 glass-panel-glow rounded-3xl p-5 sm:p-6 border border-white/90 shadow-lg overflow-x-auto">
+          <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h3 className="font-serif text-xl sm:text-2xl font-bold text-stone-900">
+              All Rohan Ekam Configurations, Carpet Areas &amp; Prices
+            </h3>
+            <span className="text-xs font-mono text-stone-700">MahaRERA P52100052298 &amp; PR1261012502532</span>
+          </div>
+          <table className="w-full text-left border-collapse text-xs sm:text-sm">
+            <thead>
+              <tr className="border-b border-stone-300 text-stone-800">
+                <th className="py-2.5 px-3 font-bold">Configuration</th>
+                <th className="py-2.5 px-3 font-bold">Carpet Area</th>
+                <th className="py-2.5 px-3 font-bold">Starting Price*</th>
+                <th className="py-2.5 px-3 font-bold">Inspect</th>
+              </tr>
+            </thead>
+            <tbody>
+              {OFFICIAL_FLOOR_PLANS.map((plan) => (
+                <tr key={plan.id} className="border-b border-stone-200/80 hover:bg-white/60">
+                  <td className="py-2.5 px-3 font-semibold text-stone-900">{plan.type}</td>
+                  <td className="py-2.5 px-3 text-stone-700 font-mono text-xs">{plan.carpetArea}</td>
+                  <td className="py-2.5 px-3 font-bold text-amber-800 font-mono">{plan.priceStarting}</td>
+                  <td className="py-2.5 px-3">
+                    <button
+                      type="button"
+                      onClick={() => setSelectedPlanId(plan.id)}
+                      className="text-xs font-semibold text-emerald-800 hover:underline py-2 px-2 min-h-[44px]"
+                    >
+                      View Plan
+                    </button>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
 
         {/* Blueprint Lightbox Modal in Frosted Glass */}

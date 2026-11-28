@@ -13,9 +13,6 @@ export default function OfficialGallerySection() {
 
   return (
     <section id="gallery" className="py-20 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#E8D5C4] -top-20 right-1/4 animate-blob" />
-      <div className="glass-orb w-80 h-80 bg-[#C8DECE] bottom-10 -left-20 animate-blob [animation-delay:6s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -121,6 +118,57 @@ export default function OfficialGallerySection() {
                     </button>
                   </div>
                 )}
+
+                {/* Always-Visible Video Walkthrough Cards matching homepage VideoObject schemas */}
+                <div className="mt-10 pt-8 border-t border-stone-300/70">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                    <h3 className="font-serif text-xl sm:text-2xl font-bold text-stone-900">
+                      Official Walkthrough Videos ({OFFICIAL_VIDEOS.length})
+                    </h3>
+                    <a
+                      href="/rohan-ekam-videos-sample-flat-updates"
+                      className="text-xs font-semibold text-emerald-800 hover:underline min-h-[44px] inline-flex items-center"
+                    >
+                      Open Sample Flat &amp; Video Hub &rarr;
+                    </a>
+                  </div>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+                    {OFFICIAL_VIDEOS.map((vid, vIdx) => (
+                      <div key={vIdx} className="glass-panel rounded-2xl overflow-hidden border border-white/90 shadow-xs flex flex-col">
+                        <button
+                          type="button"
+                          onClick={() => setActiveVideo(vid)}
+                          aria-label={`Play ${vid.title} video walkthrough`}
+                          className="relative aspect-[16/9] w-full bg-stone-900 overflow-hidden group cursor-pointer text-left"
+                        >
+                          <img
+                            src={vid.thumb}
+                            alt={`Rohan Ekam ${vid.title} walkthrough video preview`}
+                            width="640"
+                            height="360"
+                            loading="lazy"
+                            decoding="async"
+                            className="w-full h-full object-cover opacity-90 group-hover:scale-105 transition-transform duration-500"
+                          />
+                          <span className="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-stone-950/85 text-white text-[10px] font-mono">
+                            {vid.duration}
+                          </span>
+                        </button>
+                        <div className="p-3 flex items-center justify-between gap-2 text-xs">
+                          <span className="font-bold text-stone-900 truncate">{vid.title}</span>
+                          <a
+                            href={vid.watchUrl}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="text-amber-800 font-semibold hover:underline whitespace-nowrap py-1"
+                          >
+                            Watch &rarr;
+                          </a>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
               </div>
             )}
 

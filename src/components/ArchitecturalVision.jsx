@@ -8,9 +8,6 @@ export default function ArchitecturalVision() {
 
   return (
     <section id="vision" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-80 h-80 bg-[#E8D5C4] -top-16 -left-16 animate-blob" />
-      <div className="glass-orb w-96 h-96 bg-[#DDD4C4] -bottom-20 right-10 animate-blob [animation-delay:5s]" />
 
       <div className="absolute inset-0 arch-grid-pattern opacity-30 pointer-events-none" />
 

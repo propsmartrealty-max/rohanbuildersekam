@@ -109,9 +109,6 @@ export default function SkyGroundExplorer({ onOpenVipModal }) {
 
   return (
     <section id="sky-ground" className="py-20 relative overflow-hidden bg-[#F5F2EB]">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#C8DECE] -top-24 left-1/4 animate-blob" />
-      <div className="glass-orb w-80 h-80 bg-[#E8D5C4] bottom-10 -right-20 animate-blob [animation-delay:6s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
@@ -202,22 +199,13 @@ export default function SkyGroundExplorer({ onOpenVipModal }) {
                         onClick={() => setSelectedHotspot(fIdx)}
                         style={{ top: coords.top, left: coords.left }}
                         aria-label={`Select feature ${fIdx + 1}: ${feat.title}`}
-                        className={`pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] flex items-center justify-center transition-all duration-300 ${
-                          isSelected ? 'scale-125 z-30' : 'hover:scale-110'
+                        className={`pointer-events-auto absolute -translate-x-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] rounded-full flex items-center justify-center font-bold text-xs shadow-2xl transition-all ${
+                          isSelected
+                            ? 'bg-amber-400 text-stone-950 ring-4 ring-amber-400/40 scale-110 z-30'
+                            : 'glass-panel text-stone-900 hover:bg-stone-900 hover:text-white'
                         }`}
                       >
-                        <div className="relative">
-                          <span className={`absolute -inset-2 rounded-full opacity-75 animate-ping ${
-                            isSelected ? 'bg-amber-400' : 'bg-white'
-                          }`} />
-                          <div className={`w-9 h-9 rounded-full flex items-center justify-center font-bold text-xs shadow-2xl transition-all ${
-                            isSelected
-                              ? 'bg-amber-400 text-stone-950 ring-4 ring-amber-400/40 scale-110'
-                              : 'glass-panel text-stone-900 hover:bg-stone-900 hover:text-white'
-                          }`}>
-                            {fIdx + 1}
-                          </div>
-                        </div>
+                        {fIdx + 1}
                       </button>
                     );
                   })}

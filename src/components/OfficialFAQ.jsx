@@ -1,23 +1,24 @@
 import React, { useState } from 'react';
 import { OFFICIAL_FAQS_COMPLETE } from '../data/projectData';
-import { HelpCircle, ChevronDown, Plus, Minus } from 'lucide-react';
 
 export default function OfficialFAQ() {
   const categories = Object.keys(OFFICIAL_FAQS_COMPLETE);
   const [activeCategory, setActiveCategory] = useState(categories[0]);
   const [openQuestionIdx, setOpenQuestionIdx] = useState(0);
+  const [collapsedOverview, setCollapsedOverview] = useState({});
 
   const currentQuestions = OFFICIAL_FAQS_COMPLETE[activeCategory] || [];
 
   const toggleQuestion = (idx) => {
+    if (activeCategory === categories[0]) {
+      setCollapsedOverview((prev) => ({ ...prev, [idx]: !prev[idx] }));
+      return;
+    }
     setOpenQuestionIdx(openQuestionIdx === idx ? -1 : idx);
   };
 
   return (
     <section id="faq" className="py-20 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#E8D5C4] -top-20 right-10 animate-blob" />
-      <div className="glass-orb w-80 h-80 bg-[#C8DECE] -bottom-10 left-10 animate-blob [animation-delay:5s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
@@ -31,24 +32,21 @@ export default function OfficialFAQ() {
             {/* 8 Official Category Tabs in Frosted Glass */}
             <div className="flex flex-col gap-1.5">
               {categories.map((cat) => (
-                <button
-                  key={cat}
-                  onClick={() => {
-                    setActiveCategory(cat);
-                    setOpenQuestionIdx(0);
-                  }}
-                  aria-label={`Switch FAQ category to: ${cat}`}
-                  className={`px-3.5 py-3 rounded-2xl text-left text-xs font-semibold transition-all duration-300 flex items-center justify-between glass-card-hover min-h-[44px] ${
-                    activeCategory === cat
-                      ? 'bg-stone-900 text-white shadow-md shadow-stone-900/10'
-                      : 'glass-panel text-stone-700 hover:text-stone-950 hover:bg-white/80 border-white/80'
-                  }`}
-                >
-                  <span className="truncate pr-2">{cat}</span>
-                  <span className={`text-[10px] font-mono px-2 py-0.5 rounded-full ${activeCategory === cat ? 'bg-white/20 text-white' : 'glass-panel text-stone-600'}`}>
-                    {OFFICIAL_FAQS_COMPLETE[cat].length}
-                  </span>
-                </button>
+                    <button
+                      key={cat}
+                      onClick={() => {
+                        setActiveCategory(cat);
+                        setOpenQuestionIdx(0);
+                      }}
+                      aria-label={`Switch FAQ category to: ${cat}`}
+                      className={`px-3.5 py-2.5 rounded-2xl text-left text-xs font-semibold transition-all duration-300 flex items-center justify-between min-h-[44px] ${
+                        activeCategory === cat
+                          ? 'bg-stone-900 text-white shadow-md shadow-stone-900/10'
+                          : 'glass-panel text-stone-700 hover:text-stone-950 hover:bg-white/80 border-white/80'
+                      }`}
+                    >
+                      {cat} ({OFFICIAL_FAQS_COMPLETE[cat].length})
+                    </button>
               ))}
             </div>
           </div>
@@ -66,12 +64,12 @@ export default function OfficialFAQ() {
 
             <div className="space-y-3">
               {currentQuestions.map((item, idx) => {
-                const isOpen = openQuestionIdx === idx;
+                const isOpen = activeCategory === categories[0] ? !collapsedOverview[idx] : openQuestionIdx === idx;
 
                 return (
                   <div
                     key={idx}
-                    className="glass-panel rounded-2xl border border-white/90 overflow-hidden shadow-sm transition-all duration-300 glass-card-hover"
+                    className="glass-panel rounded-2xl border border-white/90 overflow-hidden shadow-sm transition-all duration-300"
                   >
                     <button
                       onClick={() => toggleQuestion(idx)}
@@ -79,16 +77,16 @@ export default function OfficialFAQ() {
                       aria-expanded={isOpen}
                       className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-4 hover:bg-white/70 transition-colors min-h-[44px]"
                     >
-                      <span className="text-xs sm:text-sm font-bold text-stone-900 leading-snug">
+                      <h3 className="text-xs sm:text-sm font-bold text-stone-900 leading-snug">
                         {item.q}
+                      </h3>
+                      <span aria-hidden="true" className="font-mono text-base font-bold text-stone-700 shrink-0 px-1">
+                        {isOpen ? '−' : '+'}
                       </span>
-                      <div className={`w-8 h-8 rounded-full flex items-center justify-center shrink-0 transition-all ${isOpen ? 'bg-stone-900 text-white shadow-md' : 'glass-panel text-stone-700'}`}>
-                        {isOpen ? <Minus className="w-3.5 h-3.5" /> : <Plus className="w-3.5 h-3.5" />}
-                      </div>
                     </button>
 
                     {isOpen && (
-                      <div className="px-5 pb-5 pt-2 text-xs sm:text-sm text-stone-700 leading-relaxed border-t border-stone-200/60 bg-white/50 backdrop-blur-md">
+                      <div className="px-5 pb-4 pt-2 text-xs sm:text-sm text-stone-700 leading-relaxed border-t border-stone-200/60 bg-white/50">
                         <p>{item.a}</p>
                       </div>
                     )}

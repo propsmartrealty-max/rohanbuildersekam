@@ -3,12 +3,13 @@ import { Calculator, IndianRupee, PieChart, Download, FileText, CheckCircle2, Sp
 
 export default function FinancialSuite({ onOpenVipModal }) {
   const PRESET_PLANS = [
-    { label: "Typical 2 BHK", cost: 12800000 },
-    { label: "Typical 3 BHK", cost: 16800000 },
-    { label: "Typical 4 BHK", cost: 26500000 },
+    { label: "Typical 2 BHK", cost: 14500000 },
+    { label: "Typical 3 BHK", cost: 19500000 },
+    { label: "4 BHK Sky Suite", cost: 27500000 },
+    { label: "4.5 BHK Suite", cost: 31000000 },
   ];
 
-  const [propertyCost, setPropertyCost] = useState(16800000); // 1.68 Cr
+  const [propertyCost, setPropertyCost] = useState(19500000); // ₹1.95 Cr
   const [downPaymentPercent, setDownPaymentPercent] = useState(20); // 20%
   const [interestRate, setInterestRate] = useState(8.5); // 8.5%
   const [tenureYears, setTenureYears] = useState(20); // 20 years
@@ -30,8 +31,8 @@ export default function FinancialSuite({ onOpenVipModal }) {
   const principalShare = Math.round((loanAmount / totalPayment) * 100);
   const interestShare = 100 - principalShare;
 
-  // Statutory Costs Estimations (Maharashtra)
-  const stampDuty = Math.round(propertyCost * 0.07); // 7%
+  // Statutory Costs Estimations (Maharashtra PMC Limits)
+  const stampDuty = Math.round(propertyCost * 0.06); // 6% (5% female buyer concession)
   const registration = 30000; // Flat 30k
   const gst = Math.round(propertyCost * 0.05); // 5%
   const totalAllInclusive = propertyCost + stampDuty + registration + gst;
@@ -47,9 +48,6 @@ export default function FinancialSuite({ onOpenVipModal }) {
 
   return (
     <section id="financial-suite" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
-      {/* Drifting Glass Ambient Gradient Orbs */}
-      <div className="glass-orb w-96 h-96 bg-[#E8D5C4] -top-24 right-1/4 animate-blob" />
-      <div className="glass-orb w-80 h-80 bg-[#C8DECE] -bottom-10 left-10 animate-blob [animation-delay:5s]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Section Header */}
@@ -105,7 +103,7 @@ export default function FinancialSuite({ onOpenVipModal }) {
                 name="propertyCost"
                 type="range"
                 aria-label="Agreement Base Value in Indian Rupees"
-                min="11000000"
+                min="14500000"
                 max="35000000"
                 step="500000"
                 value={propertyCost}
@@ -113,9 +111,9 @@ export default function FinancialSuite({ onOpenVipModal }) {
                 className="w-full"
               />
               <div className="flex justify-between text-[10px] text-stone-600 font-mono">
-                <span>₹1.10 Cr (2 BHK)</span>
-                <span>₹2.00 Cr</span>
-                <span>₹3.50 Cr (4 BHK)</span>
+                <span>₹1.45 Cr (2 BHK)</span>
+                <span>₹2.15 Cr (3 BHK)</span>
+                <span>₹3.50 Cr (4.5 BHK)</span>
               </div>
             </div>
 
@@ -247,7 +245,7 @@ export default function FinancialSuite({ onOpenVipModal }) {
                   <span className="text-stone-900 font-mono font-medium">{formatINR(propertyCost)}</span>
                 </div>
                 <div className="flex justify-between py-1 border-b border-stone-100">
-                  <span className="text-stone-700 font-medium">Maha Stamp Duty (7%):</span>
+                  <span className="text-stone-700 font-medium">Maha Stamp Duty (6% • 5% Female):</span>
                   <span className="text-stone-900 font-mono font-medium">{formatINR(stampDuty)}</span>
                 </div>
                 <div className="flex justify-between py-1 border-b border-stone-100">
