@@ -4,6 +4,7 @@ import RohanEkamLogo from './RohanEkamLogo';
 
 const NAV_LINKS = [
   { name: 'Sky Deck', href: '/rohan-ekam-balewadi/guides/level-14-sky-ground', sectionId: 'skyGround' },
+  { name: 'Vision', href: '/rohan-ekam-balewadi', sectionId: 'architectNote' },
   { name: 'PLUS', href: '/rohan-ekam-balewadi/guides/rohan-plus-homes', sectionId: 'plusPhilosophy' },
   { name: 'Plans', href: '/rohan-ekam-balewadi/brochure-floor-plans', sectionId: 'floorPlan' },
   { name: 'Amenities', href: '/rohan-ekam-balewadi/amenities', sectionId: 'amenities' },
@@ -39,13 +40,18 @@ export default function Navbar({ onOpenVipModal }) {
       const docHeight = document.documentElement.scrollHeight - window.innerHeight;
       setScrollProgress(docHeight > 0 ? Math.min(100, Math.max(0, (y / docHeight) * 100)) : 0);
 
-      for (let i = sectionIds.length - 1; i >= 0; i -= 1) {
-        const el = document.getElementById(sectionIds[i]);
-        if (el && el.getBoundingClientRect().top <= 160) {
-          setActiveSection(sectionIds[i]);
-          break;
+      let currentActiveId = sectionIds[0];
+      let closestTop = -Infinity;
+      for (const id of sectionIds) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        const top = el.getBoundingClientRect().top;
+        if (top <= 160 && top > closestTop) {
+          closestTop = top;
+          currentActiveId = id;
         }
       }
+      setActiveSection(currentActiveId);
     };
 
     handleScroll();
@@ -89,7 +95,7 @@ export default function Navbar({ onOpenVipModal }) {
                   key={link.name}
                   href={link.href}
                   onClick={(e) => handleSectionNavigation(e, link.sectionId)}
-                  className={`shrink-0 whitespace-nowrap rounded-full px-2.5 xl:px-3.5 text-[10.5px] xl:text-[11px] font-semibold uppercase tracking-[0.04em] xl:tracking-wider transition-all duration-300 min-h-[44px] inline-flex items-center ${
+                  className={`shrink-0 whitespace-nowrap rounded-full px-2 xl:px-3 text-[10.5px] xl:text-[11px] font-semibold uppercase tracking-[0.04em] xl:tracking-wider transition-all duration-300 min-h-[44px] inline-flex items-center ${
                     isActive
                       ? 'bg-stone-900 text-amber-300 shadow-sm'
                       : 'text-stone-800 hover:text-stone-950 hover:bg-white/90'
@@ -164,12 +170,14 @@ export default function Navbar({ onOpenVipModal }) {
           </div>
 
           <div className="grid grid-cols-2 gap-2">
-            {NAV_LINKS.map((link) => (
+            {NAV_LINKS.map((link, idx) => (
               <a
                 key={link.name}
                 href={link.href}
                 onClick={(e) => handleSectionNavigation(e, link.sectionId)}
-                className="text-xs font-semibold uppercase tracking-wider text-stone-800 hover:text-stone-950 px-3.5 py-2.5 min-h-[44px] flex items-center justify-between rounded-2xl bg-white/80 hover:bg-white border border-stone-200/70 transition-colors whitespace-nowrap"
+                className={`text-xs font-semibold uppercase tracking-wider text-stone-800 hover:text-stone-950 px-3.5 py-2.5 min-h-[44px] flex items-center justify-between rounded-2xl bg-white/80 hover:bg-white border border-stone-200/70 transition-colors whitespace-nowrap ${
+                  NAV_LINKS.length % 2 === 1 && idx === NAV_LINKS.length - 1 ? 'col-span-2' : ''
+                }`}
               >
                 <span>{link.name}</span>
                 <ArrowUpRight className="w-3.5 h-3.5 text-amber-800 shrink-0" />
