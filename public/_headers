@@ -147,7 +147,15 @@
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 /*.ico
-  Cache-Control: public, max-age=31536000, immutable
+  Cache-Control: public, max-age=3600, must-revalidate
+  Access-Control-Allow-Origin: *
+
+/* Brand Favicons & Wordmarks Revalidate Promptly on Updates */
+/favicon*
+  Cache-Control: public, max-age=3600, must-revalidate
+  Access-Control-Allow-Origin: *
+/rohan-ekam-logo*
+  Cache-Control: public, max-age=3600, must-revalidate
   Access-Control-Allow-Origin: *
 /*.jpg
   Cache-Control: public, max-age=31536000, immutable
