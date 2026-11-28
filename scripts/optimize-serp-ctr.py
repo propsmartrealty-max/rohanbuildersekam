@@ -187,7 +187,7 @@ for key, (title, desc) in SERP_MAP.items():
     if key == "index.html":
         targets = ["index.html"]
     else:
-        targets = [f"public/{key}.html", f"public/{key}/index.html"]
+        targets = [f"public/{key}.html"]
     for p in targets:
         if os.path.exists(p):
             with open(p, "r", encoding="utf-8") as f:

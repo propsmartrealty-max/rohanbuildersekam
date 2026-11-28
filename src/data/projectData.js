@@ -394,6 +394,10 @@ export const OFFICIAL_FAQS_COMPLETE = {
     {
       q: "Is the project under PMC or PMRDA?",
       a: "Rohan Ekam lies inside Pune Municipal Corporation (PMC) limits with municipal water supply and developed urban DP roads."
+    },
+    {
+      q: "What are the other Rohan Builders projects in Pune compared to Rohan Ekam Balewadi?",
+      a: "Rohan Builders (India) Pvt. Ltd. has delivered and launched notable Pune projects including Rohan Mithila (Viman Nagar), Rohan Leher (Baner), Rohan Tarang (Wakad), Rohan Garima (Model Colony), Rohan Ishan (Bavdhan), Rohan Abhilasha (Wagholi), Rohan Ananta and Rohan Harita (Tathawade), Rohan Viti (Wakad), Rohan Nidita / Prathama / Ipsita (Hinjawadi Phase 1), and Rohan Saroha (Bhugaon). Among these, Rohan Ekam in Balewadi is Rohan Builders' flagship 13-acre Mula riverfront ultra-luxury development featuring Ar. Sanjay Mohe's Level 14 Ground Floor in the Sky."
     }
   ],
   "Location & Connectivity": [

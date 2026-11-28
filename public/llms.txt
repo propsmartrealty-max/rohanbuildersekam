@@ -24,6 +24,9 @@
 - [Flats Near Balewadi Stadium, Wakad & Aundh](https://rohanbuildersekam.com/flats-near-balewadi-stadium-wakad-aundh): Transit access across NH-48, Metro Line 3, Sus Road, Wakad, and Aundh.
 - [Videos, Sample Flat & Construction Updates](https://rohanbuildersekam.com/rohan-ekam-videos-sample-flat-updates): 6 official architectural walkthrough videos, sample flat schedule, and MahaRERA certificates.
 
+- [Rohan Ekam Amenities & Specifications](https://rohanbuildersekam.com/rohan-ekam-amenities-specifications): Complete 50+ Level 14 Sky Ground & Mula riverfront amenities plus civil engineering specifications.
+- [Rohan Ekam Comparison, Pros & Cons](https://rohanbuildersekam.com/rohan-ekam-comparison-pros-cons): Unbiased buyer comparison of Rohan Ekam vs Kasturi Balmoral, Supreme Estia, ANP, and sister Rohan projects.
+
 ## Knowledge Hub & Market Research Monographs
 - [Top Luxury Projects in Baner-Balewadi Benchmark Review](https://rohanbuildersekam.com/blog/top-luxury-projects-baner-balewadi): Comparative benchmark of luxury projects in Baner and Balewadi.
 - [West vs. East Pune Real Estate Analysis](https://rohanbuildersekam.com/blog/pune-real-estate-west-vs-east-market-analysis): Baner-Balewadi vs Kharadi-Viman Nagar CAGR and rental yields.
@@ -42,7 +45,7 @@
 - [Full LLM Specification](https://rohanbuildersekam.com/llms-full.txt): Comprehensive machine-readable project dossier and architectural specifications for AI agents.
 - [Agentic Resource Discovery Manifest](https://rohanbuildersekam.com/.well-known/ard.json): Standard ARD and WebMCP machine-readable manifest.
 - [AI Catalog Manifest](https://rohanbuildersekam.com/.well-known/ai-catalog.json): WebMCP and Agentic Resource Discovery JSON catalog.
-- [XML Sitemap](https://rohanbuildersekam.com/sitemap.xml): Complete machine-readable XML sitemap indexing all 31 production URLs.
+- [XML Sitemap](https://rohanbuildersekam.com/sitemap.xml): Complete machine-readable XML sitemap indexing all 38 canonical production URLs.
 - [RSS News Feed](https://rohanbuildersekam.com/feed.xml): Real-time RSS 2.0 content feed for search engine syndication.
 - [Privacy Policy](https://rohanbuildersekam.com/privacy-policy): DPDP 2023 and channel partner data protection disclosure.
 - [MahaRERA Disclaimer](https://rohanbuildersekam.com/disclaimer): Statutory promoter & channel partner disclosure.

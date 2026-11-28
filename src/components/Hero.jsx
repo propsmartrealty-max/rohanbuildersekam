@@ -39,7 +39,7 @@ export default function Hero({ onOpenVipModal }) {
         {/* Curated Eyebrow Badge in Frosted Glass */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-stone-800 text-xs sm:text-sm font-semibold tracking-widest uppercase mb-4 shadow-xs glass-shimmer">
           <Sparkles className="w-4 h-4 text-amber-700 animate-pulse" />
-          <span>Project Showcase • Rohan Builders &amp; Ar. Sanjay Mohe</span>
+          <span>Official Showcase • Rohan Builders Ekam • Ar. Sanjay Mohe • MahaRERA P52100052298</span>
         </div>
 
         {/* Colorful Brand Insignia (Exact User Typography) */}
@@ -49,15 +49,15 @@ export default function Hero({ onOpenVipModal }) {
 
         {/* Monumental Headline in Deep Charcoal / Espresso with Semantic SEO Anchoring */}
         <h1 className="font-serif text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-normal tracking-tight text-stone-900 max-w-5xl leading-[1.08] mb-5">
-          <span className="block text-xs sm:text-sm font-sans font-bold tracking-[0.25em] text-amber-900 uppercase mb-3">
-            Rohan Ekam Balewadi, Pune • 2, 3 &amp; 4 BHK Luxury Residences
+          <span className="block text-xs sm:text-sm font-sans font-bold tracking-[0.22em] text-amber-900 uppercase mb-3">
+            Rohan Ekam Balewadi, Pune by Rohan Builders • 2, 3, 4 &amp; 4.5 BHK Flats
           </span>
           Where the <span className="italic font-serif font-medium text-amber-800">River</span> Meets the <span className="italic font-serif font-medium text-stone-800">Sky</span>
         </h1>
 
         {/* Narrative Subhead */}
         <p className="max-w-3xl text-sm sm:text-lg text-stone-700 font-light leading-relaxed mb-8">
-          Spread across a pristine <strong className="text-stone-950 font-semibold">13-acre riverside parcel</strong> along the Mula River in Balewadi, Pune. Introducing India's first residential wonder featuring <span className="text-stone-950 font-semibold">"The Ground Floor in the Sky"</span> at Level 14.
+          <strong>Rohan Ekam</strong> by <strong>Rohan Builders</strong> spans a <strong className="text-stone-950 font-semibold">13-acre Mula riverfront parcel</strong> behind Balewadi High Street, Pune 411045. Designed by Ar. Sanjay Mohe with 9 high-rise towers, zero-waste <em>Rohan PLUS</em> floor plans, and India's first <span className="text-stone-950 font-semibold">"Ground Floor in the Sky" (Double Ground Delight)</span> at Level 14.
         </p>
 
         {/* Primary Action Buttons */}

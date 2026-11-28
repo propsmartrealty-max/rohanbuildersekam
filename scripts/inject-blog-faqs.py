@@ -31,7 +31,7 @@ BLOG_FAQS = {
 }
 
 for slug, faqs in BLOG_FAQS.items():
-    for path in [f"public/{slug}.html", f"public/{slug}/index.html"]:
+    for path in [f"public/{slug}.html"]:
         if not os.path.exists(path):
             continue
         with open(path, "r", encoding="utf-8") as f:

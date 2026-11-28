@@ -69,7 +69,7 @@ export default function Footer() {
               <RohanEkamLogo variant="lockup" />
             </div>
             <p className="text-xs text-stone-600 leading-relaxed max-w-2xl">
-              Rohan Ekam is a 13-acre riverfront residential development along the Mula River in Balewadi, Pune (PMC limits), conceptualized by <strong>Ar. Sanjay Mohe</strong> (Mindspace Architects) and <strong>Rohan Builders (India) Pvt. Ltd.</strong> (30+ years, CRISIL DA2+). Features India’s first Level 14 <em>Ground Floor in the Sky</em>, Rohan PLUS zero-wastage layouts, and 2, 3, 4 &amp; 4.5 BHK homes from ₹1.45 Cr*.
+              <strong>Rohan Ekam</strong> is the flagship 13-acre riverfront residential development by <strong>Rohan Builders (India) Pvt. Ltd.</strong> (30+ years, CRISIL DA2+) along the Mula River behind Balewadi High Street, Pune 411045 (PMC limits), conceptualized by <strong>Ar. Sanjay Mohe</strong> (Mindspace Architects). Featuring India’s first Level 14 <em>Ground Floor in the Sky (Double Ground Delight)</em>, Rohan PLUS zero-wastage layouts, and 2, 3, 4 &amp; 4.5 BHK homes from ₹1.45 Cr*. Explore <a href="/rohan-builders-pune-projects" className="text-emerald-900 font-semibold underline hover:text-stone-900">all Rohan Builders Pune projects</a> (Nidita, Harita, Viti, Saroha, Ananta, Abhilasha, Mithila, Leher, Garima &amp; Ishan).
             </p>
           </div>
 
@@ -117,19 +117,21 @@ export default function Footer() {
 
             <div>
               <h4 className="font-serif font-bold text-stone-900 text-xs uppercase tracking-wider mb-2.5">
-                Units, Plans &amp; Updates
+                Rohan Ekam Units &amp; Dossier
               </h4>
               <ul className="space-y-1.5 text-xs text-stone-700">
-                <li><a href="/2-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">2 BHK in Balewadi</a></li>
-                <li><a href="/3-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">3 BHK in Balewadi</a></li>
-                <li><a href="/4-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">4 BHK Sky Suites</a></li>
-                <li><a href="/price-and-cost-sheet" className="inline-block py-1 hover:text-stone-900 font-medium">Price &amp; Cost Sheet</a></li>
-                <li><a href="/location-balewadi-high-street" className="inline-block py-1 hover:text-stone-900 font-medium">Balewadi High Street Commute</a></li>
-                <li><a href="/rohan-builders-pune-projects" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Builders Pune Projects</a></li>
-                <li><a href="/rohan-ekam-brochure-floor-plans" className="inline-block py-1 hover:text-stone-900 font-medium">Brochure PDF &amp; Floor Plans</a></li>
-                <li><a href="/rohan-ekam-possession-reviews-rera" className="inline-block py-1 hover:text-stone-900 font-medium">Possession, Reviews &amp; RERA</a></li>
+                <li><a href="/2-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 2 BHK Price &amp; Plan</a></li>
+                <li><a href="/3-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 3 BHK Floor Plans</a></li>
+                <li><a href="/4-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 4 BHK Sky Suites</a></li>
+                <li><a href="/price-and-cost-sheet" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Price &amp; Cost Sheet</a></li>
+                <li><a href="/rohan-ekam-brochure-floor-plans" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Brochure PDF &amp; Plans</a></li>
+                <li><a href="/rohan-ekam-possession-reviews-rera" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam RERA &amp; Possession Date</a></li>
+                <li><a href="/rohan-ekam-amenities-specifications" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Amenities &amp; Specs</a></li>
+                <li><a href="/rohan-ekam-comparison-pros-cons" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Comparison &amp; Reviews</a></li>
+                <li><a href="/rohan-ekam-videos-sample-flat-updates" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Sample Flat &amp; Videos</a></li>
+                <li><a href="/location-balewadi-high-street" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Balewadi Address &amp; Map</a></li>
+                <li><a href="/rohan-builders-pune-projects" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Rohan Builders Pune Projects</a></li>
                 <li><a href="/new-launch-projects-in-balewadi-baner" className="inline-block py-1 hover:text-stone-900 font-medium">New Launch Projects Balewadi-Baner</a></li>
-                <li><a href="/rohan-ekam-videos-sample-flat-updates" className="inline-block py-1 hover:text-stone-900 font-medium">Sample Flat, Videos &amp; Updates</a></li>
               </ul>
             </div>
 

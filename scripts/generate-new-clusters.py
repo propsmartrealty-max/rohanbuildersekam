@@ -600,7 +600,7 @@ for page in CLUSTER_PAGES:
   </body>
 </html>
 """
-    for out_path in [f"public/{slug}.html", f"public/{slug}/index.html"]:
+    for out_path in [f"public/{slug}.html"]:
         os.makedirs(os.path.dirname(out_path), exist_ok=True)
         with open(out_path, "w", encoding="utf-8") as f:
             f.write(html_doc)

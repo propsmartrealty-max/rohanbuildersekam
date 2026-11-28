@@ -168,7 +168,7 @@ schema = {
 json_str = json.dumps(schema, indent=2, ensure_ascii=False)
 script_tag = f'\n    <script type="application/ld+json">\n{json_str}\n    </script>\n  </head>'
 
-for p in ["public/blog.html", "public/blog/index.html"]:
+for p in ["public/blog.html"]:
     with open(p, "r", encoding="utf-8") as f:
         content = f.read()
     if 'type="application/ld+json"' not in content:
