@@ -34,10 +34,10 @@ export default function OfficialInterestedForm() {
   };
 
   return (
-    <section id="interested" className="py-16 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden">
+    <section id="interested" className="py-16 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="glass-panel-glow rounded-3xl p-6 sm:p-10 border border-white/90 shadow-xl shadow-stone-900/5">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
+        <div className="glass-panel-glow glass-prism glass-gleam rounded-3xl p-6 sm:p-10 border border-white/90 shadow-xl shadow-stone-900/5">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             {/* Left Title Column (Width ~250px pattern) */}
             <div className="lg:col-span-3">

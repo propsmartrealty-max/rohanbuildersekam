@@ -48,7 +48,7 @@ export default function VIPExperienceModal({ isOpen, onClose, initialConfig = '3
   return (
     <div className="fixed inset-0 z-50 overflow-y-auto bg-stone-950/70 backdrop-blur-xl flex items-center justify-center p-4">
       <div 
-        className="relative max-w-xl w-full glass-panel-glow rounded-3xl border border-white/95 p-6 sm:p-8 shadow-2xl overflow-hidden glass-shimmer"
+        className="relative max-w-xl w-full glass-panel-glow glass-prism animate-glassModal rounded-3xl border border-white/95 p-6 sm:p-8 shadow-2xl overflow-hidden glass-shimmer"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Drifting Glass Ambient Gradient Orbs inside modal */}

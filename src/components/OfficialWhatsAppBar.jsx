@@ -26,7 +26,7 @@ export default function OfficialWhatsAppBar() {
   };
 
   return (
-    <div className="fixed bottom-3 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-4 z-40 max-w-xl glass-panel-glow border border-white/95 rounded-3xl sm:rounded-full px-5 py-3 shadow-2xl backdrop-blur-2xl glass-shimmer">
+    <div className="fixed bottom-3 left-4 right-4 sm:left-auto sm:right-6 sm:bottom-4 z-40 max-w-xl glass-panel-glow glass-prism border border-white/95 rounded-3xl sm:rounded-full px-5 py-3 shadow-2xl backdrop-blur-2xl glass-shimmer glass-gleam">
       <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
         {/* Left message & official WhatsApp icon */}
         <div className="flex items-center gap-3">

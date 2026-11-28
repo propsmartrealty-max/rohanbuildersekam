@@ -47,12 +47,12 @@ export default function FinancialSuite({ onOpenVipModal }) {
   };
 
   return (
-    <section id="financial-suite" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
+    <section id="financial-suite" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80 section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel glass-prism text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
             <Calculator className="w-3.5 h-3.5 text-amber-700 animate-pulse" />
             <span>Investment Intelligence</span>
           </div>
@@ -86,7 +86,7 @@ export default function FinancialSuite({ onOpenVipModal }) {
         {/* Calculator Body */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Sliders */}
-          <div className="lg:col-span-7 glass-panel-glow p-6 sm:p-8 rounded-3xl border border-white/90 space-y-6 shadow-xl shadow-stone-900/5">
+          <div className="lg:col-span-7 glass-panel-glow glass-prism glass-gleam glass-card-hover p-6 sm:p-8 rounded-3xl border border-white/90 space-y-6 shadow-xl shadow-stone-900/5">
             <div className="flex items-center justify-between pb-3 border-b border-stone-200/80">
               <h3 className="font-serif text-xl font-bold text-stone-900">Loan Parameters</h3>
               <span className="text-xs font-mono text-amber-800 font-semibold">Pre-Approved Top Banks</span>
@@ -197,7 +197,7 @@ export default function FinancialSuite({ onOpenVipModal }) {
               <span className="block mb-2 text-[10px] uppercase font-mono tracking-wider font-semibold">Approved Bank Partners:</span>
               <div className="flex flex-wrap gap-2">
                 {['SBI Home Finance', 'HDFC Bank', 'ICICI Bank', 'Tata Capital', 'Axis Bank', 'Kotak Mahindra'].map((b) => (
-                  <span key={b} className="px-3 py-1 rounded-xl glass-panel border border-white/80 text-stone-800 text-[11px] font-medium shadow-xs">
+                  <span key={b} className="px-3 py-1 rounded-xl glass-panel glass-prism border border-white/80 text-stone-800 text-[11px] font-medium shadow-xs">
                     {b}
                   </span>
                 ))}
@@ -207,7 +207,7 @@ export default function FinancialSuite({ onOpenVipModal }) {
 
           {/* Right Column: Live EMI Output */}
           <div className="lg:col-span-5 space-y-4">
-            <div className="glass-panel-glow p-6 sm:p-7 rounded-3xl border border-white/90 relative overflow-hidden shadow-xl shadow-stone-900/5 glass-card-hover glass-shimmer">
+            <div className="glass-panel-glow glass-prism glass-gleam p-6 sm:p-7 rounded-3xl border border-white/90 relative overflow-hidden shadow-xl shadow-stone-900/5 glass-card-hover glass-shimmer">
               <div className="text-xs uppercase tracking-widest text-amber-800 font-mono mb-1 font-semibold">
                 Estimated Monthly Outflow
               </div>

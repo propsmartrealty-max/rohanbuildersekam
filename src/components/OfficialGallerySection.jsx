@@ -12,9 +12,9 @@ export default function OfficialGallerySection() {
   const visibleImages = showAllImages ? OFFICIAL_GALLERY_IMAGES : OFFICIAL_GALLERY_IMAGES.slice(0, 6);
 
   return (
-    <section id="gallery" className="py-20 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden">
+    <section id="gallery" className="py-20 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Title Column (Width ~250px pattern) */}
           <div className="lg:col-span-3">
@@ -79,13 +79,13 @@ export default function OfficialGallerySection() {
           <div className="lg:col-span-9">
             {/* Sub-Tab 1: Images */}
             {activeTab === 'images' && (
-              <div>
+              <div className="glass-tab-enter">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
                   {visibleImages.map((imgUrl, idx) => (
                     <div
                       key={idx}
                       onClick={() => setLightboxImage(imgUrl)}
-                      className="group relative aspect-[16/10] rounded-2xl overflow-hidden glass-panel cursor-pointer border border-white/90 shadow-sm glass-card-hover glass-shimmer"
+                      className="group relative aspect-[16/10] rounded-2xl overflow-hidden glass-panel glass-prism cursor-pointer border border-white/90 shadow-sm glass-card-hover glass-shimmer"
                     >
                       <img
                         src={imgUrl}
@@ -134,7 +134,7 @@ export default function OfficialGallerySection() {
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
                     {OFFICIAL_VIDEOS.map((vid, vIdx) => (
-                      <div key={vIdx} className="glass-panel rounded-2xl overflow-hidden border border-white/90 shadow-xs flex flex-col">
+                      <div key={vIdx} className="glass-panel glass-prism glass-gleam glass-card-hover rounded-2xl overflow-hidden border border-white/90 shadow-xs flex flex-col">
                         <button
                           type="button"
                           onClick={() => setActiveVideo(vid)}
@@ -174,12 +174,12 @@ export default function OfficialGallerySection() {
 
             {/* Sub-Tab 2: Videos & 360 */}
             {activeTab === 'videos' && (
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 glass-tab-enter">
                 {OFFICIAL_VIDEOS.map((vid, idx) => (
                   <div
                     key={idx}
                     onClick={() => setActiveVideo(vid)}
-                    className="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-stone-900 cursor-pointer border border-white/80 shadow-md glass-card-hover glass-shimmer flex flex-col justify-between p-3.5"
+                    className="group relative aspect-[16/10] rounded-2xl overflow-hidden bg-stone-900 glass-prism glass-gleam cursor-pointer border border-white/80 shadow-md glass-card-hover glass-shimmer flex flex-col justify-between p-3.5"
                   >
                     <img
                       src={vid.thumb}
@@ -223,7 +223,7 @@ export default function OfficialGallerySection() {
           className="fixed inset-0 z-50 bg-stone-950/85 backdrop-blur-md flex items-center justify-center p-4"
           onClick={() => setLightboxImage(null)}
         >
-          <div className="relative max-w-5xl w-full bg-white rounded-3xl p-4 shadow-2xl">
+          <div className="relative max-w-5xl w-full glass-panel-glow glass-prism border border-white/90 rounded-3xl p-4 shadow-2xl animate-glassModal">
             <button
               onClick={() => setLightboxImage(null)}
               aria-label="Close enlarged gallery preview"
@@ -254,7 +254,7 @@ export default function OfficialGallerySection() {
           onClick={() => setActiveVideo(null)}
         >
           <div
-            className="relative max-w-4xl w-full bg-black rounded-3xl overflow-hidden p-2 shadow-2xl"
+            className="relative max-w-4xl w-full bg-black/95 backdrop-blur-2xl border border-white/20 glass-prism rounded-3xl overflow-hidden p-2 shadow-2xl animate-glassModal"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between p-3 text-white">

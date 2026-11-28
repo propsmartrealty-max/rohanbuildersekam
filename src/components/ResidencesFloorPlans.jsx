@@ -9,13 +9,13 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
   const activePlan = OFFICIAL_FLOOR_PLANS.find(p => p.id === selectedPlanId) || OFFICIAL_FLOOR_PLANS[0];
 
   return (
-    <section id="residences" className="py-20 relative overflow-hidden bg-[#F5F2EB]">
+    <section id="residences" className="py-20 relative overflow-hidden bg-[#F5F2EB] section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
           <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel glass-prism text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
               <Layers className="w-3.5 h-3.5 text-amber-700 animate-pulse" />
               <span>Curated Architectural Plans</span>
             </div>
@@ -50,7 +50,7 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Official Plan Drawing */}
           <div className="lg:col-span-8 space-y-4">
-            <div className="glass-panel-glow rounded-3xl p-6 border border-white/90 relative overflow-hidden shadow-xl shadow-stone-900/5 glass-card-hover">
+            <div className="glass-panel-glow glass-prism glass-gleam rounded-3xl p-6 border border-white/90 relative overflow-hidden shadow-xl shadow-stone-900/5 glass-card-hover">
               <div className="flex items-center justify-between pb-4 border-b border-stone-200/80 mb-4">
                 <div>
                   <h3 className="font-serif text-2xl font-bold text-stone-900 flex items-center gap-2">
@@ -127,7 +127,7 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
                 Verified room dimensions for {activePlan.type}.
               </p>
 
-              <div className="space-y-2 py-3 border-t border-b border-stone-200/80 text-xs">
+              <div key={activePlan.type} className="space-y-2 py-3 border-t border-b border-stone-200/80 text-xs glass-tab-enter">
                 {activePlan.specs.map((item, idx) => (
                   <div key={idx} className="flex justify-between items-center py-1.5 border-b border-stone-100/60 last:border-b-0">
                     <span className="text-stone-700 font-medium">{item.room}</span>
@@ -156,7 +156,7 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
         </div>
 
         {/* Complete Visible All-Configurations & Price Matrix for Parity & Instant Scanning */}
-        <div className="mt-10 glass-panel-glow rounded-3xl p-5 sm:p-6 border border-white/90 shadow-lg overflow-x-auto">
+        <div className="mt-10 glass-panel-glow glass-prism glass-gleam rounded-3xl p-5 sm:p-6 border border-white/90 shadow-lg overflow-x-auto">
           <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
             <h3 className="font-serif text-xl sm:text-2xl font-bold text-stone-900">
               All Rohan Ekam Configurations, Carpet Areas &amp; Prices
@@ -200,7 +200,7 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
             onClick={() => setIsBlueprintLightboxOpen(false)}
           >
             <div
-              className="relative max-w-5xl w-full glass-panel-glow border border-white/90 rounded-3xl p-6 sm:p-8 shadow-2xl"
+              className="relative max-w-5xl w-full glass-panel-glow glass-prism border border-white/90 rounded-3xl p-6 sm:p-8 shadow-2xl animate-glassModal"
               onClick={(e) => e.stopPropagation()}
             >
               <button

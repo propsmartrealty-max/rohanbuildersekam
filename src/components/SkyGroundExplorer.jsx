@@ -108,13 +108,13 @@ export default function SkyGroundExplorer({ onOpenVipModal }) {
   const currentRealm = officialRealms[activeRealmIndex];
 
   return (
-    <section id="sky-ground" className="py-20 relative overflow-hidden bg-[#F5F2EB]">
+    <section id="sky-ground" className="py-20 relative overflow-hidden bg-[#F5F2EB] section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
           <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel glass-prism text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
               <Layers className="w-3.5 h-3.5 text-amber-700 animate-pulse" />
               <span>Multi-Tier Architecture</span>
             </div>
@@ -155,7 +155,7 @@ export default function SkyGroundExplorer({ onOpenVipModal }) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Official 4K Rendering */}
           <div className="lg:col-span-7">
-            <div className="relative rounded-3xl overflow-hidden border border-white/90 glass-panel-glow shadow-xl shadow-stone-900/5 group glass-card-hover">
+            <div className="relative rounded-3xl overflow-hidden border border-white/90 glass-panel-glow glass-prism glass-gleam shadow-xl shadow-stone-900/5 group glass-card-hover">
               <div className="relative aspect-[16/10] w-full overflow-hidden bg-stone-100">
                 <img
                   src={currentRealm.image}
@@ -240,7 +240,10 @@ export default function SkyGroundExplorer({ onOpenVipModal }) {
           {/* Right Column: Active Zone Spotlight */}
           <div className="lg:col-span-5 space-y-4">
             {currentRealm.features[selectedHotspot] && (
-              <div className="glass-panel-glow p-6 rounded-3xl border border-white/90 relative overflow-hidden shadow-xl shadow-stone-900/5 glass-card-hover glass-shimmer">
+              <div
+                key={`${currentRealm.level}-${selectedHotspot}`}
+                className="glass-panel-glow glass-prism glass-gleam glass-tab-enter p-6 rounded-3xl border border-white/90 relative overflow-hidden shadow-xl shadow-stone-900/5 glass-card-hover glass-shimmer"
+              >
                 <div className="flex items-center justify-between mb-3">
                   <span className="px-3 py-1 rounded-full glass-panel text-stone-800 font-mono text-[11px] font-semibold border border-white">
                     FEATURE {selectedHotspot + 1} OF {currentRealm.features.length}
@@ -287,7 +290,7 @@ export default function SkyGroundExplorer({ onOpenVipModal }) {
             )}
 
             {/* Complete Realm Feature List */}
-            <div className="glass-panel p-5 rounded-3xl border border-white/90 space-y-2 shadow-sm">
+            <div className="glass-panel glass-prism glass-card-hover p-5 rounded-3xl border border-white/90 space-y-2 shadow-sm">
               <div className="text-xs font-mono uppercase tracking-wider text-stone-600 px-2 pb-2 border-b border-stone-200 flex justify-between font-semibold">
                 <span>Features in {currentRealm.level}</span>
                 <span className="text-amber-800">{currentRealm.features.length} Designed Zones</span>

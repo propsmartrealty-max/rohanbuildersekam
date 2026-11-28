@@ -18,12 +18,12 @@ export default function AmenitiesShowcase({ onOpenVipModal }) {
   const visibleAmenities = isCollapsed ? filteredAmenities.slice(0, 6) : filteredAmenities;
 
   return (
-    <section id="amenities" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
+    <section id="amenities" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80 section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel glass-prism text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
             <Sparkles className="w-3.5 h-3.5 text-amber-700 animate-pulse" />
             <span>36+ Curated Lifestyle Features</span>
           </div>
@@ -79,11 +79,11 @@ export default function AmenitiesShowcase({ onOpenVipModal }) {
         </div>
 
         {/* Official Amenity Icons Grid */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-3.5 glass-tab-enter">
           {visibleAmenities.map((amenity, idx) => (
             <div
               key={idx}
-              className="glass-panel glass-card-hover glass-shimmer p-4 rounded-2xl border border-white/90 transition-all duration-300 group flex flex-col items-center text-center justify-between min-h-[145px] shadow-sm hover:border-amber-700/30 hover:bg-white/90"
+              className="glass-panel glass-prism glass-card-hover glass-shimmer p-4 rounded-2xl border border-white/90 transition-all duration-300 group flex flex-col items-center text-center justify-between min-h-[145px] shadow-sm hover:border-amber-700/30 hover:bg-white/90"
             >
               <div className="w-14 h-14 rounded-2xl bg-white/70 border border-stone-200/80 flex items-center justify-center p-2.5 group-hover:scale-110 group-hover:bg-white transition-all duration-300 shadow-xs">
                 <img
@@ -124,7 +124,7 @@ export default function AmenitiesShowcase({ onOpenVipModal }) {
 
         {/* Bottom Callout in Frosted Glass */}
         <div className="mt-12 text-center">
-          <div className="inline-flex flex-col sm:flex-row items-center gap-4 p-4 rounded-2xl glass-panel-glow border border-white/90 shadow-xl shadow-stone-900/5 glass-shimmer">
+          <div className="inline-flex flex-col sm:flex-row items-center gap-4 p-4 rounded-2xl glass-panel-glow glass-prism glass-gleam glass-card-hover border border-white/90 shadow-xl shadow-stone-900/5 glass-shimmer">
             <span className="text-xs text-stone-700 font-medium">
               Want the complete amenity specifications and schedules?
             </span>

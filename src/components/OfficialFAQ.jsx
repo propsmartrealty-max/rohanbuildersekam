@@ -18,9 +18,9 @@ export default function OfficialFAQ() {
   };
 
   return (
-    <section id="faq" className="py-20 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden">
+    <section id="faq" className="py-20 bg-[#F5F2EB] border-t border-b border-stone-300/80 relative overflow-hidden section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Title Column (Width ~250px pattern) */}
           <div className="lg:col-span-3">
@@ -69,7 +69,7 @@ export default function OfficialFAQ() {
                 return (
                   <div
                     key={idx}
-                    className="glass-panel rounded-2xl border border-white/90 overflow-hidden shadow-sm transition-all duration-300"
+                    className={`glass-panel glass-prism glass-card-hover rounded-2xl border border-white/90 overflow-hidden shadow-sm transition-all duration-300 ${isOpen ? 'glass-panel-glow' : ''}`}
                   >
                     <button
                       onClick={() => toggleQuestion(idx)}
@@ -86,7 +86,7 @@ export default function OfficialFAQ() {
                     </button>
 
                     {isOpen && (
-                      <div className="px-5 pb-4 pt-2 text-xs sm:text-sm text-stone-700 leading-relaxed border-t border-stone-200/60 bg-white/50">
+                      <div className="px-5 pb-4 pt-2 text-xs sm:text-sm text-stone-700 leading-relaxed border-t border-stone-200/60 bg-white/50 glass-tab-enter">
                         <p>{item.a}</p>
                       </div>
                     )}

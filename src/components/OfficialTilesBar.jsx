@@ -26,7 +26,7 @@ export default function OfficialTilesBar({ onOpenMasterPlan, onOpenBuyingGuide }
               key={tile.id}
               href={`#${tile.id}`}
               onClick={(e) => handleClick(e, tile)}
-              className="group relative overflow-hidden glass-panel glass-card-hover glass-shimmer rounded-2xl p-3.5 flex flex-col items-center text-center justify-between transition-all duration-300 hover:border-stone-900/60 hover:bg-white/95"
+              className="group relative overflow-hidden glass-panel glass-prism glass-card-hover glass-shimmer rounded-2xl p-3.5 flex flex-col items-center text-center justify-between transition-all duration-300 hover:border-stone-900/60 hover:bg-white/95"
               style={{ animationDelay: `${idx * 150}ms` }}
             >
               {/* Subtle top indicator specular bar */}

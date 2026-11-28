@@ -1,4 +1,4 @@
-import React, { useState, Suspense } from 'react';
+import React, { useState, useEffect, Suspense } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import OfficialTilesBar from './components/OfficialTilesBar';
@@ -26,6 +26,37 @@ export default function AppLayout({
 }) {
   const [isVipModalOpen, setIsVipModalOpen] = useState(false);
   const [modalConfig, setModalConfig] = useState('3bhk-type1');
+
+  useEffect(() => {
+    const els = Array.from(document.querySelectorAll('[data-glass-reveal]'));
+    if (!els.length || typeof IntersectionObserver === 'undefined') return undefined;
+
+    els.forEach((el) => {
+      if (el.getBoundingClientRect().top > window.innerHeight * 0.92) {
+        el.setAttribute('data-glass-reveal', 'pending');
+      } else {
+        el.setAttribute('data-glass-reveal', 'visible');
+      }
+    });
+
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.setAttribute('data-glass-reveal', 'visible');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: '0px 0px -32px 0px' }
+    );
+
+    els.forEach((el) => {
+      if (el.getAttribute('data-glass-reveal') === 'pending') io.observe(el);
+    });
+
+    return () => io.disconnect();
+  }, []);
 
   const openVipModalWithConfig = (config = '3bhk-type1') => {
     setModalConfig(config);

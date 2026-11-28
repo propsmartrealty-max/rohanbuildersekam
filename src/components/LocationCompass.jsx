@@ -20,13 +20,13 @@ export default function LocationCompass() {
   const currentList = OFFICIAL_LOCATION[activeCategory] || OFFICIAL_LOCATION.schools;
 
   return (
-    <section id="location" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
+    <section id="location" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80 section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
           <div className="max-w-2xl">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel glass-prism text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
               <Compass className="w-3.5 h-3.5 text-amber-700 animate-spin [animation-duration:15s]" />
               <span>Google Maps &amp; Prime Location Highlights</span>
             </div>
@@ -86,7 +86,7 @@ export default function LocationCompass() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Interactive Map or Radar Canvas */}
           <div className="lg:col-span-6">
-            <div className="glass-panel-glow rounded-3xl p-4 sm:p-6 border border-white/90 relative overflow-hidden min-h-[440px] flex flex-col justify-between shadow-xl shadow-stone-900/5 glass-card-hover">
+            <div className="glass-panel-glow glass-prism glass-gleam rounded-3xl p-4 sm:p-6 border border-white/90 relative overflow-hidden min-h-[440px] flex flex-col justify-between shadow-xl shadow-stone-900/5 glass-card-hover">
               {viewMode === 'map' ? (
                 <div className="flex-1 flex flex-col">
                   <div className="relative w-full h-[320px] rounded-2xl overflow-hidden border border-stone-200/80 shadow-inner mb-4 bg-[#E9E4D8] flex flex-col items-center justify-center p-6 text-center">
@@ -158,7 +158,7 @@ export default function LocationCompass() {
                           <span className="font-serif font-black text-xl text-stone-900">EKAM</span>
                         </div>
                       </div>
-                      <span className="mt-2 text-[10px] font-mono font-bold text-stone-900 glass-panel px-3 py-1 rounded-full border border-white shadow-xs">
+                      <span className="mt-2 text-[10px] font-mono font-bold text-stone-900 glass-panel glass-prism px-3 py-1 rounded-full border border-white shadow-xs">
                         MULA RIVERFRONT
                       </span>
                     </div>
@@ -178,7 +178,7 @@ export default function LocationCompass() {
 
           {/* Right Column: Scraped Destination Directory */}
           <div className="lg:col-span-6 space-y-4">
-            <div className="glass-panel-glow p-6 sm:p-7 rounded-3xl border border-white/90 shadow-xl shadow-stone-900/5">
+            <div className="glass-panel-glow glass-prism glass-gleam glass-card-hover p-6 sm:p-7 rounded-3xl border border-white/90 shadow-xl shadow-stone-900/5">
               <div className="flex items-center justify-between pb-3 border-b border-stone-200/80 mb-3">
                 <span className="text-xs font-mono uppercase tracking-wider text-stone-700 font-semibold">
                   {categories.find(c => c.key === activeCategory)?.label}
@@ -186,11 +186,11 @@ export default function LocationCompass() {
                 <span className="text-xs text-amber-800 font-mono font-semibold">Proximity from Rohan Ekam</span>
               </div>
 
-              <ul className="space-y-2.5">
+              <ul key={activeCategory} className="space-y-2.5 glass-tab-enter">
                 {currentList.map((item, idx) => (
                   <li
                     key={idx}
-                    className="p-3.5 rounded-2xl glass-panel border border-white/90 flex items-center justify-between gap-3 shadow-xs text-xs sm:text-sm font-semibold text-stone-900"
+                    className="p-3.5 rounded-2xl glass-panel glass-prism glass-card-hover border border-white/90 flex items-center justify-between gap-3 shadow-xs text-xs sm:text-sm font-semibold text-stone-900"
                   >
                     <span>{item.name}</span>
                     <span className="text-xs font-mono font-bold text-amber-800 whitespace-nowrap">{item.time}</span>

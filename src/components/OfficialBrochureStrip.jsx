@@ -7,10 +7,10 @@ export default function OfficialBrochureStrip() {
   const brochureUrl = OFFICIAL_PROJECT_DETAILS.brochures[0].url;
 
   return (
-    <section className="relative py-8 bg-[#F5F2EB] border-t border-b border-stone-300/80 overflow-hidden">
+    <section className="relative py-8 bg-[#F5F2EB] border-t border-b border-stone-300/80 section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="glass-panel-glow rounded-3xl p-6 sm:p-7 border border-white/90 shadow-xl shadow-stone-900/5 flex flex-col sm:flex-row items-center justify-between gap-5 glass-shimmer">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
+        <div className="glass-panel-glow glass-prism glass-card-hover rounded-3xl p-6 sm:p-7 border border-white/90 shadow-xl shadow-stone-900/5 flex flex-col sm:flex-row items-center justify-between gap-5 glass-shimmer glass-gleam">
           <div className="flex items-center gap-4">
             <div className="w-12 h-12 rounded-2xl glass-panel border border-white/80 flex items-center justify-center text-amber-800 shadow-sm">
               <FileText className="w-6 h-6 animate-pulse" />

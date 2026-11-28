@@ -81,14 +81,14 @@ export default function PlusPhilosophySimulator() {
   };
 
   return (
-    <section id="plus-philosophy" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
+    <section id="plus-philosophy" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80 section-glass-ambient">
 
       <div className="absolute inset-0 arch-dots-pattern opacity-30 pointer-events-none" />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-stone-700 text-xs font-mono tracking-widest uppercase mb-3 shadow-xs glass-shimmer">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel glass-prism text-stone-700 text-xs font-mono tracking-widest uppercase mb-3 shadow-xs glass-shimmer">
             <Activity className="w-3.5 h-3.5 text-amber-700 animate-pulse" />
             <span>Architectural Science Lab</span>
           </div>
@@ -131,7 +131,7 @@ export default function PlusPhilosophySimulator() {
         </div>
 
         {/* Simulation Canvas Stage */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center glass-panel-glow rounded-3xl p-6 sm:p-10 border border-white/90 shadow-xl shadow-stone-900/5">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center glass-panel-glow glass-prism glass-gleam rounded-3xl p-6 sm:p-10 border border-white/90 shadow-xl shadow-stone-900/5">
           {/* Left: Simulation Canvas */}
           <div className="lg:col-span-7 glass-panel rounded-2xl p-6 border border-white/90 relative overflow-hidden min-h-[380px] flex flex-col justify-between shadow-xs">
             <div className="flex items-center justify-between pb-3 border-b border-stone-200 z-10">
@@ -263,8 +263,8 @@ export default function PlusPhilosophySimulator() {
 
             {/* Privacy Mode */}
             {activePillar === 'privacy' && (
-              <div className="my-6 flex-1 flex flex-col items-center justify-center">
-                <div className="relative w-full max-w-md h-52 rounded-xl border border-stone-200 bg-[#FAF8F5] p-4 flex flex-col justify-between">
+              <div className="my-6 flex-1 flex flex-col items-center justify-center glass-tab-enter">
+                <div className="relative w-full max-w-md h-52 rounded-xl border border-white/90 glass-panel glass-prism p-4 flex flex-col justify-between">
                   <div className="flex justify-between text-[10px] font-mono text-stone-600">
                     <span>Tower 1 Balcony</span>
                     <span className="text-amber-800 font-semibold">45° Staggered Offset</span>
@@ -301,7 +301,7 @@ export default function PlusPhilosophySimulator() {
 
             {/* Space Mode */}
             {activePillar === 'space' && (
-              <div className="my-6 flex-1 flex flex-col items-center justify-center">
+              <div className="my-6 flex-1 flex flex-col items-center justify-center glass-tab-enter">
                 <div className="w-full max-w-md flex justify-center gap-3 mb-4">
                   <button
                     onClick={() => setSpaceEfficiencyMode('standard')}
@@ -327,7 +327,7 @@ export default function PlusPhilosophySimulator() {
                   </button>
                 </div>
 
-                <div className="relative w-full max-w-md h-48 rounded-xl border border-stone-200 bg-[#FAF8F5] p-4 flex flex-col justify-between">
+                <div className="relative w-full max-w-md h-48 rounded-xl border border-white/90 glass-panel glass-prism p-4 flex flex-col justify-between">
                   <div className="flex justify-between items-center text-xs">
                     <span className="text-stone-600 font-medium">Usable Carpet:</span>
                     <strong className={spaceEfficiencyMode === 'ekam' ? 'text-stone-900 text-base font-bold' : 'text-rose-700'}>
@@ -361,7 +361,7 @@ export default function PlusPhilosophySimulator() {
           </div>
 
           {/* Right: Description & Benefits */}
-          <div className="lg:col-span-5 space-y-5">
+          <div key={activePillar} className="lg:col-span-5 space-y-5 glass-tab-enter">
             <div className="flex items-center gap-3">
               <span className="text-4xl font-serif font-black text-amber-800">
                 [{currentPillarData.letter}]
@@ -393,7 +393,7 @@ export default function PlusPhilosophySimulator() {
             </div>
 
             <div className="pt-3 border-t border-stone-200">
-              <div className="p-3.5 rounded-2xl bg-white border border-stone-300 flex items-center justify-between shadow-xs">
+              <div className="p-3.5 rounded-2xl glass-panel glass-prism glass-card-hover border border-white/90 flex items-center justify-between shadow-xs">
                 <div>
                   <span className="text-[10px] uppercase tracking-wider text-amber-800 font-mono block font-semibold">Rohan Guarantee</span>
                   <span className="text-xs font-bold text-stone-900">Certified PLUS Home Standards</span>

@@ -18,13 +18,13 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-[#EFECE6] border-t border-stone-300 text-stone-700 text-xs relative overflow-hidden">
+    <footer className="bg-[#EFECE6] border-t border-stone-300 text-stone-700 text-xs relative overflow-hidden section-glass-ambient">
       <h2 className="sr-only">Rohan Ekam Balewadi Site Directory and MahaRERA Disclosures</h2>
       {/* Top Banner: Official MahaRERA Compliance */}
-      <div className="bg-[#FAF8F5] border-b border-stone-200 py-6">
+      <div className="bg-[#FAF8F5]/80 backdrop-blur-md border-b border-stone-200/80 py-6 relative z-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-white border border-stone-300 flex items-center justify-center text-emerald-700 shadow-xs">
+            <div className="w-10 h-10 rounded-xl glass-panel glass-prism border border-white/90 flex items-center justify-center text-emerald-700 shadow-xs">
               <ShieldCheck className="w-6 h-6" />
             </div>
             <div>
@@ -168,7 +168,7 @@ export default function Footer() {
         </div>
 
         {/* Google Ads & MahaRERA Statutory Compliance & Channel Partner Disclosure */}
-        <div className="mt-8 p-5 rounded-2xl bg-white/70 border border-stone-300 text-[11px] leading-relaxed text-stone-700 space-y-2.5 shadow-2xs">
+        <div className="mt-8 p-5 rounded-2xl glass-panel-glow glass-prism glass-gleam border border-white/90 text-[11px] leading-relaxed text-stone-700 space-y-2.5 shadow-sm">
           <div className="text-stone-900 font-bold text-xs uppercase tracking-wider">
             MahaRERA Statutory Compliance &amp; Channel Partner Disclosure
           </div>

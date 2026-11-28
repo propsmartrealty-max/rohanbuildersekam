@@ -63,7 +63,19 @@ export default {
         flowWind: {
           '0%': { transform: 'translateX(-100%)' },
           '100%': { transform: 'translateX(200%)' },
-        }
+        },
+        auroraShift: {
+          '0%, 100%': { backgroundPosition: '0% 50%' },
+          '50%': { backgroundPosition: '100% 50%' },
+        },
+        glassTabEnter: {
+          '0%': { opacity: '0', transform: 'translateY(8px) scale(0.99)' },
+          '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+        },
+        glassModalIn: {
+          '0%': { opacity: '0', transform: 'translateY(14px) scale(0.96)' },
+          '100%': { opacity: '1', transform: 'translateY(0) scale(1)' },
+        },
       },
       animation: {
         float: 'float 4s ease-in-out infinite',
@@ -72,6 +84,9 @@ export default {
         shimmer: 'glassShimmer 3.5s ease-in-out infinite',
         pulseGlow: 'pulseGlow 3s ease-in-out infinite',
         flowWind: 'flowWind 2.5s linear infinite',
+        aurora: 'auroraShift 10s ease-in-out infinite',
+        glassTab: 'glassTabEnter 0.36s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+        glassModal: 'glassModalIn 0.34s cubic-bezier(0.16, 1, 0.3, 1) forwards',
       }
     },
   },

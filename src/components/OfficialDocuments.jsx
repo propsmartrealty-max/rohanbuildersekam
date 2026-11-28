@@ -4,12 +4,12 @@ import { ShieldCheck, Download, FileText, ExternalLink, QrCode } from 'lucide-re
 
 export default function OfficialDocuments() {
   return (
-    <section id="documents" className="py-20 relative overflow-hidden bg-[#F5F2EB] border-t border-b border-stone-300/80">
+    <section id="documents" className="py-20 bg-[#F5F2EB] border-t border-b border-stone-300/80 section-glass-ambient">
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" data-glass-reveal="visible">
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel glass-prism text-stone-700 text-xs font-mono uppercase tracking-widest mb-3 shadow-xs glass-shimmer glass-gleam">
             <ShieldCheck className="w-3.5 h-3.5 text-amber-700 animate-pulse" />
             <span>Transparency & Compliance</span>
           </div>
@@ -25,7 +25,7 @@ export default function OfficialDocuments() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
           {/* Left Column: Official Downloads */}
           <div className="lg:col-span-6 space-y-4">
-            <div className="glass-panel-glow p-6 sm:p-7 rounded-3xl border border-white/90 shadow-xl shadow-stone-900/5">
+            <div className="glass-panel-glow glass-prism glass-card-hover p-6 sm:p-7 rounded-3xl border border-white/90 shadow-xl shadow-stone-900/5">
               <h3 className="font-serif text-xl font-bold text-stone-900 mb-4 flex items-center gap-2">
                 <FileText className="w-5 h-5 text-amber-800" />
                 <span>Certified Brochures &amp; Approvals</span>
@@ -68,7 +68,7 @@ export default function OfficialDocuments() {
 
           {/* Right Column: MahaRERA QR Codes */}
           <div className="lg:col-span-6 space-y-4">
-            <div className="glass-panel-glow p-6 sm:p-7 rounded-3xl border border-white/90 shadow-xl shadow-stone-900/5">
+            <div className="glass-panel-glow glass-prism glass-card-hover p-6 sm:p-7 rounded-3xl border border-white/90 shadow-xl shadow-stone-900/5">
               <h3 className="font-serif text-xl font-bold text-stone-900 mb-4 flex items-center gap-2">
                 <QrCode className="w-5 h-5 text-amber-800" />
                 <span>MahaRERA Phase Registrations</span>
