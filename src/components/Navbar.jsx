@@ -5,7 +5,7 @@ import RohanEkamLogo from './RohanEkamLogo';
 const NAV_LINKS = [
   { name: 'Sky Deck', href: '#skyGround', sectionId: 'skyGround' },
   { name: 'PLUS', href: '#plusPhilosophy', sectionId: 'plusPhilosophy' },
-  { name: 'Floor Plans', href: '#floorPlan', sectionId: 'floorPlan' },
+  { name: 'Plans', href: '#floorPlan', sectionId: 'floorPlan' },
   { name: 'Amenities', href: '#amenities', sectionId: 'amenities' },
   { name: 'Location', href: '#location', sectionId: 'location' },
   { name: 'Gallery', href: '#gallery', sectionId: 'gallery' },
@@ -53,15 +53,15 @@ export default function Navbar({ onOpenVipModal }) {
         }`}
       >
         <div
-          className={`relative overflow-hidden rounded-full px-3 sm:px-4 lg:px-5 py-1.5 flex flex-nowrap items-center justify-between gap-2 lg:gap-3 backdrop-blur-2xl transition-colors duration-300 ${
-            isScrolled ? 'bg-[#FAF8F5]/92' : 'bg-white/85'
+          className={`relative overflow-hidden rounded-full px-2.5 sm:px-4 lg:px-5 py-1.5 flex flex-nowrap items-center justify-between gap-1.5 sm:gap-2 lg:gap-3 backdrop-blur-2xl transition-colors duration-300 ${
+            isScrolled ? 'bg-[#FAF8F5]/90' : 'bg-white/85'
           }`}
         >
           {/* Brand Monogram & Lockup */}
           <a
             href="/"
             aria-label="Rohan Ekam Balewadi Home"
-            className="flex items-center shrink-0 group transition-transform active:scale-95 min-h-[44px] pr-1"
+            className="flex items-center shrink-0 group transition-transform active:scale-95 min-h-[44px] pr-0.5 sm:pr-1"
           >
             <RohanEkamLogo variant="lockup" />
           </a>
@@ -69,7 +69,7 @@ export default function Navbar({ onOpenVipModal }) {
           {/* Single-Line Segmented Orbital Navigation Track */}
           <nav
             aria-label="Primary navigation"
-            className="hidden lg:flex flex-nowrap items-center gap-0.5 xl:gap-1 p-1 rounded-full bg-stone-900/[0.045] border border-stone-300/60 shadow-inner whitespace-nowrap overflow-hidden"
+            className="hidden lg:flex flex-nowrap items-center gap-0.5 xl:gap-1 p-1 rounded-full bg-stone-900/[0.045] border border-stone-300/60 shadow-inner whitespace-nowrap"
           >
             {NAV_LINKS.map((link) => {
               const isActive = link.sectionId && activeSection === link.sectionId;
@@ -77,7 +77,7 @@ export default function Navbar({ onOpenVipModal }) {
                 <a
                   key={link.name}
                   href={link.href}
-                  className={`shrink-0 whitespace-nowrap rounded-full px-2.5 xl:px-3.5 text-[11px] font-semibold uppercase tracking-wider transition-all duration-300 min-h-[44px] inline-flex items-center ${
+                  className={`shrink-0 whitespace-nowrap rounded-full px-2.5 xl:px-3.5 text-[10.5px] xl:text-[11px] font-semibold uppercase tracking-[0.04em] xl:tracking-wider transition-all duration-300 min-h-[44px] inline-flex items-center ${
                     isActive
                       ? 'bg-stone-900 text-amber-300 shadow-sm'
                       : 'text-stone-800 hover:text-stone-950 hover:bg-white/90'
@@ -90,7 +90,7 @@ export default function Navbar({ onOpenVipModal }) {
           </nav>
 
           {/* Right Action Capsule */}
-          <div className="flex flex-nowrap items-center gap-2 shrink-0 whitespace-nowrap">
+          <div className="flex flex-nowrap items-center gap-1.5 sm:gap-2 shrink-0 whitespace-nowrap">
             {/* Compact RERA + Starting Price Telemetry Chip */}
             <a
               href="#documents"
@@ -105,19 +105,19 @@ export default function Navbar({ onOpenVipModal }) {
             <button
               onClick={onOpenVipModal}
               aria-label="Book VIP Site Tour"
-              className="relative group overflow-hidden px-4 sm:px-5 rounded-full text-[11px] font-bold uppercase tracking-wider text-white bg-gradient-to-r from-stone-900 via-stone-800 to-stone-900 hover:from-stone-800 hover:to-stone-950 transition-all duration-300 shadow-md shadow-stone-900/15 active:scale-95 glass-shimmer min-h-[44px] inline-flex items-center justify-center whitespace-nowrap shrink-0 border border-amber-400/25"
+              className="relative group overflow-hidden px-3 sm:px-4 xl:px-5 rounded-full text-[10.5px] sm:text-[11px] font-bold uppercase tracking-wider text-white bg-gradient-to-r from-stone-900 via-stone-800 to-stone-900 hover:from-stone-800 hover:to-stone-950 transition-all duration-300 shadow-md shadow-stone-900/15 active:scale-95 glass-shimmer min-h-[44px] inline-flex items-center justify-center whitespace-nowrap shrink-0 border border-amber-400/25"
             >
               <span className="relative z-10 flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-amber-400" />
+                <Sparkles className="w-3.5 h-3.5 text-amber-400 shrink-0" />
                 <span>VIP Tour</span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-amber-300 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="hidden sm:inline-block w-3.5 h-3.5 text-amber-300 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </span>
             </button>
 
             {/* Mobile Drawer Trigger */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center p-2 rounded-full text-stone-900 bg-stone-900/[0.05] hover:bg-stone-900/[0.1] transition-colors"
+              className="lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center p-2 rounded-full text-stone-900 bg-stone-900/[0.05] hover:bg-stone-900/[0.1] transition-colors shrink-0"
               aria-label="Toggle navigation menu"
               aria-expanded={isMobileMenuOpen}
             >
@@ -126,9 +126,13 @@ export default function Navbar({ onOpenVipModal }) {
           </div>
 
           {/* Razor-Thin Reading Progress Halo along Pill Base */}
-          <div aria-hidden="true" className="absolute bottom-0 left-5 right-5 h-[2px] bg-stone-300/30 rounded-full overflow-hidden pointer-events-none">
+          <div
+            aria-hidden="true"
+            data-testid="navbar-scroll-progress"
+            className="absolute bottom-[1px] left-7 right-7 h-[2.5px] z-20 bg-stone-300/40 rounded-full overflow-hidden pointer-events-none"
+          >
             <div
-              className="h-full bg-gradient-to-r from-amber-700 via-amber-500 to-emerald-700 transition-[width] duration-150 ease-out"
+              className="h-full bg-gradient-to-r from-amber-600 via-rose-500 to-emerald-600 transition-[width] duration-150 ease-out"
               style={{ width: `${scrollProgress}%` }}
             />
           </div>

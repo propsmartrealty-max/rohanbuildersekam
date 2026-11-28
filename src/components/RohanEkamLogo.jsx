@@ -60,16 +60,16 @@ export default function RohanEkamLogo({
 
   // Default: 'lockup' (Responsive Navbar & Header Lockup)
   return (
-    <div className={`flex items-center gap-3 group select-none ${className}`}>
+    <div className={`flex items-center gap-2 sm:gap-2.5 xl:gap-3 group select-none ${className}`}>
       {showBadge && (
-        <div className="relative">
+        <div className="relative shrink-0">
           {/* Ambient Colorful Aurora Backlight */}
           <div className="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-rose-500 via-amber-400 to-cyan-500 opacity-60 blur-sm group-hover:opacity-100 transition-opacity" />
           
           {/* Icon Badge with E monogram */}
-          <div className="relative w-10 h-10 rounded-2xl bg-stone-900 p-[1.5px] shadow-md transition-transform duration-300 group-hover:scale-105">
-            <div className="w-full h-full rounded-[14px] bg-[#181614] flex items-center justify-center relative overflow-hidden">
-              <span className="font-serif font-black text-xl bg-gradient-to-br from-rose-400 via-amber-300 to-cyan-400 bg-clip-text text-transparent tracking-wider">
+          <div className="relative w-8 h-8 sm:w-9 sm:h-9 xl:w-10 xl:h-10 rounded-xl sm:rounded-2xl bg-stone-900 p-[1.5px] shadow-md transition-transform duration-300 group-hover:scale-105">
+            <div className="w-full h-full rounded-[11px] sm:rounded-[14px] bg-[#181614] flex items-center justify-center relative overflow-hidden">
+              <span className="font-serif font-black text-base sm:text-lg xl:text-xl bg-gradient-to-br from-rose-400 via-amber-300 to-cyan-400 bg-clip-text text-transparent tracking-wider">
                 E
               </span>
             </div>
@@ -78,23 +78,23 @@ export default function RohanEkamLogo({
       )}
 
       {/* The Exact Typographic Hierarchy */}
-      <div className="flex flex-col">
-        <div className="flex items-center gap-1.5">
-          <span className="font-sans font-extrabold text-[10px] tracking-[0.38em] uppercase text-stone-800 group-hover:text-amber-800 transition-colors">
+      <div className="flex flex-col leading-none">
+        <div className="flex items-center gap-1 sm:gap-1.5">
+          <span className="font-sans font-extrabold text-[9px] sm:text-[10px] tracking-[0.24em] xl:tracking-[0.38em] uppercase text-stone-800 group-hover:text-amber-800 transition-colors">
             ROHAN
           </span>
           <span className="w-1 h-1 rounded-full bg-amber-500" />
-          <span className="text-[9px] font-mono tracking-widest uppercase text-stone-700 font-semibold">
+          <span className="text-[8px] sm:text-[9px] font-mono tracking-wider sm:tracking-widest uppercase text-stone-700 font-semibold">
             PUNE
           </span>
         </div>
 
         {/* EKAM in Radiant Vibrant Gradient */}
-        <div className="flex items-baseline gap-2">
-          <span className="font-serif text-2xl font-semibold tracking-[0.22em] bg-gradient-to-r from-rose-700 via-amber-700 to-teal-800 bg-clip-text text-transparent leading-none drop-shadow-xs group-hover:scale-102 transition-transform">
+        <div className="flex items-baseline gap-1.5 xl:gap-2 mt-0.5">
+          <span className="font-serif text-lg sm:text-xl xl:text-2xl font-semibold tracking-[0.14em] xl:tracking-[0.22em] bg-gradient-to-r from-rose-700 via-amber-700 to-teal-800 bg-clip-text text-transparent leading-none drop-shadow-xs group-hover:scale-102 transition-transform">
             EKAM
           </span>
-          <span className="text-[10px] px-2 py-0.5 rounded-full border border-amber-300/80 bg-gradient-to-r from-amber-50 to-emerald-50 text-stone-800 font-sans font-bold tracking-[0.2em] uppercase shadow-xs">
+          <span className="hidden xl:inline-block text-[10px] px-2 py-0.5 rounded-full border border-amber-300/80 bg-gradient-to-r from-amber-50 to-emerald-50 text-stone-800 font-sans font-bold tracking-[0.2em] uppercase shadow-xs">
             BALEWADI
           </span>
         </div>
