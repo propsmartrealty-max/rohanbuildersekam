@@ -2,6 +2,16 @@ import React from 'react';
 import { OFFICIAL_PROJECT_DETAILS } from '../data/projectData';
 import { Sparkles } from 'lucide-react';
 
+const TILE_URLS = {
+  architectNote: '/rohan-ekam-balewadi/rohan-builders',
+  location: '/rohan-ekam-balewadi/location-map',
+  gallery: '/rohan-ekam-balewadi/sample-flat-videos',
+  masterPlan: '/rohan-ekam-balewadi/brochure-floor-plans',
+  floorPlan: '/rohan-ekam-balewadi/brochure-floor-plans',
+  amenities: '/rohan-ekam-balewadi/amenities',
+  buyingGuide: '/rohan-ekam-balewadi/guides/stamp-duty-rera',
+};
+
 export default function OfficialTilesBar({ onOpenMasterPlan, onOpenBuyingGuide }) {
   const tiles = OFFICIAL_PROJECT_DETAILS.hoverTiles;
 
@@ -12,6 +22,12 @@ export default function OfficialTilesBar({ onOpenMasterPlan, onOpenBuyingGuide }
     } else if (tile.id === 'buyingGuide' && onOpenBuyingGuide) {
       e.preventDefault();
       onOpenBuyingGuide();
+    } else {
+      const target = document.getElementById(tile.id);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
     }
   };
 
@@ -24,7 +40,7 @@ export default function OfficialTilesBar({ onOpenMasterPlan, onOpenBuyingGuide }
           {tiles.map((tile, idx) => (
             <a
               key={tile.id}
-              href={`#${tile.id}`}
+              href={TILE_URLS[tile.id] || '/rohan-ekam-balewadi'}
               onClick={(e) => handleClick(e, tile)}
               className="group relative overflow-hidden glass-panel glass-prism glass-card-hover glass-shimmer rounded-2xl p-3.5 flex flex-col items-center text-center justify-between transition-all duration-300 hover:border-stone-900/60 hover:bg-white/95"
               style={{ animationDelay: `${idx * 150}ms` }}

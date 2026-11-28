@@ -39,7 +39,8 @@ Allow: /
 
 User-agent: Googlebot-News
 Allow: /
-Allow: /blog/
+Allow: /rohan-ekam-balewadi/
+Allow: /rohan-ekam-balewadi/guides/
 
 User-agent: Google-Extended
 Allow: /

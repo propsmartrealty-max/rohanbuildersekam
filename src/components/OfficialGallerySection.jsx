@@ -126,7 +126,7 @@ export default function OfficialGallerySection() {
                       Official Walkthrough Videos ({OFFICIAL_VIDEOS.length})
                     </h3>
                     <a
-                      href="/rohan-ekam-videos-sample-flat-updates"
+                      href="/rohan-ekam-balewadi/sample-flat-videos"
                       className="text-xs font-semibold text-emerald-800 hover:underline min-h-[44px] inline-flex items-center"
                     >
                       Open Sample Flat &amp; Video Hub &rarr;

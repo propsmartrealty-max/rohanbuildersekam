@@ -69,7 +69,7 @@ export default function Footer() {
               <RohanEkamLogo variant="lockup" />
             </div>
             <p className="text-xs text-stone-600 leading-relaxed max-w-2xl">
-              <strong>Rohan Ekam</strong> is the flagship 13-acre riverfront residential development by <strong>Rohan Builders (India) Pvt. Ltd.</strong> (30+ years, CRISIL DA2+) along the Mula River behind Balewadi High Street, Pune 411045 (PMC limits), conceptualized by <strong>Ar. Sanjay Mohe</strong> (Mindspace Architects). Featuring India’s first Level 14 <em>Ground Floor in the Sky (Double Ground Delight)</em>, Rohan PLUS zero-wastage layouts, and 2, 3, 4 &amp; 4.5 BHK homes from ₹1.45 Cr*. Explore <a href="/rohan-builders-pune-projects" className="text-emerald-900 font-semibold underline hover:text-stone-900">all Rohan Builders Pune projects</a> (Nidita, Harita, Viti, Saroha, Ananta, Abhilasha, Mithila, Leher, Garima &amp; Ishan).
+              <strong>Rohan Ekam</strong> is the flagship 13-acre riverfront residential development by <strong>Rohan Builders (India) Pvt. Ltd.</strong> (30+ years, CRISIL DA2+) along the Mula River behind Balewadi High Street, Pune 411045 (PMC limits), conceptualized by <strong>Ar. Sanjay Mohe</strong> (Mindspace Architects). Featuring India’s first Level 14 <em>Ground Floor in the Sky (Double Ground Delight)</em>, Rohan PLUS zero-wastage layouts, and 2, 3, 4 &amp; 4.5 BHK homes from ₹1.45 Cr*. Explore <a href="/rohan-ekam-balewadi/rohan-builders" className="text-emerald-900 font-semibold underline hover:text-stone-900">all Rohan Builders Pune projects</a> (Nidita, Harita, Viti, Saroha, Ananta, Abhilasha, Mithila, Leher, Garima &amp; Ishan).
             </p>
           </div>
 
@@ -100,18 +100,18 @@ export default function Footer() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-xs">
             <div>
               <h4 className="font-serif font-bold text-stone-900 text-xs uppercase tracking-wider mb-2.5">
-                Micro-Market Clusters
+                Rohan Ekam Balewadi Hub
               </h4>
               <ul className="space-y-1.5 text-xs text-stone-700">
-                <li><a href="/luxury-flats-in-baner-balewadi" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Luxury Flats in Baner Balewadi</a></li>
-                <li><a href="/riverfront-flats-in-pune" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Riverfront Flats in Pune</a></li>
-                <li><a href="/flats-in-baner-pashan-link-road" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Flats in Baner Pashan Link Road</a></li>
-                <li><a href="/flats-in-baner" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Flats in Baner Pune</a></li>
-                <li><a href="/flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Flats in Balewadi</a></li>
-                <li><a href="/flats-near-hinjawadi-it-park" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Flats Near Hinjawadi IT Park</a></li>
-                <li><a href="/flats-in-mahalunge-pune" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Flats in Mahalunge Pune</a></li>
-                <li><a href="/pune-luxury-real-estate" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Pune Luxury Real Estate</a></li>
-                <li><a href="/flats-near-balewadi-stadium-wakad-aundh" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Flats Near Stadium, Wakad &amp; Aundh</a></li>
+                <li><a href="/rohan-ekam-balewadi" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Rohan Ekam Balewadi Overview</a></li>
+                <li><a href="/rohan-ekam-balewadi/baner-balewadi" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Baner Balewadi Residences</a></li>
+                <li><a href="/rohan-ekam-balewadi/mula-riverfront" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Mula Riverfront Homes</a></li>
+                <li><a href="/rohan-ekam-balewadi/baner-pashan-link-road" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Baner Pashan Link Road</a></li>
+                <li><a href="/rohan-ekam-balewadi/baner-corridor" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Near Baner Corridor</a></li>
+                <li><a href="/rohan-ekam-balewadi/hinjawadi-it-park" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Near Hinjawadi IT Park</a></li>
+                <li><a href="/rohan-ekam-balewadi/mahalunge-corridor" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Near Mahalunge Corridor</a></li>
+                <li><a href="/rohan-ekam-balewadi/pune-luxury" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Pune Luxury Real Estate</a></li>
+                <li><a href="/rohan-ekam-balewadi/stadium-wakad-aundh" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Stadium, Wakad &amp; Aundh Access</a></li>
               </ul>
             </div>
 
@@ -120,33 +120,33 @@ export default function Footer() {
                 Rohan Ekam Units &amp; Dossier
               </h4>
               <ul className="space-y-1.5 text-xs text-stone-700">
-                <li><a href="/2-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 2 BHK Price &amp; Plan</a></li>
-                <li><a href="/3-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 3 BHK Floor Plans</a></li>
-                <li><a href="/4-bhk-flats-in-balewadi" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 4 BHK Sky Suites</a></li>
-                <li><a href="/price-and-cost-sheet" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Price &amp; Cost Sheet</a></li>
-                <li><a href="/rohan-ekam-brochure-floor-plans" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Brochure PDF &amp; Plans</a></li>
-                <li><a href="/rohan-ekam-possession-reviews-rera" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam RERA &amp; Possession Date</a></li>
-                <li><a href="/rohan-ekam-amenities-specifications" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Amenities &amp; Specs</a></li>
-                <li><a href="/rohan-ekam-comparison-pros-cons" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Comparison &amp; Reviews</a></li>
-                <li><a href="/rohan-ekam-videos-sample-flat-updates" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Sample Flat &amp; Videos</a></li>
-                <li><a href="/location-balewadi-high-street" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Balewadi Address &amp; Map</a></li>
-                <li><a href="/rohan-builders-pune-projects" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Rohan Builders Pune Projects</a></li>
-                <li><a href="/new-launch-projects-in-balewadi-baner" className="inline-block py-1 hover:text-stone-900 font-medium">New Launch Projects Balewadi-Baner</a></li>
+                <li><a href="/rohan-ekam-balewadi/2-bhk" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 2 BHK Price &amp; Plan</a></li>
+                <li><a href="/rohan-ekam-balewadi/3-bhk" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 3 BHK Floor Plans</a></li>
+                <li><a href="/rohan-ekam-balewadi/4-bhk" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam 4 BHK Sky Suites</a></li>
+                <li><a href="/rohan-ekam-balewadi/price-cost-sheet" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Price &amp; Cost Sheet</a></li>
+                <li><a href="/rohan-ekam-balewadi/brochure-floor-plans" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Brochure PDF &amp; Plans</a></li>
+                <li><a href="/rohan-ekam-balewadi/rera-possession" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam RERA &amp; Possession Date</a></li>
+                <li><a href="/rohan-ekam-balewadi/amenities" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Amenities &amp; Specs</a></li>
+                <li><a href="/rohan-ekam-balewadi/reviews-comparison" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Comparison &amp; Reviews</a></li>
+                <li><a href="/rohan-ekam-balewadi/sample-flat-videos" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Sample Flat &amp; Videos</a></li>
+                <li><a href="/rohan-ekam-balewadi/location-map" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Balewadi Address &amp; Map</a></li>
+                <li><a href="/rohan-ekam-balewadi/rohan-builders" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Rohan Builders Pune Projects</a></li>
+                <li><a href="/rohan-ekam-balewadi/new-launch" className="inline-block py-1 hover:text-stone-900 font-medium">New Launch Balewadi Residences</a></li>
               </ul>
             </div>
 
             <div>
               <h4 className="font-serif font-bold text-stone-900 text-xs uppercase tracking-wider mb-2.5">
-                Real Estate Research
+                Rohan Ekam Research
               </h4>
               <ul className="space-y-1.5 text-xs text-stone-700">
-                <li><a href="/blog" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Knowledge Hub Index &rarr;</a></li>
-                <li><a href="/blog/top-luxury-projects-baner-balewadi" className="inline-block py-1 hover:text-stone-900">Top Luxury Projects Benchmark</a></li>
-                <li><a href="/blog/pune-real-estate-west-vs-east-market-analysis" className="inline-block py-1 hover:text-stone-900">West vs East Pune Market Analysis</a></li>
-                <li><a href="/blog/pune-real-estate-stamp-duty-taxes-rera-guide" className="inline-block py-1 hover:text-stone-900">Pune Stamp Duty &amp; MahaRERA Guide</a></li>
-                <li><a href="/blog/baner-vs-balewadi-real-estate-investment-comparison" className="inline-block py-1 hover:text-stone-900">Baner vs Balewadi Investment ROI</a></li>
-                <li><a href="/blog/pune-luxury-real-estate-market-trends-2026-2027" className="inline-block py-1 hover:text-stone-900">Pune Luxury Trends 2026-2027</a></li>
-                <li><a href="/blog/luxury-penthouses-sky-villas-baner-balewadi" className="inline-block py-1 hover:text-stone-900">Penthouses &amp; Sky Villas</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Balewadi Guides Index &rarr;</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/top-luxury-projects" className="inline-block py-1 hover:text-stone-900">Top Luxury Projects Benchmark</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/west-vs-east-pune" className="inline-block py-1 hover:text-stone-900">West vs East Pune Market Analysis</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/stamp-duty-rera" className="inline-block py-1 hover:text-stone-900">Pune Stamp Duty &amp; MahaRERA Guide</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/baner-vs-balewadi" className="inline-block py-1 hover:text-stone-900">Baner vs Balewadi Investment ROI</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/luxury-market-trends" className="inline-block py-1 hover:text-stone-900">Pune Luxury Trends 2026-2027</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/sky-villas-penthouses" className="inline-block py-1 hover:text-stone-900">Penthouses &amp; Sky Villas</a></li>
               </ul>
             </div>
 
@@ -155,13 +155,27 @@ export default function Footer() {
                 Architecture &amp; NRI Guides
               </h4>
               <ul className="space-y-1.5 text-xs text-stone-700">
-                <li><a href="/blog/why-balewadi-is-pune-top-luxury-real-estate-hub" className="inline-block py-1 hover:text-stone-900">Why Balewadi is #1 Luxury Hub</a></li>
-                <li><a href="/blog/ground-floor-in-the-sky-architectural-monograph" className="inline-block py-1 hover:text-stone-900">Ground Floor in the Sky Architecture</a></li>
-                <li><a href="/blog/rohan-plus-homes-design-science-cross-ventilation" className="inline-block py-1 hover:text-stone-900">Rohan PLUS Science (Air &amp; Light)</a></li>
-                <li><a href="/blog/nri-real-estate-investment-guide-pune-balewadi" className="inline-block py-1 hover:text-stone-900">NRI Investment Guide: West Pune</a></li>
-                <li><a href="/blog/balewadi-high-street-metro-line-3-connectivity-boom" className="inline-block py-1 hover:text-stone-900">Metro Line 3 &amp; High Street Boom</a></li>
-                <li><a href="/blog/2-bhk-3-bhk-4-bhk-carpet-area-price-comparison-balewadi" className="inline-block py-1 hover:text-stone-900">2, 3 &amp; 4 BHK Carpet &amp; Price Guide</a></li>
-                <li><a href="#documents" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Partner RERA: A031262401295</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/balewadi-luxury-hub" className="inline-block py-1 hover:text-stone-900">Why Balewadi is #1 Luxury Hub</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/level-14-sky-ground" className="inline-block py-1 hover:text-stone-900">Ground Floor in the Sky Architecture</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/rohan-plus-homes" className="inline-block py-1 hover:text-stone-900">Rohan PLUS Science (Air &amp; Light)</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/nri-investment" className="inline-block py-1 hover:text-stone-900">NRI Investment Guide: Balewadi</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/balewadi-high-street-metro" className="inline-block py-1 hover:text-stone-900">Metro Line 3 &amp; High Street Boom</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/carpet-area-price" className="inline-block py-1 hover:text-stone-900">2, 3 &amp; 4 BHK Carpet &amp; Price Guide</a></li>
+                <li>
+                  <a
+                    href="/rohan-ekam-balewadi/rera-possession"
+                    onClick={(e) => {
+                      const el = document.getElementById('documents');
+                      if (el) {
+                        e.preventDefault();
+                        el.scrollIntoView({ behavior: 'smooth' });
+                      }
+                    }}
+                    className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900"
+                  >
+                    Partner RERA: A031262401295
+                  </a>
+                </li>
               </ul>
             </div>
           </div>

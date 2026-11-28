@@ -3,14 +3,14 @@ import { Menu, X, Sparkles, ArrowUpRight } from 'lucide-react';
 import RohanEkamLogo from './RohanEkamLogo';
 
 const NAV_LINKS = [
-  { name: 'Sky Deck', href: '#skyGround', sectionId: 'skyGround' },
-  { name: 'PLUS', href: '#plusPhilosophy', sectionId: 'plusPhilosophy' },
-  { name: 'Plans', href: '#floorPlan', sectionId: 'floorPlan' },
-  { name: 'Amenities', href: '#amenities', sectionId: 'amenities' },
-  { name: 'Location', href: '#location', sectionId: 'location' },
-  { name: 'Gallery', href: '#gallery', sectionId: 'gallery' },
-  { name: 'Cost', href: '#financialSuite', sectionId: 'financialSuite' },
-  { name: 'Blog', href: '/blog', sectionId: null },
+  { name: 'Sky Deck', href: '/rohan-ekam-balewadi/guides/level-14-sky-ground', sectionId: 'skyGround' },
+  { name: 'PLUS', href: '/rohan-ekam-balewadi/guides/rohan-plus-homes', sectionId: 'plusPhilosophy' },
+  { name: 'Plans', href: '/rohan-ekam-balewadi/brochure-floor-plans', sectionId: 'floorPlan' },
+  { name: 'Amenities', href: '/rohan-ekam-balewadi/amenities', sectionId: 'amenities' },
+  { name: 'Location', href: '/rohan-ekam-balewadi/location-map', sectionId: 'location' },
+  { name: 'Gallery', href: '/rohan-ekam-balewadi/sample-flat-videos', sectionId: 'gallery' },
+  { name: 'Cost', href: '/rohan-ekam-balewadi/price-cost-sheet', sectionId: 'financialSuite' },
+  { name: 'Guides', href: '/rohan-ekam-balewadi/guides', sectionId: null },
 ];
 
 export default function Navbar({ onOpenVipModal }) {
@@ -18,6 +18,17 @@ export default function Navbar({ onOpenVipModal }) {
   const [scrollProgress, setScrollProgress] = useState(0);
   const [activeSection, setActiveSection] = useState('skyGround');
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  const handleSectionNavigation = (e, sectionId) => {
+    setIsMobileMenuOpen(false);
+    if (!sectionId) return;
+    const el = document.getElementById(sectionId);
+    if (el) {
+      e.preventDefault();
+      el.scrollIntoView({ behavior: 'smooth' });
+      setActiveSection(sectionId);
+    }
+  };
 
   useEffect(() => {
     const sectionIds = NAV_LINKS.map((l) => l.sectionId).filter(Boolean);
@@ -77,6 +88,7 @@ export default function Navbar({ onOpenVipModal }) {
                 <a
                   key={link.name}
                   href={link.href}
+                  onClick={(e) => handleSectionNavigation(e, link.sectionId)}
                   className={`shrink-0 whitespace-nowrap rounded-full px-2.5 xl:px-3.5 text-[10.5px] xl:text-[11px] font-semibold uppercase tracking-[0.04em] xl:tracking-wider transition-all duration-300 min-h-[44px] inline-flex items-center ${
                     isActive
                       ? 'bg-stone-900 text-amber-300 shadow-sm'
@@ -93,7 +105,8 @@ export default function Navbar({ onOpenVipModal }) {
           <div className="flex flex-nowrap items-center gap-1.5 sm:gap-2 shrink-0 whitespace-nowrap">
             {/* Compact RERA + Starting Price Telemetry Chip */}
             <a
-              href="#documents"
+              href="/rohan-ekam-balewadi/rera-possession"
+              onClick={(e) => handleSectionNavigation(e, 'documents')}
               aria-label="Verify MahaRERA registration P52100052298"
               className="hidden 2xl:inline-flex items-center gap-1.5 text-[11px] font-mono font-semibold text-emerald-950 bg-emerald-950/[0.05] hover:bg-emerald-950/[0.1] border border-emerald-700/20 px-3 rounded-full min-h-[44px] whitespace-nowrap transition-colors"
             >
@@ -155,7 +168,7 @@ export default function Navbar({ onOpenVipModal }) {
               <a
                 key={link.name}
                 href={link.href}
-                onClick={() => setIsMobileMenuOpen(false)}
+                onClick={(e) => handleSectionNavigation(e, link.sectionId)}
                 className="text-xs font-semibold uppercase tracking-wider text-stone-800 hover:text-stone-950 px-3.5 py-2.5 min-h-[44px] flex items-center justify-between rounded-2xl bg-white/80 hover:bg-white border border-stone-200/70 transition-colors whitespace-nowrap"
               >
                 <span>{link.name}</span>

@@ -72,12 +72,13 @@ export default function AppLayout({
 
   return (
     <div className="min-h-screen bg-[#F5F2EB] text-stone-900 flex flex-col relative selection:bg-stone-900 selection:text-white pb-14 overflow-x-hidden">
-      <a
-        href="#main-content"
+      <button
+        type="button"
+        onClick={() => document.getElementById('main-content')?.focus()}
         className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2.5 focus:bg-stone-900 focus:text-white focus:rounded-xl focus:shadow-xl focus:font-semibold focus:text-xs"
       >
         Skip to main content
-      </a>
+      </button>
 
       <Navbar onOpenVipModal={() => openVipModalWithConfig('3bhk-type1')} />
 

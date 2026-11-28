@@ -41,7 +41,7 @@ def find_jsx_tags(content, tag_name):
             pos = idx + 1
     return tags
 
-html_files = glob.glob('public/*.html') + glob.glob('public/**/*.html') + ['index.html']
+html_files = sorted(glob.glob('public/**/*.html', recursive=True) + ['index.html'])
 missing_buttons = []
 for fp in html_files:
     with open(fp, 'r', encoding='utf-8') as f:
