@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://rohanbuildersekam.com/</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/hero-riverfront.webp</image:loc>
       <image:title>Rohan Ekam 13-Acre Riverfront Sanctuary Balewadi Pune</image:title>
@@ -46,12 +50,74 @@
       <image:title>Rohan Ekam Colorful Brand Insignia</image:title>
       <image:caption>Radiant Didone brand identity.</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/project-walkthrough.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Official Project Walkthrough</video:title>
+      <video:description>Complete architectural walkthrough of Rohan Ekam 13-acre Mula riverfront sanctuary in Balewadi, Pune by Ar. Sanjay Mohe.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/UdA6Qm7GVsI</video:player_loc>
+      <video:duration>220</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/location-highlights.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Location Highlights &amp; Balewadi Connectivity</video:title>
+      <video:description>Proximity tour showing Balewadi High Street (5 mins), Pune Metro Line 3 Station (4 mins), and Hinjawadi IT Park express route.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/5Z1m4PUAnhM</video:player_loc>
+      <video:duration>135</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/panoramic-floor.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Panoramic River &amp; Level 14 Sky Floor View</video:title>
+      <video:description>360-degree elevated view of the Mula River and Level 14 Ground Floor in the Sky across 9 residential towers.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/3HVmzbfTTf0</video:player_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/design-concept.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Design Concept by Ar. Sanjay Mohe</video:title>
+      <video:description>Mindspace Architects founder Ar. Sanjay Mohe explains the Level 14 sky bridge geometry and cascading riverfront lawns.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/TMtQ0Jlb5kQ</video:player_loc>
+      <video:duration>150</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/landscape-concept.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Landscape Concept &amp; Riverfront Promenade</video:title>
+      <video:description>Architectural overview of the 1.2 km Mula riverfront boardwalk, sloping turf lawns, and biophilic podium gardens.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/7b6zdXHmHJo</video:player_loc>
+      <video:duration>125</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/architectural-walkthrough.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Architectural 3D Walkthrough</video:title>
+      <video:description>Detailed 3D elevation visualization of Rohan PLUS cross-ventilated towers and Double Ground Delight amenities.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/XYEwRvZYwpM</video:player_loc>
+      <video:duration>170</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-balewadi</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-balewadi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-balewadi" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/hero-riverfront.webp</image:loc>
       <image:title>Luxury Flats in Baner Balewadi - Rohan Ekam</image:title>
@@ -60,9 +126,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/mula-riverfront</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/mula-riverfront" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/mula-riverfront" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/hero-riverfront.webp</image:loc>
       <image:title>Riverfront Flats in Pune along Mula River</image:title>
@@ -71,9 +139,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-pashan-link-road</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-pashan-link-road" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-pashan-link-road" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/master-plan.webp</image:loc>
       <image:title>Flats in Baner Pashan Link Road Location</image:title>
@@ -82,9 +152,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/hinjawadi-it-park</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/hinjawadi-it-park" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/hinjawadi-it-park" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/hero-riverfront.webp</image:loc>
       <image:title>Flats Near Hinjawadi IT Park Phase 1 and 2</image:title>
@@ -93,9 +165,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/mahalunge-corridor</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/mahalunge-corridor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/mahalunge-corridor" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/hero-riverfront.webp</image:loc>
       <image:title>Flats in Mahalunge Mula Riverfront</image:title>
@@ -104,9 +178,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-corridor</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-corridor" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-corridor" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/hero-riverfront.webp</image:loc>
       <image:title>Flats in Baner Pune</image:title>
@@ -115,9 +191,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/pune-luxury</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/pune-luxury" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/pune-luxury" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/master-plan.webp</image:loc>
       <image:title>Pune Luxury Real Estate Benchmark</image:title>
@@ -126,9 +204,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/hero-riverfront.webp</image:loc>
       <image:title>Flats in Balewadi Pune</image:title>
@@ -137,9 +217,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/2-bhk</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/2-bhk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/2-bhk" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/plan-2bhk.webp</image:loc>
       <image:title>2 BHK Luxury Floor Plan Balewadi</image:title>
@@ -148,9 +230,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/3-bhk</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/3-bhk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/3-bhk" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/plan-3bhk-1.webp</image:loc>
       <image:title>3 BHK Premium Floor Plan Balewadi</image:title>
@@ -159,9 +243,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/4-bhk</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/4-bhk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/4-bhk" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/plan-4bhk.webp</image:loc>
       <image:title>4 BHK Sky Suite Penthouse Layout</image:title>
@@ -170,9 +256,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/price-cost-sheet</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/price-cost-sheet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/price-cost-sheet" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-02.webp</image:loc>
       <image:title>Rohan Ekam Price List and Cost Sheet Balewadi Pune</image:title>
@@ -181,9 +269,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/location-map</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/location-map" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/location-map" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-05.webp</image:loc>
       <image:title>Rohan Ekam Location Connectivity Map Balewadi High Street</image:title>
@@ -192,9 +282,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/rohan-builders</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/rohan-builders" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/rohan-builders" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/architect-sanjay-mohe.webp</image:loc>
       <image:title>Rohan Builders and Ar. Sanjay Mohe Residential Legacy Pune</image:title>
@@ -203,9 +295,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.88</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-01.webp</image:loc>
       <image:title>Rohan Ekam Real Estate Research Hub and Market Monographs</image:title>
@@ -214,9 +308,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/top-luxury-projects</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/top-luxury-projects" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/top-luxury-projects" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-06.webp</image:loc>
       <image:title>Top Luxury Residential Projects in Baner and Balewadi Pune</image:title>
@@ -225,9 +321,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/west-vs-east-pune</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/west-vs-east-pune" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/west-vs-east-pune" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-07.webp</image:loc>
       <image:title>West Pune vs East Pune Real Estate Market ROI Comparison</image:title>
@@ -236,9 +334,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/stamp-duty-rera</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/stamp-duty-rera" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/stamp-duty-rera" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/qr-phase1.webp</image:loc>
       <image:title>Pune Real Estate Stamp Duty Taxes and MahaRERA Registration Guide</image:title>
@@ -247,9 +347,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/baner-vs-balewadi</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/baner-vs-balewadi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/baner-vs-balewadi" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-08.webp</image:loc>
       <image:title>Baner vs Balewadi Property Investment Comparison</image:title>
@@ -258,9 +360,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/luxury-market-trends</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/luxury-market-trends" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/luxury-market-trends" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-09.webp</image:loc>
       <image:title>Pune Luxury Real Estate Market Trends 2026-2027</image:title>
@@ -269,9 +373,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/sky-villas-penthouses</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/sky-villas-penthouses" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/sky-villas-penthouses" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/plan-4bhk-2.webp</image:loc>
       <image:title>Luxury Penthouses and 4 BHK Sky Villas in Baner Balewadi</image:title>
@@ -280,9 +386,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-luxury-hub</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-luxury-hub" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-luxury-hub" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-10.webp</image:loc>
       <image:title>Why Balewadi is Pune Top Luxury Real Estate Hub</image:title>
@@ -291,9 +399,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/level-14-sky-ground</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/level-14-sky-ground" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/level-14-sky-ground" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-03.webp</image:loc>
       <image:title>Ground Floor in the Sky Level 14 Architectural Monograph</image:title>
@@ -302,9 +412,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/rohan-plus-homes</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/rohan-plus-homes" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/rohan-plus-homes" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-11.webp</image:loc>
       <image:title>Rohan PLUS Homes Cross Ventilation and Daylight Science</image:title>
@@ -313,9 +425,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/nri-investment</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/nri-investment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/nri-investment" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-12.webp</image:loc>
       <image:title>NRI Real Estate Investment Guide Balewadi Pune</image:title>
@@ -324,9 +438,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-high-street-metro</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-high-street-metro" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-high-street-metro" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-13.webp</image:loc>
       <image:title>Balewadi High Street and Pune Metro Line 3 Connectivity Boom</image:title>
@@ -335,9 +451,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/carpet-area-price</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/carpet-area-price" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/carpet-area-price" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-14.webp</image:loc>
       <image:title>2 BHK 3 BHK 4 BHK Carpet Area and Price Comparison Balewadi</image:title>
@@ -346,9 +464,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/privacy-policy</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/privacy-policy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/privacy-policy" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/rohan-ekam-logo.png</image:loc>
       <image:title>Rohan Ekam Privacy Policy DPDP Compliance</image:title>
@@ -357,9 +477,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/terms</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/terms" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/rohan-ekam-logo.png</image:loc>
       <image:title>Rohan Ekam Terms of Use</image:title>
@@ -368,9 +490,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/disclaimer</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.50</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/disclaimer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/disclaimer" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/qr-phase1.webp</image:loc>
       <image:title>Rohan Ekam MahaRERA Statutory Disclaimer</image:title>
@@ -379,9 +503,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/brochure-floor-plans</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/brochure-floor-plans" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/brochure-floor-plans" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/master-plan.webp</image:loc>
       <image:title>Rohan Ekam Official Brochure PDF and Verified Floor Plans</image:title>
@@ -390,9 +516,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/rera-possession</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/rera-possession" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/rera-possession" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/qr-phase1.webp</image:loc>
       <image:title>Rohan Ekam Possession Schedule Reviews and MahaRERA Verification</image:title>
@@ -401,9 +529,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/new-launch</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/new-launch" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/new-launch" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-01.webp</image:loc>
       <image:title>New Launch and Upcoming Residential Projects in Balewadi Baner 2026</image:title>
@@ -412,9 +542,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/stadium-wakad-aundh</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.90</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/stadium-wakad-aundh" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/stadium-wakad-aundh" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-05.webp</image:loc>
       <image:title>Flats Near Balewadi Stadium Wakad Sus Road and Aundh</image:title>
@@ -423,20 +555,84 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/sample-flat-videos</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.92</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/sample-flat-videos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/sample-flat-videos" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/videos/project-walkthrough.webp</image:loc>
       <image:title>Rohan Ekam Video Walkthroughs Sample Flat Tour and Construction Updates</image:title>
       <image:caption>Official architectural walkthrough videos, sample flat interior overview, and MahaRERA certificate verification.</image:caption>
     </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/project-walkthrough.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Official Project Walkthrough</video:title>
+      <video:description>Complete architectural walkthrough of Rohan Ekam 13-acre Mula riverfront sanctuary in Balewadi, Pune by Ar. Sanjay Mohe.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/UdA6Qm7GVsI</video:player_loc>
+      <video:duration>220</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/location-highlights.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Location Highlights &amp; Balewadi Connectivity</video:title>
+      <video:description>Proximity tour showing Balewadi High Street (5 mins), Pune Metro Line 3 Station (4 mins), and Hinjawadi IT Park express route.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/5Z1m4PUAnhM</video:player_loc>
+      <video:duration>135</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/panoramic-floor.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Panoramic River &amp; Level 14 Sky Floor View</video:title>
+      <video:description>360-degree elevated view of the Mula River and Level 14 Ground Floor in the Sky across 9 residential towers.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/3HVmzbfTTf0</video:player_loc>
+      <video:duration>105</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/design-concept.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Design Concept by Ar. Sanjay Mohe</video:title>
+      <video:description>Mindspace Architects founder Ar. Sanjay Mohe explains the Level 14 sky bridge geometry and cascading riverfront lawns.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/TMtQ0Jlb5kQ</video:player_loc>
+      <video:duration>150</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/landscape-concept.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Landscape Concept &amp; Riverfront Promenade</video:title>
+      <video:description>Architectural overview of the 1.2 km Mula riverfront boardwalk, sloping turf lawns, and biophilic podium gardens.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/7b6zdXHmHJo</video:player_loc>
+      <video:duration>125</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rohanbuildersekam.com/images/optimized/videos/architectural-walkthrough.webp</video:thumbnail_loc>
+      <video:title>Rohan Ekam Architectural 3D Walkthrough</video:title>
+      <video:description>Detailed 3D elevation visualization of Rohan PLUS cross-ventilated towers and Double Ground Delight amenities.</video:description>
+      <video:player_loc allow_embed="yes">https://www.youtube.com/embed/XYEwRvZYwpM</video:player_loc>
+      <video:duration>170</video:duration>
+      <video:publication_date>2026-11-23T12:00:00+05:30</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:live>no</video:live>
+    </video:video>
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/amenities</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/amenities" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/amenities" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/gallery-03.webp</image:loc>
       <image:title>Rohan Ekam Amenities &amp; Level 14 Sky Ground Specifications</image:title>
@@ -445,9 +641,11 @@
   </url>
   <url>
     <loc>https://rohanbuildersekam.com/rohan-ekam-balewadi/reviews-comparison</loc>
-    <lastmod>2026-11-28T21:30:00+05:30</lastmod>
+    <lastmod>2026-11-28T23:10:00+05:30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en-IN" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/reviews-comparison" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rohanbuildersekam.com/rohan-ekam-balewadi/reviews-comparison" />
     <image:image>
       <image:loc>https://rohanbuildersekam.com/images/optimized/hero-riverfront.webp</image:loc>
       <image:title>Rohan Ekam vs West Pune Luxury Projects Comparison Scorecard</image:title>

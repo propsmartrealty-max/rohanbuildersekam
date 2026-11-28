@@ -66,7 +66,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-2 space-y-3">
             <div className="mb-2">
-              <RohanEkamLogo variant="lockup" />
+              <RohanEkamLogo variant="lockup" size="lg" />
             </div>
             <p className="text-xs text-stone-600 leading-relaxed max-w-2xl">
               <strong>Rohan Ekam</strong> is the flagship 13-acre riverfront residential development by <strong>Rohan Builders (India) Pvt. Ltd.</strong> (30+ years, CRISIL DA2+) along the Mula River behind Balewadi High Street, Pune 411045 (PMC limits), conceptualized by <strong>Ar. Sanjay Mohe</strong> (Mindspace Architects). Featuring India’s first Level 14 <em>Ground Floor in the Sky (Double Ground Delight)</em>, Rohan PLUS zero-wastage layouts, and 2, 3, 4 &amp; 4.5 BHK homes from ₹1.45 Cr*. Explore <a href="/rohan-ekam-balewadi/rohan-builders" className="text-emerald-900 font-semibold underline hover:text-stone-900">all Rohan Builders Pune projects</a> (Nidita, Harita, Viti, Saroha, Ananta, Abhilasha, Mithila, Leher, Garima &amp; Ishan).

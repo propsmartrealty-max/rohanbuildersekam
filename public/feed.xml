@@ -5,8 +5,9 @@
     <link>https://rohanbuildersekam.com/</link>
     <description>Latest project updates, architectural releases, floor plans, and pricing for Rohan Ekam by Rohan Builders in the Baner-Balewadi corridor, Pune.</description>
     <language>en-in</language>
-    <lastBuildDate>Sat, 28 Nov 2026 21:30:00 +0530</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:10:00 +0530</lastBuildDate>
     <atom:link href="https://rohanbuildersekam.com/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
 
     
     <item>

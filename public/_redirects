@@ -1,6 +1,9 @@
 # Explicit Cloudflare Pages Redirect Rules (No blanket catch-all to avoid Google Soft-404s)
 # Clean Rohan Ekam Balewadi hierarchy without hashes or trailing slashes
 /home    /    301
+/index    /    301
+/rohan-ekam-balewadi/index    /rohan-ekam-balewadi    301
+/rohan-ekam-balewadi/guides/index    /rohan-ekam-balewadi/guides    301
 /rohan-ekam-balewadi/    /rohan-ekam-balewadi    301
 /rohan-ekam-balewadi/guides/    /rohan-ekam-balewadi/guides    301
 /2-bhk-flats-in-balewadi    /rohan-ekam-balewadi/2-bhk    301
