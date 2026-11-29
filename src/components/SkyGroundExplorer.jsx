@@ -161,7 +161,7 @@ export default function SkyGroundExplorer({ onOpenVipModal }) {
                   src={currentRealm.image}
                   srcSet={getImageSrcSet(currentRealm.image)}
                   sizes="(max-width: 1024px) 92vw, 680px"
-                  alt={currentRealm.name}
+                  alt={`${currentRealm.name} — Rohan Ekam Balewadi ${currentRealm.level} architectural view by Ar. Sanjay Mohe`}
                   width="800"
                   height="352"
                   loading="lazy"

@@ -10,6 +10,7 @@ Upgrades applied idempotently across all 38 canonical routes:
 6. Comprehensive automated Google Technical SEO Audit across all HTML, XML, JSON-LD, and redirects.
 """
 
+import glob
 import json
 import os
 import re
@@ -110,10 +111,10 @@ def upgrade_static_pages():
         orig = txt
         canonical_url = file_to_url(path)
 
-        # 1. Replace static top-nav logo SVG + redundant text span with authentic crisp WebP wordmark
+        # 1. Replace static top-nav logo SVG + redundant text span with authentic crisp WebP wordmark across all 34 pages
         txt = re.sub(
-            r'<a href="/" class="brand-link">\s*<img\s+src="/rohan-ekam-logo(?:-nav\.webp|\.svg)"[^>]*>\s*(?:<span>Rohan Ekam</span>)?\s*</a>',
-            '<a href="/" class="brand-link" aria-label="Rohan Ekam Balewadi Home">\n          <img src="/rohan-ekam-logo-nav.webp" alt="Rohan Ekam Balewadi Official Logo" width="77" height="42" style="height: 42px; width: auto;" />\n        </a>',
+            r'<a[^>]*class="brand-link"[^>]*>\s*<img\s+src="/rohan-ekam-logo(?:-nav\.webp|\.svg)"[^>]*>\s*(?:<span>.*?</span>\s*)?</a>',
+            '<a href="/" class="brand-link" aria-label="Rohan Ekam Balewadi Home">\n          <img src="/rohan-ekam-logo-nav.webp" alt="Rohan Ekam Balewadi Pune by Rohan Builders — Official Logo" width="77" height="42" style="height: 42px; width: auto;" />\n        </a>',
             txt,
             flags=re.S,
         )
@@ -271,20 +272,229 @@ def upgrade_feed_xml():
     print("Upgraded public/feed.xml with Google WebSub (PubSubHubbub) hub endpoint.")
 
 
+def discover_canonical_routes():
+    routes = ["/"]
+    for p in discover_indexable_static_files():
+        rel = "/" + p[len("public/") : -len(".html")]
+        routes.append(rel)
+    return routes
+
+
+def upgrade_headers_canonical_protection():
+    routes = discover_canonical_routes()
+    lines = [
+        "# ==============================================================================",
+        "# ENTERPRISE-GRADE CLOUDFLARE EDGE INFRASTRUCTURE HEADERS",
+        "# Domain: rohanbuildersekam.com (Zone: 89ee1144bc371c5c322b749de98dd2b5)",
+        "# Hardened for Google Search Central Canonical Consistency & Preview Noindex",
+        "# ==============================================================================",
+        "",
+        "# Global Edge Security & Discovery Policies (No global X-Robots-Tag to protect 404 & pages.dev)",
+        "/*",
+        "  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload",
+        "  X-Content-Type-Options: nosniff",
+        "  X-Frame-Options: SAMEORIGIN",
+        "  X-XSS-Protection: 1; mode=block",
+        "  Referrer-Policy: strict-origin-when-cross-origin",
+        "  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()",
+        "  Cross-Origin-Opener-Policy: same-origin-allow-popups",
+        "  Access-Control-Allow-Origin: *",
+        "  Content-Language: en-IN",
+        '  Link: </sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml", </.well-known/ard.json>; rel="ard", </.well-known/ai-catalog.json>; rel="ai-catalog", </llms.txt>; rel="describedby"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown"',
+        "",
+        "# Explicit Per-Route Canonical Link & Indexing Headers (Apex Domain Only)",
+    ]
+    for route in routes:
+        max_age = 3600 if route in {"/privacy-policy", "/terms", "/disclaimer"} else 300
+        canonical = f"{BASE_URL}{route}"
+        lines.extend([
+            f"{BASE_URL}{route}",
+            f"  Cache-Control: public, max-age={max_age}, stale-while-revalidate=86400",
+            f'  Link: <{canonical}>; rel="canonical"',
+            "  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        ])
+
+    lines.extend([
+        "",
+        "# Strictly Prevent Indexing of Error Templates",
+        "/404",
+        "  ! X-Robots-Tag",
+        "  X-Robots-Tag: noindex, follow",
+        "  Cache-Control: public, max-age=300",
+        "/404.html",
+        "  ! X-Robots-Tag",
+        "  X-Robots-Tag: noindex, follow",
+        "  Cache-Control: public, max-age=300",
+        "",
+        "# Search Engine Crawl & Syndication Directives",
+        "/sitemap.xml",
+        "  Content-Type: application/xml; charset=utf-8",
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
+        "  Access-Control-Allow-Origin: *",
+        "  X-Robots-Tag: all",
+        "/feed.xml",
+        "  Content-Type: application/rss+xml; charset=utf-8",
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
+        "  Access-Control-Allow-Origin: *",
+        "  X-Robots-Tag: all",
+        "/robots.txt",
+        "  Content-Type: text/plain; charset=utf-8",
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
+        "  Access-Control-Allow-Origin: *",
+        "  X-Robots-Tag: all",
+        "",
+        "# IndexNow Protocol Token",
+        "/89ee1144bc371c5c322b749de98dd2b5.txt",
+        "  Content-Type: text/plain; charset=utf-8",
+        "  Cache-Control: public, max-age=86400",
+        "  Access-Control-Allow-Origin: *",
+        "",
+        "# Agentic Browsing & AI Machine-Readable Specifications",
+        "/llms.txt",
+        "  Content-Type: text/markdown; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/llms-full.txt",
+        "  Content-Type: text/markdown; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/ai-catalog.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/ard.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/ai-catalog.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/ard.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/mcp-card.json",
+        "  Content-Type: application/mcp-server-card+json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/ai-plugin.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/openapi.yaml",
+        "  Content-Type: text/yaml; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "",
+        "# RFC 9116 Security Policy & Web App Manifest",
+        "/.well-known/security.txt",
+        "  Content-Type: text/plain; charset=utf-8",
+        "  Cache-Control: public, max-age=604800",
+        "  Access-Control-Allow-Origin: *",
+        "/site.webmanifest",
+        "  Content-Type: application/manifest+json; charset=utf-8",
+        "  Cache-Control: public, max-age=604800, stale-while-revalidate=86400",
+        "  Access-Control-Allow-Origin: *",
+        "",
+        "# High-Performance Immutable Static Assets (Vite Fingerprinted Bundles, Fonts & WebP)",
+        "/assets/*",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "  Access-Control-Allow-Origin: *",
+        "/fonts/*",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "  Access-Control-Allow-Origin: *",
+        "/images/*",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "  Access-Control-Allow-Origin: *",
+        "",
+        "# Static Brand Imagery & Icons (1-Year Immutable Cache for PageSpeed)",
+        "/*.woff2",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "  Access-Control-Allow-Origin: *",
+        "/*.webp",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "  Access-Control-Allow-Origin: *",
+        "/*.png",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "  Access-Control-Allow-Origin: *",
+        "/*.svg",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "  Access-Control-Allow-Origin: *",
+        "/*.jpg",
+        "  Cache-Control: public, max-age=31536000, immutable",
+        "  Access-Control-Allow-Origin: *",
+        "",
+        "# Brand Favicons & Wordmarks Revalidate Promptly on Updates",
+        "/favicon*",
+        "  Cache-Control: public, max-age=3600, must-revalidate",
+        "  Access-Control-Allow-Origin: *",
+        "/*.ico",
+        "  Cache-Control: public, max-age=3600, must-revalidate",
+        "  Access-Control-Allow-Origin: *",
+        "/rohan-ekam-logo*",
+        "  Cache-Control: public, max-age=3600, must-revalidate",
+        "  Access-Control-Allow-Origin: *",
+        "",
+        "# Strictly Noindex Cloudflare Pages Staging / Preview Subdomains (Eliminates Duplicate Host Indexing)",
+        "https://rohanbuildersekam.pages.dev/*",
+        "  ! X-Robots-Tag",
+        "  X-Robots-Tag: noindex, nofollow",
+        "https://*.rohanbuildersekam.pages.dev/*",
+        "  ! X-Robots-Tag",
+        "  X-Robots-Tag: noindex, nofollow",
+    ])
+    with open("public/_headers", "w", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
+    print(f"Upgraded public/_headers with per-route canonical Link headers and pages.dev noindex guard.")
+
+
 def upgrade_redirects_cleanliness():
     with open("public/_redirects", "r", encoding="utf-8") as f:
-        lines = [ln.rstrip("\n") for ln in f]
-    extra_rules = [
-        "/index    /    301",
-        "/rohan-ekam-balewadi/index    /rohan-ekam-balewadi    301",
-        "/rohan-ekam-balewadi/guides/index    /rohan-ekam-balewadi/guides    301",
+        existing_lines = [ln.strip() for ln in f if ln.strip() and not ln.strip().startswith("#")]
+
+    ordered_rules = {}
+    def add_rule(src: str, dst: str, code: str = "301"):
+        if src == dst:
+            return
+        if src not in ordered_rules:
+            ordered_rules[src] = f"{src}    {dst}    {code}"
+
+    # Home & index normalization rules first
+    add_rule("/home", "/")
+    add_rule("/home/", "/")
+    add_rule("/index", "/")
+    add_rule("/index.html", "/")
+    add_rule("/blog.html", "/rohan-ekam-balewadi/guides")
+    add_rule("/blog/index", "/rohan-ekam-balewadi/guides")
+    add_rule("/blog/index.html", "/rohan-ekam-balewadi/guides")
+
+    # Preserve existing explicit redirects & add .html legacy equivalents
+    for ln in existing_lines:
+        parts = ln.split()
+        if len(parts) == 3:
+            src, dst, code = parts
+            add_rule(src, dst, code)
+            if not src.endswith("/") and not src.endswith(".html") and "." not in os.path.basename(src):
+                add_rule(f"{src}.html", dst, code)
+
+    # Enforce trailing-slash, /index, /index.html, and .html -> clean canonical 301 for all 37 non-root routes
+    for route in discover_canonical_routes():
+        if route == "/":
+            continue
+        add_rule(f"{route}/", route)
+        add_rule(f"{route}/index", route)
+        add_rule(f"{route}/index.html", route)
+        add_rule(f"{route}.html", route)
+
+    header_comments = [
+        "# Explicit Cloudflare Pages Redirect Rules (No blanket catch-all to avoid Google Soft-404s)",
+        "# Clean Rohan Ekam Balewadi hierarchy without hashes, trailing slashes, .html, or /index duplicates",
     ]
-    insert_at = 3
-    for r in reversed(extra_rules):
-        if r not in lines:
-            lines.insert(insert_at, r)
+    out = header_comments + list(ordered_rules.values())
     with open("public/_redirects", "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
+        f.write("\n".join(out) + "\n")
+    print(f"Upgraded public/_redirects with {len(ordered_rules)} canonical 301 path rules.")
 
 
 def validate_enterprise_indexing():
@@ -308,10 +518,40 @@ def validate_enterprise_indexing():
         errors.append("feed.xml missing WebSub hub https://pubsubhubbub.appspot.com/")
 
     headers = open("public/_headers", "r", encoding="utf-8").read()
+    header_rules = [ln for ln in headers.splitlines() if ln.strip() and not ln.startswith("#") and not ln.startswith(" ") and not ln.startswith("\t")]
+    if len(header_rules) >= 100:
+        errors.append(f"Cloudflare _headers rule count {len(header_rules)} reaches or exceeds 100 limit")
+    if "/* " in headers:
+        errors.append("C-style /* ... */ comment left inside public/_headers")
     if 'rel="sitemap"' not in headers or 'X-Robots-Tag: noindex, follow' not in headers:
         errors.append("_headers missing Link sitemap header or 404 noindex header")
+    if "https://rohanbuildersekam.pages.dev/*" not in headers or "X-Robots-Tag: noindex, nofollow" not in headers:
+        errors.append("_headers missing pages.dev noindex protection")
+    for route in discover_canonical_routes():
+        canonical = f"{BASE_URL}{route}"
+        if f'Link: <{canonical}>; rel="canonical"' not in headers:
+            errors.append(f"_headers missing Link canonical header for {route}")
+
+    # Validate zero www. / http:// leaks across entire repo (excluding _headers explicit pages.dev noindex rule)
+    scan_files = (
+        ["index.html"]
+        + sorted(glob.glob("src/**/*.*", recursive=True))
+        + sorted(glob.glob("public/**/*.*", recursive=True))
+    )
+    for sf in scan_files:
+        if not os.path.isfile(sf) or not any(sf.endswith(e) for e in (".html", ".jsx", ".js", ".xml", ".txt", ".json", ".yaml", ".webmanifest")):
+            continue
+        content = open(sf, "r", encoding="utf-8").read()
+        if "www.rohanbuildersekam" in content or "http://rohanbuildersekam" in content or ".pages.dev" in content:
+            errors.append(f"Non-canonical host or protocol leak in {sf}")
+
+    # Validate 404.html has NO canonical and HAS noindex, follow
+    page_404 = open("public/404.html", "r", encoding="utf-8").read()
+    if 'rel="canonical"' in page_404 or "noindex, follow" not in page_404:
+        errors.append("public/404.html must omit rel=canonical and declare noindex, follow")
 
     all_html = ["index.html"] + discover_indexable_static_files()
+    static_img_count = 0
     for p in all_html:
         txt = open(p, "r", encoding="utf-8").read()
         expected_url = file_to_url(p)
@@ -321,18 +561,44 @@ def validate_enterprise_indexing():
             errors.append(f"Missing hreflang en-IN in {p}")
         if f'<link rel="alternate" hreflang="x-default" href="{expected_url}"' not in txt:
             errors.append(f"Missing hreflang x-default in {p}")
+        if f'<meta property="og:url" content="{expected_url}"' not in txt:
+            errors.append(f"Missing or mismatched og:url in {p}: expected {expected_url}")
         if 'type="speculationrules"' not in txt:
             errors.append(f"Missing Chrome Speculation Rules in {p}")
         if 'href="https://rohanbuildersekam.com/feed.xml"' not in txt:
             errors.append(f"Missing RSS feed autodiscovery in {p}")
+        if "/rohan-ekam-logo.svg" in txt:
+            errors.append(f"Legacy /rohan-ekam-logo.svg still referenced in {p}")
 
         for href in re.findall(r'href=["\']([^"\']*)["\']', txt):
             if "#" in href and not href.startswith("mailto:") and not href.startswith("tel:"):
                 errors.append(f"Hash href found in {p}: {href}")
 
+        # Validate every static <img> tag alt attribute
+        for img_m in re.finditer(r"<img\b[^>]*>", txt, re.S):
+            static_img_count += 1
+            tag = img_m.group(0)
+            alt_m = re.search(r'\balt=(["\'])(.*?)\1', tag, re.S)
+            if not alt_m:
+                errors.append(f"Missing alt attribute on <img> in {p}: {tag[:80]}")
+            else:
+                alt_val = alt_m.group(2).strip()
+                if alt_val == "":
+                    if 'aria-hidden="true"' not in tag:
+                        errors.append(f"Empty alt without aria-hidden=\"true\" in {p}: {tag[:80]}")
+                elif len(alt_val) < 28 or alt_val == "Rohan Ekam Insignia":
+                    errors.append(f"Weak/short alt text ({alt_val!r}) in {p}")
+
         for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', txt, re.S):
             data = json.loads(m.group(1))
             for node in data.get("@graph", []):
+                ntype = node.get("@type")
+                if ntype in ("WebPage", "CollectionPage") and node.get("url") != expected_url:
+                    errors.append(f"JSON-LD {ntype}.url mismatch in {p}: {node.get('url')} != {expected_url}")
+                if ntype == "BreadcrumbList":
+                    items = node.get("itemListElement", [])
+                    if items and p != "index.html" and items[-1].get("item") != expected_url:
+                        errors.append(f"JSON-LD BreadcrumbList last item mismatch in {p}: {items[-1].get('item')} != {expected_url}")
                 offers = node.get("offers")
                 offer_list = offers if isinstance(offers, list) else ([offers] if isinstance(offers, dict) else [])
                 for off in offer_list:
@@ -341,6 +607,22 @@ def validate_enterprise_indexing():
                             errors.append(f"Offer missing validFrom in {p}")
                         if not off.get("priceValidUntil"):
                             errors.append(f"Offer missing priceValidUntil in {p}")
+
+    # Validate React JSX <img> alt attributes (ignoring comments)
+    jsx_img_count = 0
+    for jsx in sorted(glob.glob("src/**/*.jsx", recursive=True)):
+        src_txt = open(jsx, "r", encoding="utf-8").read()
+        src_clean = re.sub(r"\{/\*.*?\*/\}", "", src_txt, flags=re.S)
+        for img_m in re.finditer(r"<img\b[^>]*>", src_clean, re.S):
+            jsx_img_count += 1
+            tag = img_m.group(0)
+            alt_m = re.search(r'\balt=(?:"([^"]*)"|\'([^\']*)\'|\{([^}]+)\})', tag, re.S)
+            if not alt_m:
+                errors.append(f"Missing alt attribute on JSX <img> in {jsx}: {tag[:80]}")
+            else:
+                literal_empty = alt_m.group(1) == "" or alt_m.group(2) == ""
+                if literal_empty and 'aria-hidden="true"' not in tag:
+                    errors.append(f"Empty JSX alt without aria-hidden=\"true\" in {jsx}: {tag[:80]}")
 
     # Verify logo files exist
     for logo_asset in [
@@ -360,7 +642,8 @@ def validate_enterprise_indexing():
     assert not errors, "Enterprise audit failed:\n" + "\n".join(errors)
     print(
         f"ENTERPRISE AUDIT PASSED: {len(locs)} sitemap URLs | {len(images)} images | "
-        f"{len(videos)} video entries | {len(all_html)} HTML pages with hreflang, speculationrules, WebSub & zero-warning JSON-LD!"
+        f"{len(videos)} video entries | {len(all_html)} HTML pages | {len(header_rules)} _headers rules | "
+        f"{static_img_count} static & {jsx_img_count} React <img> alts verified!"
     )
 
 
@@ -368,5 +651,6 @@ if __name__ == "__main__":
     upgrade_static_pages()
     upgrade_sitemap_xml()
     upgrade_feed_xml()
+    upgrade_headers_canonical_protection()
     upgrade_redirects_cleanliness()
     validate_enterprise_indexing()

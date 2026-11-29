@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { OFFICIAL_GALLERY_IMAGES, OFFICIAL_VIDEOS } from '../data/projectData';
+import { OFFICIAL_GALLERY_IMAGES, OFFICIAL_GALLERY_ALTS, OFFICIAL_VIDEOS } from '../data/projectData';
 import { getImageSrcSet } from '../utils/responsiveImage';
 import { Play, Maximize2, X } from 'lucide-react';
 
@@ -91,7 +91,7 @@ export default function OfficialGallerySection() {
                         src={imgUrl}
                         srcSet={getImageSrcSet(imgUrl)}
                         sizes="(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 310px"
-                        alt={`Rohan Ekam Rendering ${idx + 1}`}
+                        alt={OFFICIAL_GALLERY_ALTS[imgUrl] || `Rohan Ekam Balewadi Architectural Rendering ${idx + 1}`}
                         width="800"
                         height="352"
                         loading="lazy"
@@ -143,7 +143,7 @@ export default function OfficialGallerySection() {
                         >
                           <img
                             src={vid.thumb}
-                            alt={`Rohan Ekam ${vid.title} walkthrough video preview`}
+                            alt={`Rohan Ekam Balewadi ${vid.title} official walkthrough video thumbnail`}
                             width="640"
                             height="360"
                             loading="lazy"
@@ -183,7 +183,7 @@ export default function OfficialGallerySection() {
                   >
                     <img
                       src={vid.thumb}
-                      alt={`${vid.title} architectural walkthrough video preview`}
+                      alt={`Rohan Ekam Balewadi ${vid.title} architectural 3D video walkthrough preview`}
                       width="600"
                       height="375"
                       loading="lazy"
@@ -236,7 +236,7 @@ export default function OfficialGallerySection() {
                 src={lightboxImage}
                 srcSet={getImageSrcSet(lightboxImage)}
                 sizes="90vw"
-                alt="Enlarged gallery view"
+                alt={OFFICIAL_GALLERY_ALTS[lightboxImage] || 'Enlarged Rohan Ekam Balewadi architectural rendering'}
                 width="800"
                 height="352"
                 decoding="async"

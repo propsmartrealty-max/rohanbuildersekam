@@ -25,7 +25,7 @@ export default function Hero({ onOpenVipModal }) {
           sizes="100vw"
           width="1280"
           height="564"
-          alt={`${currentBanner.title} — ${currentBanner.subtitle}`}
+          alt={`Rohan Ekam Balewadi Pune by Rohan Builders — ${currentBanner.title}: ${currentBanner.subtitle}`}
           fetchPriority={activeBannerIdx === 0 ? 'high' : 'auto'}
           decoding={activeBannerIdx === 0 ? 'sync' : 'async'}
           className="w-full h-full object-cover object-center transition-opacity duration-1000 opacity-25 scale-100"

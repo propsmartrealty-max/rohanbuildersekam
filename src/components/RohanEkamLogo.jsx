@@ -16,7 +16,7 @@ export default function RohanEkamLogo({
         <div className="relative w-12 h-12 rounded-2xl bg-[#FAF8F5]/95 border border-stone-300/80 p-1.5 shadow-md overflow-hidden flex items-center justify-center">
           <img
             src="/rohan-ekam-logo-nav.webp"
-            alt="Rohan Ekam Balewadi"
+            alt="Rohan Ekam Balewadi Pune Official Brand Icon"
             width="260"
             height="142"
             decoding="async"
@@ -32,7 +32,7 @@ export default function RohanEkamLogo({
       <div className={`flex flex-col items-center justify-center select-none group ${className}`}>
         <img
           src="/rohan-ekam-logo.webp"
-          alt="Rohan Ekam Balewadi Official Brand Logo"
+          alt="Rohan Ekam Balewadi Pune by Rohan Builders — Official Logo"
           width="719"
           height="393"
           decoding="async"
@@ -54,7 +54,7 @@ export default function RohanEkamLogo({
     <div className={`inline-flex items-center select-none group shrink-0 ${className}`}>
       <img
         src="/rohan-ekam-logo-nav.webp"
-        alt="Rohan Ekam Balewadi Official Logo"
+        alt="Rohan Ekam Balewadi Pune by Rohan Builders — Official Logo"
         width="260"
         height="142"
         decoding="async"

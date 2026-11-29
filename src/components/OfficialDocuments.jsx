@@ -83,7 +83,7 @@ export default function OfficialDocuments() {
                     <div className="w-24 h-24 bg-white/90 rounded-2xl p-1.5 mb-3 border border-stone-200/80 shadow-xs flex items-center justify-center">
                       <img
                         src={phase.qrCode}
-                        alt={`${phase.phase} MahaRERA Verification QR Code`}
+                        alt={`Official MahaRERA registration QR verification code for ${phase.phase} Balewadi Pune (${phase.number})`}
                         width="96"
                         height="96"
                         loading="lazy"

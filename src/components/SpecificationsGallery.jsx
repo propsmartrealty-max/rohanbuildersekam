@@ -57,7 +57,7 @@ export default function SpecificationsGallery() {
             >
               <img
                 src={item.url}
-                alt={item.title}
+                alt={`Rohan Ekam Balewadi ${item.category} — ${item.title}`}
                 width="400"
                 height="250"
                 loading="lazy"
@@ -112,7 +112,7 @@ export default function SpecificationsGallery() {
               <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden mb-4 border border-stone-200">
                 <img
                   src={lightboxImage.url}
-                  alt={lightboxImage.title}
+                  alt={`Enlarged Rohan Ekam Balewadi ${lightboxImage.category} visual — ${lightboxImage.title}`}
                   width="1200"
                   height="675"
                   decoding="async"

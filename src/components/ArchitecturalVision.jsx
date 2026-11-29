@@ -39,7 +39,7 @@ export default function ArchitecturalVision() {
               <div className="mt-6 flex items-center gap-4 pt-4 border-t border-stone-200/80">
                 <img
                   src={OFFICIAL_PROJECT_DETAILS.architectImage}
-                  alt="Portrait of Principal Architect Ar. Sanjay Mohe"
+                  alt="Ar. Sanjay Mohe, Principal Architect at Mindspace Architects for Rohan Ekam Balewadi Pune"
                   width="56"
                   height="56"
                   loading="lazy"
@@ -92,7 +92,7 @@ export default function ArchitecturalVision() {
                   src={OFFICIAL_PROJECT_DETAILS.masterPlanImage}
                   srcSet={getImageSrcSet(OFFICIAL_PROJECT_DETAILS.masterPlanImage)}
                   sizes="(max-width: 1024px) 92vw, 480px"
-                  alt="Rohan Ekam Master Plan"
+                  alt="Rohan Ekam Balewadi 13-acre Mula Riverfront Master Plan showing 9 towers, entrance plaza, and sloping lawns"
                   width="1000"
                   height="565"
                   loading="lazy"
@@ -144,7 +144,7 @@ export default function ArchitecturalVision() {
               <div className="max-h-[80vh] overflow-auto rounded-2xl flex items-center justify-center">
                 <img
                   src={OFFICIAL_PROJECT_DETAILS.masterPlanImage}
-                  alt="Rohan Ekam Master Plan High-Res"
+                  alt="Enlarged 13-acre architectural master plan blueprint of Rohan Ekam Balewadi along Mula Riverfront"
                   width="1600"
                   height="1200"
                   decoding="async"

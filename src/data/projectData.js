@@ -264,6 +264,23 @@ export const OFFICIAL_GALLERY_IMAGES = [
   "/images/optimized/gallery-14.webp"
 ];
 
+export const OFFICIAL_GALLERY_ALTS = {
+  "/images/optimized/gallery-01.webp": "Rohan Ekam Balewadi step-terrace amphitheatre plaza, pool deck loungers, and reflecting pool with planted island courtyard",
+  "/images/optimized/gallery-02.webp": "50-meter Olympic lap pool framed by manicured lawns, plumeria trees, and staggered towers at Rohan Ekam Balewadi",
+  "/images/optimized/gallery-03.webp": "Roadside arrival elevation showing Rohan Ekam Balewadi G+32 towers rising behind tree-lined boulevard",
+  "/images/optimized/gallery-04.webp": "Daytime riverfront skyline elevation of Rohan Ekam Balewadi 9 towers overlooking the Mula River edge",
+  "/images/optimized/gallery-05.webp": "Twilight architectural view of illuminated Rohan Ekam Balewadi towers reflecting on the Mula Riverfront",
+  "/images/optimized/gallery-06.webp": "Rohan Ekam Balewadi Level 14 Ground Floor in the Sky courtyard lounge with outdoor pavilion seating and planted trees",
+  "/images/optimized/gallery-07.webp": "Central shaded woodland lawn, walking paths, and tree canopy alongside the swimming pool at Rohan Ekam Balewadi",
+  "/images/optimized/gallery-08.webp": "Infinity lap pool, poolside timber loungers, cantilevered sky-bridge boxes, and stepped plaza at Rohan Ekam Balewadi",
+  "/images/optimized/gallery-09.webp": "Aerial green spine perspective showing central open turf lawns and staggered residential blocks at Rohan Ekam Balewadi",
+  "/images/optimized/gallery-10.webp": "Biophilic glass clubhouse pavilion with cascading waterfall steps and landscaped courtyard at Rohan Ekam Balewadi",
+  "/images/optimized/gallery-11.webp": "Upward facade study of Rohan Ekam Balewadi towers showcasing Level 14 planted sky deck and projected balconies",
+  "/images/optimized/gallery-12.webp": "Full-estate architectural elevation of Rohan Ekam Balewadi towers bordering the 13-acre Mula River green corridor",
+  "/images/optimized/gallery-13.webp": "High-altitude view looking across Rohan Ekam Balewadi Level 14 suspended sky bridges and Pune green horizon",
+  "/images/optimized/gallery-14.webp": "Panoramic elevated terrace perspective of Level 14 Sky Ground overlooking the pool deck and riverfront gardens at Rohan Ekam Balewadi"
+};
+
 // Official Videos & 360 Walkthroughs
 export const OFFICIAL_VIDEOS = [
   {

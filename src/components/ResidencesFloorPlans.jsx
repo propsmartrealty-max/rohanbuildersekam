@@ -79,7 +79,7 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
               >
                 <img
                   src={activePlan.image}
-                  alt={`${activePlan.type} Architectural Floor Plan Blueprint`}
+                  alt={`Rohan Ekam Balewadi ${activePlan.type} architectural floor plan (${activePlan.carpetArea}) with cross-ventilated layout`}
                   width="800"
                   height="600"
                   loading="lazy"
@@ -214,7 +214,7 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
               <div className="max-h-[80vh] overflow-auto flex items-center justify-center p-2 rounded-2xl bg-white/70">
                 <img
                   src={activePlan.image}
-                  alt={activePlan.type}
+                  alt={`Enlarged architectural blueprint of Rohan Ekam Balewadi ${activePlan.type} (${activePlan.carpetArea})`}
                   width="1600"
                   height="1200"
                   decoding="async"
