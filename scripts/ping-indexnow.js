@@ -17,15 +17,38 @@ async function submitIndexNow() {
   const sitemapPath = path.resolve(__dirname, '../public/sitemap.xml');
   const sitemapXml = fs.readFileSync(sitemapPath, 'utf8');
 
-  // Extract all <loc> URLs
   const urlMatches = sitemapXml.match(/<loc>(https:\/\/[^<]+)<\/loc>/g);
   if (!urlMatches || urlMatches.length === 0) {
     console.error('No URLs found in sitemap.xml');
     process.exit(1);
   }
 
-  const urlList = urlMatches.map(m => m.replace(/<\/?loc>/g, '').trim());
-  console.log(`Extracted ${urlList.length} canonical URLs for IndexNow submission:`);
+  const canonicalUrls = urlMatches.map(m => m.replace(/<\/?loc>/g, '').trim());
+  const legacyPaths = [
+    '/flats-in-balewadi',
+    '/2-bhk-flats-in-balewadi',
+    '/3-bhk-flats-in-balewadi',
+    '/4-bhk-flats-in-balewadi',
+    '/flats-in-baner',
+    '/flats-in-baner-pashan-link-road/',
+    '/flats-in-mahalunge-pune/',
+    '/riverfront-flats-in-pune/',
+    '/luxury-flats-in-baner-balewadi',
+    '/rohan-builders-pune-projects',
+    '/price-and-cost-sheet',
+    '/location-balewadi-high-street',
+    '/blog/',
+    '/blog/top-luxury-projects-baner-balewadi',
+    '/blog/top-luxury-projects-baner-balewadi/',
+    '/blog/why-balewadi-is-pune-top-luxury-real-estate-hub/',
+    '/blog/balewadi-high-street-metro-line-3-connectivity-boom/',
+    '/blog/2-bhk-3-bhk-4-bhk-carpet-area-price-comparison-balewadi/',
+    '/blog/pune-real-estate-west-vs-east-market-analysis/',
+    '/blog/pune-real-estate-stamp-duty-taxes-rera-guide/'
+  ].map(p => `https://rohanbuildersekam.com${p}`);
+
+  const urlList = [...new Set([...canonicalUrls, ...legacyPaths])];
+  console.log(`Extracted ${urlList.length} URLs (${canonicalUrls.length} canonical + legacy 301 consolidation) for IndexNow submission:`);
   urlList.forEach((u, i) => console.log(` [${i + 1}] ${u}`));
 
   const payload = {

@@ -5,13 +5,9 @@
 # Fully Hardened for AI Search Engines: ChatGPT, Claude, Google Gemini, Perplexity
 # ==============================================================================
 
-# Default Access Policy for Compliant Crawlers
+# Default Access Policy for Compliant Crawlers (Allow query-tagged links so Google consolidates rel=canonical)
 User-agent: *
 Allow: /
-Disallow: /*?*fbclid*
-Disallow: /*?*gclid*
-Disallow: /*?*utm_*
-Disallow: /*?*trk*
 
 # OpenAI & ChatGPT Ecosystem (Training, Citations & Live Browsing)
 User-agent: GPTBot
@@ -39,8 +35,6 @@ Allow: /
 
 User-agent: Googlebot-News
 Allow: /
-Allow: /rohan-ekam-balewadi/
-Allow: /rohan-ekam-balewadi/guides/
 
 User-agent: Google-Extended
 Allow: /

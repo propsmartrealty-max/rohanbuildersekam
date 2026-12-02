@@ -68,6 +68,15 @@ export default function ArchitecturalVision() {
                 <div className="text-xs text-stone-600 mt-0.5">Pune Municipal Limits</div>
               </div>
             </div>
+
+            <div className="pt-2">
+              <a
+                href="/rohan-ekam-balewadi"
+                className="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-emerald-800 hover:text-emerald-950 underline underline-offset-4 transition-colors"
+              >
+                <span>Explore Full Rohan Ekam Balewadi Architectural Dossier &rarr;</span>
+              </a>
+            </div>
           </div>
 
           {/* Right Column: Master Plan Card */}

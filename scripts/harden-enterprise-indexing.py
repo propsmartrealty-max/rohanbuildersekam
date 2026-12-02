@@ -17,8 +17,8 @@ import re
 from xml.sax.saxutils import escape
 
 BASE_URL = "https://rohanbuildersekam.com"
-LASTMOD_ISO = "2026-11-28T23:10:00+05:30"
-FEED_RFC2822 = "Sat, 28 Nov 2026 23:10:00 +0530"
+LASTMOD_ISO = "2026-12-02T19:30:00+05:30"
+FEED_RFC2822 = "Wed, 02 Dec 2026 19:30:00 +0530"
 
 OFFICIAL_VIDEOS = [
     {
@@ -138,10 +138,18 @@ def upgrade_static_pages():
         txt = re.sub(r'\s*<link rel="sitemap"[^>]*>', "", txt)
         txt = re.sub(r'\s*<link rel="alternate" type="application/rss\+xml"[^>]*>', "", txt)
         txt = re.sub(r'\s*<script type="speculationrules"[^>]*>.*?</script>', "", txt, flags=re.S)
+        txt = re.sub(r'\s*<script id="rohan-ekam-canonical-guard">.*?</script>', "", txt, flags=re.S)
 
+        canonical_guard = (
+            '\n    <script id="rohan-ekam-canonical-guard">'
+            "if(window.location.hostname===('www.'+'rohanbuildersekam.com')||(window.location.protocol==='http:'&&window.location.hostname==='rohanbuildersekam.com'))"
+            "{window.location.replace('https://rohanbuildersekam.com'+(window.location.pathname.replace(/\\/+$/,'')||'/')+window.location.search+window.location.hash);}"
+            "</script>"
+        )
         discovery_links = (
             f'\\1\n    <link rel="alternate" hreflang="en-IN" href="{canonical_url}" />'
             f'\n    <link rel="alternate" hreflang="x-default" href="{canonical_url}" />'
+            f"{canonical_guard}"
             f'\n    <link rel="sitemap" type="application/xml" title="Rohan Ekam Balewadi XML Sitemap" href="{BASE_URL}/sitemap.xml" />'
             f'\n    <link rel="alternate" type="application/rss+xml" title="Rohan Ekam Balewadi RSS Feed" href="{BASE_URL}/feed.xml" />'
             f"{favicon_block}"
@@ -454,31 +462,56 @@ def upgrade_redirects_cleanliness():
         existing_lines = [ln.strip() for ln in f if ln.strip() and not ln.strip().startswith("#")]
 
     ordered_rules = {}
+    def _strip_base(dst: str) -> str:
+        return (dst[len(BASE_URL):] or "/") if dst.startswith(BASE_URL) else dst
+
     def add_rule(src: str, dst: str, code: str = "301"):
-        if src == dst:
+        dst_path = _strip_base(dst)
+        if src == dst_path:
             return
+        full_dst = f"{BASE_URL}{dst_path}"
         if src not in ordered_rules:
-            ordered_rules[src] = f"{src}    {dst}    {code}"
+            ordered_rules[src] = f"{src}    {full_dst}    {code}"
 
-    # Home & index normalization rules first
-    add_rule("/home", "/")
-    add_rule("/home/", "/")
-    add_rule("/index", "/")
-    add_rule("/index.html", "/")
-    add_rule("/blog.html", "/rohan-ekam-balewadi/guides")
-    add_rule("/blog/index", "/rohan-ekam-balewadi/guides")
-    add_rule("/blog/index.html", "/rohan-ekam-balewadi/guides")
+    # Home, mixed-case, & index normalization rules first
+    for src, dst in [
+        ("/home", "/"),
+        ("/home/", "/"),
+        ("/Home", "/"),
+        ("/Home/", "/"),
+        ("/index", "/"),
+        ("/index.html", "/"),
+        ("/Index", "/"),
+        ("/Index.html", "/"),
+        ("/blog.html", "/rohan-ekam-balewadi/guides"),
+        ("/blog/index", "/rohan-ekam-balewadi/guides"),
+        ("/blog/index.html", "/rohan-ekam-balewadi/guides"),
+        ("/Blog", "/rohan-ekam-balewadi/guides"),
+        ("/Blog/", "/rohan-ekam-balewadi/guides"),
+        ("/Rohan-Ekam-Balewadi", "/rohan-ekam-balewadi"),
+        ("/Rohan-Ekam-Balewadi/", "/rohan-ekam-balewadi"),
+        ("/ROHAN-EKAM-BALEWADI", "/rohan-ekam-balewadi"),
+        ("/ROHAN-EKAM-BALEWADI/", "/rohan-ekam-balewadi"),
+        ("/Privacy-Policy", "/privacy-policy"),
+        ("/Privacy-Policy/", "/privacy-policy"),
+        ("/Terms", "/terms"),
+        ("/Terms/", "/terms"),
+        ("/Disclaimer", "/disclaimer"),
+        ("/Disclaimer/", "/disclaimer"),
+    ]:
+        add_rule(src, dst)
 
-    # Preserve existing explicit redirects & add .html legacy equivalents
+    # Preserve existing explicit redirects with canonical HTTPS apex targets & add .html legacy equivalents
     for ln in existing_lines:
         parts = ln.split()
         if len(parts) == 3:
             src, dst, code = parts
-            add_rule(src, dst, code)
+            dst_path = _strip_base(dst)
+            add_rule(src, dst_path, code)
             if not src.endswith("/") and not src.endswith(".html") and "." not in os.path.basename(src):
-                add_rule(f"{src}.html", dst, code)
+                add_rule(f"{src}.html", dst_path, code)
 
-    # Enforce trailing-slash, /index, /index.html, and .html -> clean canonical 301 for all 37 non-root routes
+    # Enforce trailing-slash, /index, /index.html, and .html -> clean canonical HTTPS 301 for all 37 non-root routes
     for route in discover_canonical_routes():
         if route == "/":
             continue
@@ -489,12 +522,12 @@ def upgrade_redirects_cleanliness():
 
     header_comments = [
         "# Explicit Cloudflare Pages Redirect Rules (No blanket catch-all to avoid Google Soft-404s)",
-        "# Clean Rohan Ekam Balewadi hierarchy without hashes, trailing slashes, .html, or /index duplicates",
+        "# Absolute HTTPS apex 301 targets eliminating trailing slashes, .html, mixed-case, and legacy duplicates",
     ]
     out = header_comments + list(ordered_rules.values())
     with open("public/_redirects", "w", encoding="utf-8") as f:
         f.write("\n".join(out) + "\n")
-    print(f"Upgraded public/_redirects with {len(ordered_rules)} canonical 301 path rules.")
+    print(f"Upgraded public/_redirects with {len(ordered_rules)} canonical 301 apex rules.")
 
 
 def validate_enterprise_indexing():
@@ -516,6 +549,24 @@ def validate_enterprise_indexing():
     feed = open("public/feed.xml", "r", encoding="utf-8").read()
     if 'https://pubsubhubbub.appspot.com/' not in feed:
         errors.append("feed.xml missing WebSub hub https://pubsubhubbub.appspot.com/")
+    if f"<link>{BASE_URL}/rohan-ekam-balewadi</link>" not in feed:
+        errors.append("feed.xml missing core hub item https://rohanbuildersekam.com/rohan-ekam-balewadi")
+
+    robots_txt = open("public/robots.txt", "r", encoding="utf-8").read()
+    if "Disallow: /*?*" in robots_txt:
+        errors.append("robots.txt blocks query-parameter canonical discovery with Disallow: /*?*")
+
+    redirects_raw = [ln.strip() for ln in open("public/_redirects", "r", encoding="utf-8") if ln.strip() and not ln.strip().startswith("#")]
+    if len(redirects_raw) > 1000:
+        errors.append(f"_redirects rule count {len(redirects_raw)} unexpectedly high")
+    seen_srcs = set()
+    for ln in redirects_raw:
+        parts = ln.split()
+        if len(parts) != 3 or parts[2] != "301" or not parts[1].startswith(BASE_URL):
+            errors.append(f"Non-canonical _redirects rule: {ln}")
+        if parts[0] in seen_srcs:
+            errors.append(f"Duplicate source rule in _redirects: {parts[0]}")
+        seen_srcs.add(parts[0])
 
     headers = open("public/_headers", "r", encoding="utf-8").read()
     header_rules = [ln for ln in headers.splitlines() if ln.strip() and not ln.startswith("#") and not ln.startswith(" ") and not ln.startswith("\t")]
