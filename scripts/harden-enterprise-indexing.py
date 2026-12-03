@@ -17,8 +17,8 @@ import re
 from xml.sax.saxutils import escape
 
 BASE_URL = "https://rohanbuildersekam.com"
-LASTMOD_ISO = "2026-12-02T19:30:00+05:30"
-FEED_RFC2822 = "Wed, 02 Dec 2026 19:30:00 +0530"
+LASTMOD_ISO = "2026-12-03T20:30:00+05:30"
+FEED_RFC2822 = "Thu, 03 Dec 2026 20:30:00 +0530"
 
 OFFICIAL_VIDEOS = [
     {
