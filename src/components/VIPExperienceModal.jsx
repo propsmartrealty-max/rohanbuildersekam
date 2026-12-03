@@ -203,7 +203,7 @@ export default function VIPExperienceModal({ isOpen, onClose, initialConfig = '3
                     className="w-4 h-4 accent-stone-900 rounded mt-0.5 shrink-0"
                   />
                   <span>
-                    I authorize Propsmart Realty &amp; Rohan Builders to contact me via Call/WhatsApp regarding Rohan Ekam in accordance with the{' '}
+                    I authorize our Authorised Channel Partner &amp; Rohan Builders to contact me via Call/WhatsApp regarding Rohan Ekam in accordance with the{' '}
                     <a href="/privacy-policy" target="_blank" rel="noreferrer" className="text-stone-900 font-semibold underline hover:text-amber-800">
                       Privacy Policy
                     </a>{' '}
@@ -233,13 +233,13 @@ export default function VIPExperienceModal({ isOpen, onClose, initialConfig = '3
 
               <div className="pt-2 text-center">
                 <a
-                  href="https://wa.me/91774409295?text=Hello%20Rohan%20Builders,%20I%20would%20like%20to%20schedule%20a%20VIP%20visit%20for%20Rohan%20Ekam%20Balewadi."
+                  href="https://wa.me/917744009295?text=Hello%20Rohan%20Builders,%20I%20would%20like%20to%20schedule%20a%20VIP%20visit%20for%20Rohan%20Ekam%20Balewadi."
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-1.5 text-xs text-emerald-800 font-semibold hover:underline py-2 min-h-[44px]"
                 >
                   <MessageSquare className="w-3.5 h-3.5 text-emerald-700" />
-                  <span>WhatsApp Enquiry (+91 774409295): Chat directly with Relationship Manager</span>
+                  <span>WhatsApp Enquiry (+91 7744009295): Chat directly with Relationship Manager</span>
                 </a>
               </div>
             </form>
@@ -273,8 +273,8 @@ export default function VIPExperienceModal({ isOpen, onClose, initialConfig = '3
               </div>
               <div className="flex justify-between">
                 <span className="text-stone-700 font-medium">WhatsApp Desk:</span>
-                <a href="https://wa.me/91774409295" target="_blank" rel="noreferrer" className="text-emerald-800 font-bold hover:underline">
-                  +91 774409295
+                <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer" className="text-emerald-800 font-bold hover:underline">
+                  +91 7744009295
                 </a>
               </div>
             </div>

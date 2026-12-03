@@ -72,14 +72,14 @@ for e in graph:
         e["contactPoint"] = [
             {
                 "@type": "ContactPoint",
-                "telephone": "+91-774409295",
+                "telephone": "+91-7744009295",
                 "contactType": "sales",
                 "areaServed": "IN",
                 "availableLanguage": ["English", "Hindi", "Marathi"]
             },
             {
                 "@type": "ContactPoint",
-                "telephone": "+91-774409295",
+                "telephone": "+91-7744009295",
                 "contactType": "NRI investment advisory",
                 "areaServed": ["AE", "US", "GB", "SG", "QA"],
                 "availableLanguage": ["English", "Hindi"]

@@ -500,7 +500,7 @@ EDITORIAL_HUBS_PART2: dict[str, tuple[str, str]] = {
           </table>
         </div>
 
-        <p>Every statistic in these monographs is cross-checked against public MahaRERA disclosures (<strong>P52100052298</strong> and <strong>PR1261012502532</strong>), published Maharashtra Stamp &amp; Registration notifications, and PMC zoning parameters by <strong>Propsmart Realty Research Desk (MahaRERA Reg: A031262401295)</strong>. Ready to inspect layouts directly? Explore our <a href="/rohan-ekam-balewadi/brochure-floor-plans">Brochure &amp; Floor Plans</a> or <a href="/rohan-ekam-balewadi/price-cost-sheet">All-In Cost Sheet Calculator</a>.</p>
+        <p>Every statistic in these monographs is cross-checked against public MahaRERA disclosures (<strong>P52100052298</strong> and <strong>PR1261012502532</strong>), published Maharashtra Stamp &amp; Registration notifications, and PMC zoning parameters by <strong>Rohan Ekam Research &amp; Advisory Desk (MahaRERA Reg: A031262401295)</strong>. Ready to inspect layouts directly? Explore our <a href="/rohan-ekam-balewadi/brochure-floor-plans">Brochure &amp; Floor Plans</a> or <a href="/rohan-ekam-balewadi/price-cost-sheet">All-In Cost Sheet Calculator</a>.</p>
       </section>""",
     ),
 }

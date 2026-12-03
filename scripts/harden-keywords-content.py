@@ -175,7 +175,7 @@ GUIDES_CONTENT = {
             ("What are the stamp duty and GST percentages for buying at Rohan Ekam Pune?",
              "Buyers in Pune PMC limits pay 6% Maharashtra stamp duty (including 1% Pune Metro cess; 5% for women buyers), 5% GST on under-construction homes, and a ₹30,000 capped registration fee."),
             ("Where can I download individual unit floor plans and payment schedules?",
-             "Scaled floor plans and brochure PDFs are published on our Brochure & Floor Plans page, and tower-wise CLP cost sheets can be requested via +91 774409295.")
+             "Scaled floor plans and brochure PDFs are published on our Brochure & Floor Plans page, and tower-wise CLP cost sheets can be requested via +91 7744009295.")
         ]
     },
     "public/rohan-ekam-balewadi/guides/level-14-sky-ground.html": {
@@ -263,7 +263,7 @@ GUIDES_CONTENT = {
             "<strong>FEMA rules for NRIs buying flat in Pune</strong>, and <strong>Rohan Ekam NRI booking via PoA</strong> "
             "choose Balewadi for three clear reasons: transparent corporate leasing to MNC executives, dual MahaRERA escrow protection (<strong>P52100052298</strong> &amp; <strong>PR1261012502532</strong>), and zero need to fly to Pune for allotment or registration.</p>"
             "<ul>"
-            "<li><strong>Remote Virtual Site Walkthrough &amp; Desk:</strong> Propsmart Realty (MahaRERA <code>A031262401295</code>) facilitates live 3D tower orientation reviews, WhatsApp cost sheets (+91 774409295), and NRI home loan APF sanction coordination.</li>"
+            "<li><strong>Remote Virtual Site Walkthrough &amp; Desk:</strong> Our Authorised Relationship Desk (MahaRERA <code>A031262401295</code>) facilitates live 3D tower orientation reviews, WhatsApp cost sheets (+91 7744009295), and NRI home loan APF sanction coordination.</li>"
             "<li><strong>FEMA Repatriation Clarity:</strong> Funds remitted via NRE/FCNR qualify for seamless capital repatriation subject to Form 15CA/15CB; NRO balances repatriate up to USD 1M per financial year.</li>"
             "<li><strong>Next Steps for NRIs:</strong> Explore <a href=\"/rohan-ekam-balewadi/4-bhk\">4 BHK Sky Suites</a>, <a href=\"/rohan-ekam-balewadi/sample-flat-videos\">Sample Flat Videos</a>, and <a href=\"/rohan-ekam-balewadi/guides/stamp-duty-rera\">Pune Stamp Duty &amp; Registration Manual</a>.</li>"
             "</ul>"
@@ -390,7 +390,7 @@ GUIDES_CONTENT = {
             ("What GST percentage applies when buying a new flat in Rohan Ekam Balewadi?",
              "Under-construction luxury apartments above ₹45 Lakh incur 5% GST without input tax credit, payable progressively on construction-linked billing milestones."),
             ("What are Rohan Ekam's official MahaRERA registration numbers?",
-             "Phase 1 is registered under MahaRERA P52100052298 and Phase 2 under PR1261012502532, facilitated through authorized partner Propsmart Realty (MahaRERA A031262401295)."),
+             "Phase 1 is registered under MahaRERA P52100052298 and Phase 2 under PR1261012502532, facilitated through an Authorised Channel Partner (MahaRERA A031262401295)."),
             ("Is the ₹30,000 registration cap applicable on luxury apartments above ₹1.45 Cr in Pune?",
              "Yes. Under Maharashtra registration rules, properties valued above ₹30 Lakh qualify for the ₹30,000 fixed maximum registration fee cap rather than uncapped 1%."),
             ("Are home loan tax benefits (Section 24b & 80C) available post-possession?",
@@ -431,7 +431,7 @@ GUIDES_CONTENT = {
             ("How does Rohan Ekam compare to townships in Mahalunge like VTP Blue Waters?",
              "Mahalunge falls outside PMC limits under PMRDA with high-density 100-acre township phasing, whereas Rohan Ekam provides PMC municipal water, developed Balewadi DP roads, and direct Balewadi High Street proximity."),
             ("Where can buyers inspect the complete comparison table and book a tour?",
-             "Full scorecard metrics are on our Rohan Ekam Comparison & Reviews page, and private model flat tours can be booked via +91 774409295.")
+             "Full scorecard metrics are on our Rohan Ekam Comparison & Reviews page, and private model flat tours can be booked via +91 7744009295.")
         ]
     },
     "public/rohan-ekam-balewadi/guides/west-vs-east-pune.html": {
@@ -484,13 +484,13 @@ GUIDES_INDEX_META = {
         ("What topics do the Rohan Ekam Balewadi research guides cover?",
          "Our 12 research monographs cover 2/3/4 BHK carpet areas and pricing, MahaRERA & 2026 Pune stamp duty laws, Level 14 Sky Ground architecture, Rohan PLUS airflow science, Baner vs Balewadi ROI, West vs East Pune growth, Metro Line 3 impact, and NRI FEMA investing."),
         ("How reliable is the pricing, MahaRERA, and connectivity data in these articles?",
-         "All statutory figures cite official MahaRERA registrations (Phase 1 P52100052298, Phase 2 PR1261012502532), SEIAA clearances, PMC municipal limits, and authorized partner desk disclosures (Propsmart Realty A031262401295)."),
+         "All statutory figures cite official MahaRERA registrations (Phase 1 P52100052298, Phase 2 PR1261012502532), SEIAA clearances, PMC municipal limits, and Authorised Relationship Desk disclosures (MahaRERA A031262401295)."),
         ("Which guide compares Rohan Ekam against Kasturi Balmoral, Supreme Estia, and ANP?",
          "Read our dedicated Top Luxury Projects in Baner-Balewadi Benchmark Review and our Rohan Ekam Pros & Cons Comparison page for parcel size, water supply, and carpet efficiency matrices."),
         ("Which article explains 6% Maharashtra stamp duty, GST, and registration caps in Pune?",
          "Our Pune Real Estate Stamp Duty, Taxes & MahaRERA Guide 2026 details the 6% PMC stamp duty (5% female rebate), ₹30,000 capped registration fee, and 5% GST milestones."),
         ("How can I get the brochure PDF and live cost sheet after reading the research articles?",
-         "Visit the Brochure & Floor Plans page or Price & Cost Sheet hub, or message our relationship desk on WhatsApp at +91 774409295.")
+         "Visit the Brochure & Floor Plans page or Price & Cost Sheet hub, or message our relationship desk on WhatsApp at +91 7744009295.")
     ]
 }
 
@@ -513,7 +513,17 @@ HUBS_CONTENT = {
             ("Why are flats in Balewadi behind High Street in higher demand than outer Mahalunge?",
              "Balewadi falls directly inside Pune Municipal Corporation (PMC) limits with municipal water pipelines, wide planned DP roads, walkable access to High Street, and shorter commutes to Hinjawadi IT Park and NH-48."),
             ("How many acres and towers are planned at Rohan Ekam Balewadi?",
-             "Rohan Ekam spans 13 contiguous acres along the Mula Riverfront with 9 boutique high-rise towers rising up to G+32 storeys and over 80% open landscaped greens.")
+             "Rohan Ekam spans 13 contiguous acres along the Mula Riverfront with 9 boutique high-rise towers rising up to G+32 storeys and over 80% open landscaped greens."),
+            ("Which banks have Approved Project Finance (APF) ties for Rohan Ekam Balewadi home loans?",
+             "Rohan Ekam carries Approved Project Finance (APF) clearances across major institutions including SBI, HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank, and Tata Capital."),
+            ("What structural technology and sustainability systems are built into Rohan Ekam?",
+             "Residences use monolithic ALUFORM (Mivan) aluminium formwork shear-wall engineering paired with double-glazed acoustic windows, EV charging conduits, rooftop solar common lighting, rainwater harvesting, and STP water recycling."),
+            ("Are apartments at Rohan Ekam Vastu-compliant and how does Level 14 Sky Ground work?",
+             "Floor plans incorporate east- and north-facing entry options under Rohan PLUS daylight and cross-ventilation rules, while Ar. Sanjay Mohe's Level 14 Ground Floor in the Sky links towers ~140 ft overhead with traffic-free sky bridges, jogging tracks, yoga lawns, and co-working decks."),
+            ("What are the possession dates for Rohan Ekam Phase 1 (P52100052298) vs Phase 2 (PR1261012502532)?",
+             "Per MahaRERA filings, Phase 1 (P52100052298) targets possession starting December 2027 onwards with project completion milestones extending into December 2028, while Phase 2 (PR1261012502532) follows its sanctioned tower schedule."),
+            ("How can I book a guided sample flat tour or request the 2026 cost sheet?",
+             "Schedule an appointment at the Balewadi Experience Center via our portal inquiry form or connect directly on WhatsApp at +91 7744009295.")
         ]
     },
     "public/rohan-ekam-balewadi/2-bhk.html": {
@@ -605,7 +615,7 @@ HUBS_CONTENT = {
         ],
         "extra_faqs": [
             ("Where can I download the official Rohan Ekam Balewadi e-brochure PDF?",
-             "You can access the high-resolution Rohan Ekam master brochure PDF directly via the download link on this page or request tower-specific floor plans via WhatsApp (+91 774409295).")
+             "You can access the high-resolution Rohan Ekam master brochure PDF directly via the download link on this page or request tower-specific floor plans via WhatsApp (+91 7744009295).")
         ]
     },
     "public/rohan-ekam-balewadi/rera-possession.html": {
@@ -615,7 +625,7 @@ HUBS_CONTENT = {
             "<strong>Rohan Ekam possession date (Dec 2027 Phase 1 target onwards)</strong>, SEIAA Environmental Clearance, and honest CRISIL DA2+ builder reviews."
         ),
         "bullets": [
-            "<strong>Authorized Channel Partner:</strong> Propsmart Realty (MahaRERA Reg: <code>A031262401295</code>) facilitating verified site tours and APF documentation.",
+            "<strong>Authorised Channel Partner:</strong> Relationship Advisory Desk (MahaRERA Reg: <code>A031262401295</code>) facilitating verified site tours and APF documentation.",
             "<strong>Independent Buyer Verification:</strong> Verify structural filings, sanctioned tower footprints, and quarterly progress directly on maharera.mahaonline.gov.in.",
             "<strong>Explore More:</strong> <a href=\"/rohan-ekam-balewadi/rohan-builders\">Rohan Builders 30-Yr Track Record</a> &bull; <a href=\"/rohan-ekam-balewadi/guides/stamp-duty-rera\">Pune RERA &amp; Stamp Duty Guide</a>."
         ],
@@ -668,12 +678,12 @@ HUBS_CONTENT = {
         ),
         "bullets": [
             "<strong>6 Official Video Tours:</strong> Project 3D walkthrough, Ar. Sanjay Mohe design concept, landscape boardwalk, panoramic Level 14 view, PLUS ventilation &amp; location.",
-            "<strong>Instant VIP Booking:</strong> Confirm live sample apartment slots (daily 10 AM–7 PM) with zero brokerage via Propsmart Realty (+91 774409295).",
+            "<strong>Instant VIP Booking:</strong> Confirm live sample apartment slots (daily 10 AM–7 PM) with zero brokerage via our Relationship Desk (+91 7744009295).",
             "<strong>Inspect More:</strong> <a href=\"/rohan-ekam-balewadi/brochure-floor-plans\">Check Unit Floor Plans</a> &bull; <a href=\"/rohan-ekam-balewadi/rera-possession\">RERA Construction Status</a>."
         ],
         "extra_faqs": [
             ("Is there a sample flat open for physical inspection at Rohan Ekam Balewadi?",
-             "Yes, the official experience center and model residence gallery in Balewadi are open daily by prior VIP appointment via +91 774409295 or WhatsApp.")
+             "Yes, the official experience center and model residence gallery in Balewadi are open daily by prior VIP appointment via +91 7744009295 or WhatsApp.")
         ]
     },
     "public/rohan-ekam-balewadi/location-map.html": {

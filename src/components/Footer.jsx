@@ -83,12 +83,12 @@ export default function Footer() {
             </p>
             <div>
               <a
-                href="https://wa.me/91774409295?text=Hello%20Rohan%20Builders,%20I%20would%20like%20to%20enquire%20about%20Rohan%20Ekam%20Balewadi."
+                href="https://wa.me/917744009295?text=Hello%20Rohan%20Builders,%20I%20would%20like%20to%20enquire%20about%20Rohan%20Ekam%20Balewadi."
                 target="_blank"
                 rel="noreferrer"
                 className="font-mono font-semibold text-emerald-800 hover:text-emerald-950 transition-colors inline-flex items-center min-h-[44px] py-1"
               >
-                WhatsApp: +91 774409295
+                WhatsApp: +91 7744009295
               </a>
             </div>
             <div className="text-stone-700 font-medium">Mon – Sun: 9:30 AM – 7:00 PM</div>
@@ -187,7 +187,7 @@ export default function Footer() {
             MahaRERA Statutory Compliance &amp; Channel Partner Disclosure
           </div>
           <p>
-            <strong>Disclaimer:</strong> This website is an informational marketing showcase operated by <strong>Propsmart Realty</strong> (MahaRERA Channel Partner Reg: <strong>A031262401295</strong>), an authorized real estate channel partner for <strong>Rohan Ekam</strong>, developed by <strong>Rohan Builders (India) Pvt. Ltd.</strong> (Project MahaRERA Registration: Phase 1: <strong>P52100052298</strong> | Phase 2: <strong>PR1261012502532</strong>). Project details, sanction plans, and certificates are verifiable at <a href="https://maharera.mahaonline.gov.in" target="_blank" rel="noreferrer" className="text-emerald-800 underline font-semibold">maharera.mahaonline.gov.in</a>.
+            <strong>Disclaimer:</strong> This website is an informational marketing showcase operated by an <strong>Authorised Channel Partner</strong> (MahaRERA Channel Partner Reg: <strong>A031262401295</strong>) for <strong>Rohan Ekam</strong>, developed by <strong>Rohan Builders (India) Pvt. Ltd.</strong> (Project MahaRERA Registration: Phase 1: <strong>P52100052298</strong> | Phase 2: <strong>PR1261012502532</strong>). Project details, sanction plans, and certificates are verifiable at <a href="https://maharera.mahaonline.gov.in" target="_blank" rel="noreferrer" className="text-emerald-800 underline font-semibold">maharera.mahaonline.gov.in</a>.
           </p>
           <p>
             All artistic impressions, 3D elevation renders, floor plan dimensions, and price quotes (e.g. Starting ₹1.45 Cr*) are conceptual and subject to change without notice. Government taxes (GST 5%), stamp duty (6% standard / 5% female), and registration charges (₹30,000 cap) are extra.
@@ -199,7 +199,7 @@ export default function Footer() {
             <a href="/terms" target="_blank" rel="noreferrer" className="hover:text-amber-800 underline py-2 px-1 min-h-[44px] inline-flex items-center">Terms of Use</a>
             <a href="/disclaimer" target="_blank" rel="noreferrer" className="hover:text-amber-800 underline py-2 px-1 min-h-[44px] inline-flex items-center">MahaRERA Disclaimer</a>
             <button type="button" onClick={(e) => openLegal('disclaimer', e)} aria-label="Open interactive compliance disclaimer modal" className="hover:text-amber-800 underline py-2 px-1 min-h-[44px] inline-flex items-center">Quick Disclosure</button>
-            <a href="mailto:propsmartrealty@gmail.com?subject=Data%20Opt-Out%20Request" className="hover:text-amber-800 underline text-stone-800 py-2 px-1 min-h-[44px] inline-flex items-center">Data Privacy Opt-Out</a>
+            <button type="button" onClick={(e) => openLegal('privacy', e)} aria-label="Open data privacy opt-out guidance" className="hover:text-amber-800 underline text-stone-800 py-2 px-1 min-h-[44px] inline-flex items-center">Data Privacy Opt-Out</button>
           </div>
         </div>
 

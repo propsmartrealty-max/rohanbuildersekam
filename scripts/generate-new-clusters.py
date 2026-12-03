@@ -89,7 +89,7 @@ CLUSTER_PAGES = [
           </div>
         """,
         "faqs": [
-            ("Where can I download the official Rohan Ekam Balewadi brochure PDF?", "You can download the official Rohan Ekam Brochure PDF and quick architectural dossier directly on this page or from our verified Documents portal on rohanbuildersekam.com, or request the 2026 cost-sheet bundle via WhatsApp (+91 774409295)."),
+            ("Where can I download the official Rohan Ekam Balewadi brochure PDF?", "You can download the official Rohan Ekam Brochure PDF and quick architectural dossier directly on this page or from our verified Documents portal on rohanbuildersekam.com, or request the 2026 cost-sheet bundle via WhatsApp (+91 7744009295)."),
             ("Do Rohan Ekam floor plans eliminate corridor wastage?", "Yes. Engineered on Rohan's PLUS Homes philosophy (Perfect Ventilation, Lively Light, Utmost Privacy, Smart Space), Rohan Ekam eliminates long internal passageways, delivering nearly 100% usable living carpet area."),
             ("How can I verify the floor plan layouts under MahaRERA?", "All sanctioned building plans and carpet areas are filed under MahaRERA Phase 1 (P52100052298) and Phase 2 (PR1261012502532) at maharera.mahaonline.gov.in."),
         ],
@@ -113,7 +113,7 @@ CLUSTER_PAGES = [
               <li><strong>MahaRERA Phase 2 Registration:</strong> <code>PR1261012502532</code> (Extended Riverfront Phases)</li>
               <li><strong>Environmental Clearance:</strong> Granted via SEIAA Maharashtra (EC Copy Balewadi 09.01.2023)</li>
               <li><strong>Civic Authority:</strong> Pune Municipal Corporation (PMC limits) ensuring permanent municipal water supply and urban infrastructure</li>
-              <li><strong>Authorized Channel Partner:</strong> Propsmart Realty (MahaRERA Reg: <code>A031262401295</code>)</li>
+              <li><strong>Authorised Channel Partner:</strong> Relationship Advisory Desk (MahaRERA Reg: <code>A031262401295</code>)</li>
             </ul>
 
             <h3>Rohan Builders Construction Quality &amp; Track Record</h3>
@@ -339,7 +339,7 @@ for page in CLUSTER_PAGES:
                 "@id": "https://rohanbuildersekam.com/#apartmentcomplex",
                 "name": "Rohan Ekam",
                 "url": "https://rohanbuildersekam.com/",
-                "telephone": "+91-774409295",
+                "telephone": "+91-7744009295",
                 "priceRange": "₹1.45 Cr - ₹3.10 Cr",
                 "address": {
                     "@type": "PostalAddress",
@@ -515,7 +515,7 @@ for page in CLUSTER_PAGES:
           <span>Rohan Ekam</span>
         </a>
         <div class="nav-actions">
-          <a href="https://wa.me/91774409295" target="_blank" rel="noreferrer" class="btn-whatsapp">WhatsApp +91 774409295</a>
+          <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer" class="btn-whatsapp">WhatsApp +91 7744009295</a>
           <a href="/blog" class="btn-outline">Research Hub</a>
           <a href="/" class="btn-outline">3D Showcase</a>
         </div>
@@ -532,8 +532,8 @@ for page in CLUSTER_PAGES:
         <h1>{page["h1"]}</h1>
         <p class="lead">{escape(page["lead"])}</p>
         <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px;">
-          <a href="https://wa.me/91774409295?text=Hi,%20I%20would%20like%20details%20for%20{slug}%20at%20Rohan%20Ekam%20Balewadi." target="_blank" rel="noreferrer" class="btn-whatsapp">
-            Connect on WhatsApp (+91 774409295)
+          <a href="https://wa.me/917744009295?text=Hi,%20I%20would%20like%20details%20for%20{slug}%20at%20Rohan%20Ekam%20Balewadi." target="_blank" rel="noreferrer" class="btn-whatsapp">
+            Connect on WhatsApp (+91 7744009295)
           </a>
           <a href="#inquiry" class="btn-outline">Get Cost Sheet &amp; Brochure</a>
         </div>
@@ -550,8 +550,8 @@ for page in CLUSTER_PAGES:
 
         <aside id="inquiry" class="inquiry-box">
           <h2 style="margin-top:0; font-size: 22px;">Request Priority Information</h2>
-          <p style="font-size: 13px; color: #44403C; margin-bottom: 16px;">Receive the verified brochure PDF, 2026 cost sheet &amp; VIP visit pass via Propsmart Realty (RERA: A031262401295).</p>
-          <form action="https://formsubmit.co/propsmartrealty@gmail.com" method="POST">
+          <p style="font-size: 13px; color: #44403C; margin-bottom: 16px;">Receive the verified brochure PDF, 2026 cost sheet &amp; VIP visit pass via our Authorised Relationship Desk (RERA: A031262401295).</p>
+          <form method="POST" onsubmit="return window._reDispatchLead(event,this);">
             <input type="hidden" name="_subject" value="Priority Inquiry from /{slug} — Rohan Ekam" />
             <input type="hidden" name="_next" value="https://rohanbuildersekam.com/{slug}" />
             <div class="form-group">
@@ -594,7 +594,7 @@ for page in CLUSTER_PAGES:
     </main>
 
     <footer class="site-footer">
-      <p>© 2026 Rohan Ekam, Balewadi. Project MahaRERA Phase 1: <strong>P52100052298</strong> &amp; Phase 2: <strong>PR1261012502532</strong>. Channel Partner Propsmart Realty: <strong>A031262401295</strong>.</p>
+      <p>© 2026 Rohan Ekam, Balewadi. Project MahaRERA Phase 1: <strong>P52100052298</strong> &amp; Phase 2: <strong>PR1261012502532</strong>. Authorised Channel Partner RERA: <strong>A031262401295</strong>.</p>
       <p><a href="/privacy-policy" style="color: #065F46; font-weight: 600;">Privacy Policy</a> • <a href="/terms" style="color: #065F46; font-weight: 600;">Terms</a> • <a href="/disclaimer" style="color: #065F46; font-weight: 600;">MahaRERA Disclaimer</a></p>
     </footer>
   </body>

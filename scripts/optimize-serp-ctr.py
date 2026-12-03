@@ -119,15 +119,15 @@ SERP_MAP = {
     ),
     "disclaimer": (
         "MahaRERA Disclaimer & Partner Disclosure | Rohan Ekam",
-        "Official MahaRERA project registration details (P52100052298, PR1261012502532) & authorized channel partner Propsmart Realty (A031262401295) →",
+        "Official MahaRERA project registration details (P52100052298, PR1261012502532) & Authorised Channel Partner disclosure (MahaRERA A031262401295) →",
     ),
     "privacy-policy": (
         "Privacy Policy & DPDP 2023 Compliance | Rohan Ekam Pune",
-        "Read our DPDP Act 2023 privacy policy for Rohan Ekam Balewadi advisory portal operated by authorized MahaRERA partner Propsmart Realty →",
+        "Read our DPDP Act 2023 privacy policy for the Rohan Ekam Balewadi advisory portal operated by an Authorised MahaRERA Channel Partner →",
     ),
     "terms": (
         "Terms & Conditions | Rohan Ekam Balewadi Advisory Portal",
-        "Review terms of use, RERA pricing disclosures, and intellectual property guidelines for Rohan Ekam Balewadi portal by Propsmart Realty →",
+        "Review terms of use, RERA pricing disclosures, and intellectual property guidelines for the Rohan Ekam Balewadi Authorised Advisory Portal →",
     ),
 }
 

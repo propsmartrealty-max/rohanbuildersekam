@@ -452,7 +452,7 @@ def upgrade_rohan_builders_projects():
         ),
         (
             "How do I contact Rohan Builders sales advisory desk for Rohan Ekam site visits and cost sheets?",
-            "Connect directly with authorized MahaRERA Channel Partner Propsmart Realty (A031262401295) via WhatsApp at +91 774409295 or email propsmartrealty@gmail.com.",
+            "Connect directly with our Authorised Channel Partner advisory desk (MahaRERA A031262401295) via WhatsApp at +91 7744009295.",
         ),
     ]
 
@@ -544,7 +544,7 @@ def upgrade_existing_core_clusters():
             """,
             "marker": "</table>\n          </div>",
             "faqs": [
-                ("What is the MahaRERA number for Rohan Ekam Balewadi?", "Rohan Ekam is registered under MahaRERA Phase 1 registration number P52100052298 and Phase 2 registration number PR1261012502532, alongside authorized channel partner Propsmart Realty (A031262401295)."),
+                ("What is the MahaRERA number for Rohan Ekam Balewadi?", "Rohan Ekam is registered under MahaRERA Phase 1 registration number P52100052298 and Phase 2 registration number PR1261012502532, alongside an Authorised Channel Partner desk (A031262401295)."),
                 ("What is the possession date for Rohan Ekam Balewadi Phase 1 & Phase 2?", "Per official MahaRERA filings, Phase 1 (P52100052298) targets possession starting December 2027 onwards with project completion milestones extending into December 2028, while Phase 2 follows its sanctioned RERA handover timeline."),
                 ("What are the honest pros and cons in Rohan Ekam reviews?", "Buyers praise the 13-acre Mula riverfront land parcel inside PMC limits, Ar. Sanjay Mohe's Level 14 Sky Ground, crisp PLUS ventilation, and CRISIL DA2+ builder credibility. Considerations include multi-phase ongoing construction activity across newer towers and higher base entry prices than outer PMRDA zones."),
                 ("Which banks have approved Rohan Ekam for home loans?", "Approved Project Finance (APF) clearances are in place with SBI, HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank, and Tata Capital."),
@@ -573,7 +573,7 @@ def upgrade_existing_core_clusters():
                 ("What is the starting price of 2, 3, 4 & 4.5 BHK flats in Rohan Ekam Balewadi?", "Starting indicative agreement prices are ₹1.45 Cr* for 2 BHK (850–950 sq.ft.), ₹1.95 Cr*–₹2.25 Cr* for 3 BHK Type 1/2/3 (1,150–1,480 sq.ft.), ₹2.75 Cr* for 4 BHK Sky Suites, and ₹3.10 Cr* for 4.5 BHK Presidential Suites."),
                 ("How are stamp duty, GST, and registration calculated on Rohan Ekam cost sheets?", "Pune PMC limits apply 6% stamp duty (5% for sole female owners), ₹30,000 capped registration fee, and 5% GST. Total statutory additions are typically ~11.2% above agreement value plus society maintenance deposits."),
                 ("What is the token booking amount and CLP schedule?", "Priority reservation tokens start around ₹2,00,000, followed by a transparent Construction-Linked Payment (CLP) plan tied to plinth, slab, brickwork, finishing, and OC milestones."),
-                ("Can I customize payment terms or verify APF banks?", "Yes. Rohan Ekam carries APF clearances with SBI, HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank, and Tata Capital. Contact +91 774409295 or propsmartrealty@gmail.com for unit-specific cost sheets."),
+                ("Can I customize payment terms or verify APF banks?", "Yes. Rohan Ekam carries APF clearances with SBI, HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank, and Tata Capital. Contact +91 7744009295 for unit-specific cost sheets."),
             ],
         },
         {
@@ -603,10 +603,10 @@ def upgrade_existing_core_clusters():
             "keywords": "rohan ekam sample flat, rohan ekam video walkthrough, rohan ekam construction update 2026, rohan ekam photos, rohan ekam current status, rohan builders contact number balewadi",
             "h1": "Rohan Ekam Sample Flat Tour, Video Walkthroughs &amp; Construction Status",
             "faqs": [
-                ("Is the Rohan Ekam sample flat open for visits in Balewadi?", "Yes. The Rohan Ekam Experience Center & Sample Flat behind Balewadi High Street (Pune 411045) is open daily from 9:30 AM to 7:00 PM. Book a guided VIP tour via WhatsApp at +91 774409295."),
+                ("Is the Rohan Ekam sample flat open for visits in Balewadi?", "Yes. The Rohan Ekam Experience Center & Sample Flat behind Balewadi High Street (Pune 411045) is open daily from 9:30 AM to 7:00 PM. Book a guided VIP tour via WhatsApp at +91 7744009295."),
                 ("What is the latest construction update & possession schedule for Rohan Ekam?", "Active structural works across Phase 1 (MahaRERA P52100052298) and Phase 2 (PR1261012502532) follow sanctioned MahaRERA schedules, targeting Phase 1 handover from December 2027 onwards."),
                 ("How does Rohan Ekam pricing compare to 2 BHK price in Baner?", "While compact Baner towers quote ₹1.35 Cr*–₹1.60 Cr* on congested internal plots, Rohan Ekam offers 850–950 sq.ft. PLUS 2 BHK flats inside PMC Balewadi starting ₹1.45 Cr* across 13 contiguous Mula riverfront acres."),
-                ("Where can I verify the MahaRERA certificate and Rohan Builders contact details?", "Verify Phase 1 P52100052298 & Phase 2 PR1261012502532 directly on maharera.mahaonline.gov.in. For official bookings, contact authorized partner Propsmart Realty (A031262401295) at +91 774409295 or propsmartrealty@gmail.com."),
+                ("Where can I verify the MahaRERA certificate and Rohan Builders contact details?", "Verify Phase 1 P52100052298 & Phase 2 PR1261012502532 directly on maharera.mahaonline.gov.in. For official bookings, contact our Authorised Channel Partner advisory desk (A031262401295) on WhatsApp at +91 7744009295."),
             ],
         },
         {
@@ -692,7 +692,7 @@ def build_new_pillar_page(cfg: dict) -> str:
             "@id": f"{BASE_URL}/#apartmentcomplex",
             **SHARED_APARTMENT_FIELDS,
             "url": f"{BASE_URL}/",
-            "telephone": "+91-774409295",
+            "telephone": "+91-7744009295",
             "priceRange": "₹1.45 Cr - ₹3.10 Cr",
             "address": {
                 "@type": "PostalAddress",
@@ -795,7 +795,7 @@ def build_new_pillar_page(cfg: dict) -> str:
           <span>Rohan Ekam</span>
         </a>
         <div class="nav-actions">
-          <a href="https://wa.me/91774409295" target="_blank" rel="noreferrer" class="btn-whatsapp">WhatsApp +91 774409295</a>
+          <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer" class="btn-whatsapp">WhatsApp +91 7744009295</a>
           <a href="/rohan-ekam-brochure-floor-plans" class="btn-outline">Brochure &amp; Plans</a>
           <a href="/" class="btn-outline">3D Showcase</a>
         </div>
@@ -808,7 +808,7 @@ def build_new_pillar_page(cfg: dict) -> str:
         <h1>{cfg["h1"]}</h1>
         <p class="lead">{cfg["lead"]}</p>
         <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:20px;">
-          <a href="https://wa.me/91774409295?text=Hi,%20I%20would%20like%20full%20details%20for%20Rohan%20Ekam%20Balewadi." target="_blank" rel="noreferrer" class="btn-whatsapp">Connect on WhatsApp (+91 774409295)</a>
+          <a href="https://wa.me/917744009295?text=Hi,%20I%20would%20like%20full%20details%20for%20Rohan%20Ekam%20Balewadi." target="_blank" rel="noreferrer" class="btn-whatsapp">Connect on WhatsApp (+91 7744009295)</a>
           <a href="#inquiry" class="btn-outline">Request Brochure &amp; Cost Sheet</a>
         </div>
       </div>
@@ -822,8 +822,8 @@ def build_new_pillar_page(cfg: dict) -> str:
         </div>
         <aside id="inquiry" class="inquiry-box">
           <h2 style="margin-top:0; font-size:22px; border:none; padding:0;">Request Priority Information</h2>
-          <p style="font-size:13px; color:#44403C; margin-bottom:16px;">Receive the verified brochure PDF, 2026 cost sheet &amp; VIP visit pass via Propsmart Realty (RERA: A031262401295).</p>
-          <form action="https://formsubmit.co/propsmartrealty@gmail.com" method="POST">
+          <p style="font-size:13px; color:#44403C; margin-bottom:16px;">Receive the verified brochure PDF, 2026 cost sheet &amp; VIP visit pass via our Authorised Relationship Desk (RERA: A031262401295).</p>
+          <form method="POST" onsubmit="return window._reDispatchLead(event,this);">
             <input type="hidden" name="_subject" value="Priority Inquiry from /{slug} — Rohan Ekam" />
             <input type="hidden" name="_next" value="{url}" />
             <div class="form-group"><label for="p-name" class="form-label">Full Name *</label><input id="p-name" name="name" type="text" required placeholder="Enter your name" class="form-input" /></div>
@@ -838,7 +838,7 @@ def build_new_pillar_page(cfg: dict) -> str:
       </section>
     </main>
     <footer class="site-footer">
-      <p>© 2026 Rohan Ekam, Balewadi. Project MahaRERA Phase 1: <strong>P52100052298</strong> &amp; Phase 2: <strong>PR1261012502532</strong>. Channel Partner Propsmart Realty: <strong>A031262401295</strong>.</p>
+      <p>© 2026 Rohan Ekam, Balewadi. Project MahaRERA Phase 1: <strong>P52100052298</strong> &amp; Phase 2: <strong>PR1261012502532</strong>. Authorised Channel Partner RERA: <strong>A031262401295</strong>.</p>
       <p><a href="/privacy-policy" style="color:#065F46; font-weight:600;">Privacy Policy</a> • <a href="/terms" style="color:#065F46; font-weight:600;">Terms</a> • <a href="/disclaimer" style="color:#065F46; font-weight:600;">MahaRERA Disclaimer</a></p>
     </footer>
   </body>

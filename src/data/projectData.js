@@ -5,7 +5,7 @@ export const OFFICIAL_PROJECT_DETAILS = {
   title: "Rohan Ekam, Pune | 2, 3 & 4 BHK Flats for Sale",
   developer: "Rohan Builders (India) Pvt. Ltd.",
   developerLegacy: "30+ Years of Excellence | CRISIL DA2+ Rated",
-  channelPartner: "Propsmart Realty",
+  channelPartner: "Authorised Channel Partner",
   channelPartnerRera: "A031262401295",
   location: "Balewadi, Pune (Mula Riverfront, Behind Balewadi High Street)",
   civicBody: "Pune Municipal Corporation (PMC limits)",
@@ -13,9 +13,9 @@ export const OFFICIAL_PROJECT_DETAILS = {
   towers: "9 Iconic High-Rise Towers (G+32 Storeys)",
   configurations: "2, 3 & 4 BHK Riverfront Residences",
   possessionDate: "December 2027 onwards (Phase 1 as per RERA)",
-  whatsappNumber: "774409295",
-  whatsappFormatted: "+91 774409295",
-  whatsappLink: "https://wa.me/91774409295",
+  whatsappNumber: "7744009295",
+  whatsappFormatted: "+91 7744009295",
+  whatsappLink: "https://wa.me/917744009295",
 
   architect: "Ar. Sanjay Mohe (Mindspace Architects)",
   architectImage: "/images/optimized/architect-sanjay-mohe.webp",
@@ -406,7 +406,7 @@ export const OFFICIAL_FAQS_COMPLETE = {
     },
     {
       q: "How do I schedule a site visit or contact the Rohan Ekam advisory desk?",
-      a: "Book a sample flat & site tour on https://rohanbuildersekam.com/ or connect with authorized MahaRERA channel partner Propsmart Realty (A031262401295) via WhatsApp at +91 774409295 or email propsmartrealty@gmail.com."
+      a: "Book a sample flat & site tour on https://rohanbuildersekam.com/ or connect with our Authorised Channel Partner advisory desk (MahaRERA A031262401295) via WhatsApp at +91 7744009295."
     },
     {
       q: "Is the project under PMC or PMRDA?",

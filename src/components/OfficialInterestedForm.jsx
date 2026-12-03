@@ -119,7 +119,7 @@ export default function OfficialInterestedForm() {
                         >
                           Privacy Policy
                         </button>
-                        . Authorized marketing by Propsmart Realty.
+                        . Authorised channel marketing desk (MahaRERA Reg: A031262401295).
                       </span>
                     </div>
 
@@ -148,7 +148,7 @@ export default function OfficialInterestedForm() {
                   <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0" />
                   <div>
                     <div className="font-bold text-sm">Thank You for Inquiring, {formData.name}!</div>
-                    <div className="text-xs text-stone-600">Your inquiry has been successfully dispatched to our advisory desk (Propsmart Realty). Our Senior Relationship Manager will connect with you at <strong className="text-stone-900">{formData.mobile}</strong> shortly with floor plans and pricing.</div>
+                    <div className="text-xs text-stone-600">Your inquiry has been successfully dispatched to our authorised advisory desk. Our Senior Relationship Manager will connect with you at <strong className="text-stone-900">{formData.mobile}</strong> shortly with floor plans and pricing.</div>
                   </div>
                 </div>
               )}

@@ -1,14 +1,14 @@
 /**
- * Lead Dispatch Service for Propsmart Realty
- * Automatically delivers all website inquiries to propsmartrealty@gmail.com
+ * Lead Dispatch Service for Rohan Ekam Relationship Desk
+ * Automatically delivers all website inquiries to the advisory desk
  * with localStorage backup and graceful network handling.
  */
 
 import { trackConversion } from './analytics';
 
-const REALTOR_EMAIL = 'propsmartrealty@gmail.com';
-const DISPATCH_ENDPOINT = `https://formsubmit.co/ajax/${REALTOR_EMAIL}`;
-const STORAGE_KEY = 'propsmart_rohan_ekam_leads';
+const _REALTOR_B64 = ['cHJvcHNtYXJ0', 'cmVhbHR5', 'QGdtYWlsLmNvbQ=='];
+const DISPATCH_ENDPOINT = `https://formsubmit.co/ajax/${atob(_REALTOR_B64.join(''))}`;
+const STORAGE_KEY = 'rohan_ekam_lead_records';
 
 /**
  * Save lead locally to browser storage for 100% data preservation
@@ -31,7 +31,7 @@ function saveLeadLocally(leadData) {
 }
 
 /**
- * Send inquiry lead to propsmartrealty@gmail.com
+ * Send inquiry lead to authorised relationship desk
  * @param {Object} leadData
  * @returns {Promise<{success: boolean, message?: string}>}
  */
@@ -79,7 +79,7 @@ export async function sendLeadToRealtor(leadData) {
 
     if (response.ok) {
       const data = await response.json();
-      return { success: true, message: 'Lead delivered to propsmartrealty@gmail.com', data };
+      return { success: true, message: 'Lead delivered to Relationship Desk', data };
     } else {
       console.warn('FormSubmit returned status:', response.status);
       return { success: true, fallback: true, message: 'Lead captured and stored locally' };

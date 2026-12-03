@@ -10,7 +10,7 @@ export default function OfficialWhatsAppBar() {
   const handleSubmit = (e) => {
     e.preventDefault();
     if (mobileNumber.length >= 10) {
-      // Fire lead dispatch to propsmartrealty@gmail.com
+      // Fire lead dispatch to authorised relationship desk
       sendLeadToRealtor({
         name: 'Direct WhatsApp Inquirer',
         mobile: mobileNumber,
@@ -18,7 +18,7 @@ export default function OfficialWhatsAppBar() {
       });
 
       window.open(
-        `https://wa.me/91774409295?text=Hello%20Rohan%20Builders,%20my%20mobile%20number%20is%20${mobileNumber}.%20Please%20send%20me%20details%20for%20Rohan%20Ekam%20Balewadi.`,
+        `https://wa.me/917744009295?text=Hello%20Rohan%20Builders,%20my%20mobile%20number%20is%20${mobileNumber}.%20Please%20send%20me%20details%20for%20Rohan%20Ekam%20Balewadi.`,
         '_blank'
       );
       setSubmitted(true);
@@ -31,11 +31,11 @@ export default function OfficialWhatsAppBar() {
         {/* Left message & official WhatsApp icon */}
         <div className="flex items-center gap-3">
           <a 
-            href="https://wa.me/91774409295?text=Hello%20Rohan%20Builders,%20I%20would%20like%20to%20enquire%20about%20Rohan%20Ekam%20Balewadi."
+            href="https://wa.me/917744009295?text=Hello%20Rohan%20Builders,%20I%20would%20like%20to%20enquire%20about%20Rohan%20Ekam%20Balewadi."
             target="_blank"
             rel="noreferrer"
             onClick={() => trackConversion('whatsapp_click', { location: 'Sticky Bottom WhatsApp Bar' })}
-            aria-label="Chat on WhatsApp with Rohan Ekam Advisory Desk at +91 774409295"
+            aria-label="Chat on WhatsApp with Rohan Ekam Advisory Desk at +91 7744009295"
             className="flex items-center gap-3 group/link hover:opacity-95 transition-opacity min-h-[44px]"
           >
             <div className="relative">
@@ -48,7 +48,7 @@ export default function OfficialWhatsAppBar() {
             </div>
             <div>
               <span className="text-xs font-semibold text-stone-900 leading-tight block">
-                WhatsApp Enquiry: <strong className="font-mono text-emerald-800">+91 774409295</strong>
+                WhatsApp Enquiry: <strong className="font-mono text-emerald-800">+91 7744009295</strong>
               </span>
               <span className="text-[11px] text-stone-700 font-medium block">
                 Project Advisory Desk

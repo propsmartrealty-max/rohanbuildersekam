@@ -477,7 +477,7 @@ CONTEXTUAL_CLUSTER_MAP: dict[str, tuple[str, list[str]]] = {
 
 def build_eeat_verify_bar(topic_scope: str) -> str:
     return f'''<div id="{EEAT_BADGE_ID}" class="eeat-verify-bar">
-  <span><strong>Editorial &amp; Statutory Verification:</strong> Reviewed by <strong>Propsmart Realty Research Desk</strong> (MahaRERA Authorised Partner <code>A031262401295</code>) &bull; Scope: {topic_scope}</span>
+  <span><strong>Editorial &amp; Statutory Verification:</strong> Reviewed by <strong>Rohan Ekam Research &amp; Advisory Desk</strong> (MahaRERA Authorised Partner <code>A031262401295</code>) &bull; Scope: {topic_scope}</span>
   <span><strong>Primary Sources:</strong> MahaRERA <code>P52100052298</code> / <code>PR1261012502532</code> &bull; PMC Ward Balewadi &bull; Updated Dec 2026</span>
 </div>'''
 
@@ -567,9 +567,9 @@ LEGAL_EXPANSIONS: dict[str, str] = {
                 <td><a href="https://maharera.mahaonline.gov.in" target="_blank" rel="noreferrer">maharera.mahaonline.gov.in</a></td>
               </tr>
               <tr>
-                <td><strong>Propsmart Realty</strong></td>
+                <td><strong>Authorised Channel Partner</strong></td>
                 <td><code>A031262401295</code></td>
-                <td>Authorised Real Estate Agent / Channel Marketing Partner (Not Promoter)</td>
+                <td>Authorised Real Estate Agent / Relationship Advisory Desk (Not Promoter)</td>
                 <td>MahaRERA Agent Registry</td>
               </tr>
             </tbody>
@@ -589,7 +589,7 @@ LEGAL_EXPANSIONS: dict[str, str] = {
         <p>Rohan Ekam lies within Pune Municipal Corporation (PMC) Balewadi ward limits (PIN 411045) along the Mula River corridor. References to surrounding public infrastructure—including <strong>Pune Metro Line 3 (PMRDA / PITCL)</strong>, Mula Riverfront development plans, regional DP road widening, and IT Park expressways—reflect published civic planning milestones whose execution timelines lie solely with statutory government authorities, not the private promoter.</p>
 
         <h2>8. Zero Buyer Brokerage Policy &amp; Verification Desk</h2>
-        <p>Propsmart Realty acts under an authorised project marketing mandate (MahaRERA Agent Registration <code>A031262401295</code>) and charges <strong>zero direct brokerage fees</strong> from primary homebuyers during site visits, unit blocking, or developer desk allotment at Rohan Ekam. For document clarifications, certified QPR links, or compliance concerns, write to <a href="mailto:propsmartrealty@gmail.com">propsmartrealty@gmail.com</a>, call/WhatsApp <strong>+91 774409295</strong>, or consult the <a href="/rohan-ekam-balewadi/rera-possession">RERA &amp; Possession Status Hub</a>. Note further that bank home loan sanctions, sub-registrar stamp duty concessions (including women homebuyer rebates), and interest rate determinations depend on individual borrower KYC and lender policies at disbursement time.</p>
+        <p>The Authorised Channel Partner relationship desk operates under a verified marketing mandate (MahaRERA Agent Registration <code>A031262401295</code>) and charges <strong>zero direct brokerage fees</strong> from primary homebuyers during site visits, unit blocking, or developer desk allotment at Rohan Ekam. For document clarifications, certified QPR links, or compliance concerns, message/call the Relationship Desk directly on WhatsApp at <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer"><strong>+91 7744009295</strong></a>, submit an inquiry on our official portal, or consult the <a href="/rohan-ekam-balewadi/rera-possession">RERA &amp; Possession Status Hub</a>. Note further that bank home loan sanctions, sub-registrar stamp duty concessions (including women homebuyer rebates), and interest rate determinations depend on individual borrower KYC and lender policies at disbursement time.</p>
       </section>''',
     "public/terms.html": f'''<section id="{LEGAL_MARKER_ID}">
         <h2>6. Allotment Process, Agreement for Sale &amp; RERA Governance</h2>
@@ -636,7 +636,7 @@ LEGAL_EXPANSIONS: dict[str, str] = {
       </section>''',
     "public/privacy-policy.html": f'''<section id="{LEGAL_MARKER_ID}">
         <h2>8. Digital Personal Data Protection (DPDP) Act 2023 Compliance Matrix</h2>
-        <p>In alignment with India's <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong>, Propsmart Realty processes inquiry details strictly on the basis of explicit user consent (<em>Notice &amp; Consent</em>) for responding to specific property information requests regarding Rohan Ekam Balewadi. We follow data minimization, strict purpose limitation, and non-sale of contact records to unrelated aggregators.</p>
+        <p>In alignment with India's <strong>Digital Personal Data Protection Act, 2023 (DPDP Act)</strong>, our Authorised Relationship Desk processes inquiry details strictly on the basis of explicit user consent (<em>Notice &amp; Consent</em>) for responding to specific property information requests regarding Rohan Ekam Balewadi. We follow data minimization, strict purpose limitation, and non-sale of contact records to unrelated aggregators.</p>
         <div class="eeat-table-wrap">
           <table class="eeat-table">
             <thead>
@@ -652,7 +652,7 @@ LEGAL_EXPANSIONS: dict[str, str] = {
                 <td>Name, Phone &amp; Email Inquiry</td>
                 <td>Sharing requested brochure, cost sheet &amp; scheduling requested site visit</td>
                 <td>Up to 24 months post last active inquiry or immediately upon withdrawal</td>
-                <td>Email erasure request to propsmartrealty@gmail.com</td>
+                <td>Opt-out request via Relationship Desk (+91 7744009295)</td>
               </tr>
               <tr>
                 <td>Configuration Preference (2/3/4 BHK)</td>
@@ -674,7 +674,7 @@ LEGAL_EXPANSIONS: dict[str, str] = {
         <p>Non-Resident Indian (NRI) and Overseas Citizen of India (OCI) buyers submitting inquiries from the US, UK, UAE, Singapore, or Europe receive communications strictly via encrypted email or user-initiated WhatsApp consultations. We do not collect NRE/NRO banking credentials, PAN numbers, or passport scans through public website inquiry forms—KYC documentation is collected exclusively in person or via verified developer legal portals at the formal allotment stage.</p>
 
         <h2>10. Exercising Data Principal Rights &amp; Grievance Redressal</h2>
-        <p>As a Data Principal, you hold the statutory right to access a summary of stored contact details, request correction of inaccurate records, withdraw prior callback consent, or request permanent erasure. Please write with your registered phone number/email to <a href="mailto:propsmartrealty@gmail.com">propsmartrealty@gmail.com</a> with the subject line <strong>"DPDP Data Request — Rohan Ekam"</strong>; all verified requests are acknowledged and resolved within 7 business days. Review our complete disclosures on <a href="/terms">Terms &amp; Conditions</a> and the <a href="/disclaimer">MahaRERA Disclaimer</a>.</p>
+        <p>As a Data Principal, you hold the statutory right to access a summary of stored contact details, request correction of inaccurate records, withdraw prior callback consent, or request permanent erasure. Please submit your registered phone number to the Authorised Relationship Desk via WhatsApp at <a href="https://wa.me/917744009295?text=DPDP%20Data%20Request%20-%20Rohan%20Ekam" target="_blank" rel="noreferrer"><strong>+91 7744009295</strong></a> with reference <strong>"DPDP Data Request — Rohan Ekam"</strong>; all verified requests are acknowledged and resolved within 7 business days. Review our complete disclosures on <a href="/terms">Terms &amp; Conditions</a> and the <a href="/disclaimer">MahaRERA Disclaimer</a>.</p>
       </section>''',
 }
 
