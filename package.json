@@ -7,6 +7,9 @@
     "dev": "vite",
     "build": "vite build && node scripts/prerender-home.mjs",
     "preview": "vite preview",
+    "harden": "python3 scripts/harden-all.py",
+    "harden:build": "python3 scripts/harden-all.py --build",
+    "harden:deploy": "python3 scripts/harden-all.py --build --ping",
     "indexnow": "node scripts/ping-indexnow.js"
   },
   "dependencies": {
