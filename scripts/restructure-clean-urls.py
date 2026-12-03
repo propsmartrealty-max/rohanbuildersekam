@@ -55,7 +55,7 @@ SORTED_MAP = sorted(URL_MAP.items(), key=lambda kv: len(kv[0]), reverse=True)
 URL_REPLACE_REGEX = re.compile(
     r"(?:" + re.escape(BASE_URL) + r")?("
     + "|".join(re.escape(old) for old, _ in SORTED_MAP)
-    + r')(?=["\'<#&\s?]|$)'
+    + r')(?=["\'<#&\s?,).:;]|$)'
 )
 
 STATIC_LIQUID_GLASS_STYLE = """    <style id="rohan-ekam-liquid-glass">

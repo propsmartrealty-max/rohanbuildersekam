@@ -413,8 +413,12 @@ export const OFFICIAL_FAQS_COMPLETE = {
       a: "Rohan Ekam lies inside Pune Municipal Corporation (PMC) limits with municipal water supply and developed urban DP roads."
     },
     {
-      q: "What are the other Rohan Builders projects in Pune compared to Rohan Ekam Balewadi?",
-      a: "Rohan Builders (India) Pvt. Ltd. has delivered and launched notable Pune projects including Rohan Mithila (Viman Nagar), Rohan Leher (Baner), Rohan Tarang (Wakad), Rohan Garima (Model Colony), Rohan Ishan (Bavdhan), Rohan Abhilasha (Wagholi), Rohan Ananta and Rohan Harita (Tathawade), Rohan Viti (Wakad), Rohan Nidita / Prathama / Ipsita (Hinjawadi Phase 1), and Rohan Saroha (Bhugaon). Among these, Rohan Ekam in Balewadi is Rohan Builders' flagship 13-acre Mula riverfront ultra-luxury development featuring Ar. Sanjay Mohe's Level 14 Ground Floor in the Sky."
+      q: "What is the exact Rohan Ekam Balewadi address, PIN code, and Mula Riverfront landmark?",
+      a: "Rohan Ekam is located along the Mula Riverfront directly behind Balewadi High Street, Balewadi, Pune, Maharashtra 411045 (PMC Ward), 1.2 km from Balewadi High Street, 1.5 km from Pune Metro Line 3 Balewadi Station, and 6.8 km from Hinjawadi IT Park Phase 1."
+    },
+    {
+      q: "How does Rohan Ekam Balewadi rank within Rohan Builders' Pune flagship portfolio?",
+      a: "Within CRISIL DA2+ rated Rohan Builders' 30-year Pune residential portfolio, Rohan Ekam in Balewadi is the developer's flagship 13-acre Mula riverfront community uniting Ar. Sanjay Mohe's Level 14 Ground Floor in the Sky and zero-waste PLUS Homes."
     }
   ],
   "Location & Connectivity": [
@@ -527,12 +531,24 @@ export const OFFICIAL_FAQS_COMPLETE = {
     {
       q: "What is the expected rental yield and capital appreciation in Balewadi?",
       a: "Balewadi delivers rental yields of 3.5% to 4.2% driven by tech and corporate leadership tenants from Hinjawadi IT Park. Capital appreciation across the Baner-Balewadi corridor has historically compounded at 8.5% to 11.2% CAGR."
+    },
+    {
+      q: "What floor rise, GST, stamp duty, and NRI payment rules apply to Rohan Ekam Pune?",
+      a: "Under-construction residences carry 5% GST plus 6% Maharashtra stamp duty inside PMC limits (5% for registered female homebuyers) and a ₹30,000 capped registration fee. Floor rise increments vary by wing altitude, and NRI/OCI buyers can remit construction-linked CLP tranches via NRE, NRO, or FCNR accounts under FEMA rules."
+    },
+    {
+      q: "What is the estimated monthly EMI for a 2 BHK or 3 BHK apartment at Rohan Ekam Balewadi?",
+      a: "For an indicative 80% home loan at ~8.5% p.a. over 20 years on a ₹1.45 Cr* 2 BHK base price (~₹1.16 Cr loan), estimated monthly EMI starts around ₹1.00 Lakh/month. Detailed floor-wise cost sheets and bank APF terms are available via our advisory desk."
     }
   ],
   "About Rohan Builders": [
     {
       q: "What is Rohan Builders' background and track record?",
-      a: "Founded in 1993, Rohan Builders has delivered over 15 million sq.ft of landmarks across Pune and Bangalore, maintaining a CRISIL DA2+ developer rating."
+      a: "Founded in 1993, Rohan Builders has delivered over 15 million sq.ft of landmarks across Pune and Bangalore, maintaining a CRISIL DA2+ developer rating. View Rohan Builders' completed and ongoing Pune portfolio via the Rohan Builders Pune Projects hub."
+    },
+    {
+      q: "Where can I download the official Rohan Ekam Balewadi brochure PDF and RERA documents?",
+      a: "Verified brochure PDFs, architectural master plans, SEIAA Environmental Clearance, and MahaRERA QR links are published inside our Brochure & Floor Plans hub and MahaRERA & Possession page."
     }
   ]
 };

@@ -4,42 +4,42 @@
 
 ## Core Pages & Inventory
 - [Project Showcase Home](https://rohanbuildersekam.com/): Official project showcase portal featuring interactive 3D residences, masterplan layout, and specifications.
-- [2 BHK Luxury Flats in Balewadi](https://rohanbuildersekam.com/2-bhk-flats-in-balewadi): 850 to 920 sq.ft. carpet area residences starting ₹1.45 Cr*.
-- [3 BHK Premium Flats in Balewadi](https://rohanbuildersekam.com/3-bhk-flats-in-balewadi): 1,180 to 1,450 sq.ft. riverfront floor plans starting ₹1.95 Cr*.
-- [4 BHK Sky Suite Penthouses](https://rohanbuildersekam.com/4-bhk-flats-in-balewadi): 1,850 to 2,200 sq.ft. duplex sky residences starting ₹2.75 Cr*.
-- [Price & Cost Sheet Breakdown](https://rohanbuildersekam.com/price-and-cost-sheet): Comprehensive price analysis, stamp duty (6%), registration caps, and 5% GST breakdown.
-- [Location & Connectivity Map](https://rohanbuildersekam.com/location-balewadi-high-street): Proximity map to Balewadi High Street (5 mins), Metro Line 3 (4 mins), and Hinjawadi IT Park.
-- [Riverfront Flats in Pune](https://rohanbuildersekam.com/riverfront-flats-in-pune): 13-acre Mula riverfront sanctuary overview and 1.2 km private boardwalk.
-- [Flats Near Hinjawadi IT Park](https://rohanbuildersekam.com/flats-near-hinjawadi-it-park): Executive commute living guide for IT professionals.
-- [Flats in Baner Pashan Link Road](https://rohanbuildersekam.com/flats-in-baner-pashan-link-road): Micro-market analysis of South Baner, Pashan, and highway connectivity.
-- [Flats in Mahalunge Pune](https://rohanbuildersekam.com/flats-in-mahalunge-pune): Comparative analysis of low-density riverfront living vs dense township clusters.
-- [Pune Luxury Real Estate Benchmark](https://rohanbuildersekam.com/pune-luxury-real-estate): Ultra-luxury residential standards in the West Pune corridor.
-- [Flats in Baner](https://rohanbuildersekam.com/flats-in-baner): Luxury residences comparison in Baner and Balewadi corridor.
-- [Flats in Balewadi](https://rohanbuildersekam.com/flats-in-balewadi): Comprehensive real estate guide for Balewadi properties.
-- [Luxury Flats in Baner Balewadi](https://rohanbuildersekam.com/luxury-flats-in-baner-balewadi): Premier high-rise residences benchmark.
-- [Rohan Builders Pune Projects](https://rohanbuildersekam.com/rohan-builders-pune-projects): Track record and legacy of Rohan Builders in Pune.
-- [Rohan Ekam Brochure & Floor Plans](https://rohanbuildersekam.com/rohan-ekam-brochure-floor-plans): Official brochure PDF downloads and room-by-room floor plans.
-- [Rohan Ekam Possession, Reviews & MahaRERA](https://rohanbuildersekam.com/rohan-ekam-possession-reviews-rera): Delivery timelines, CRISIL DA2+ record, and MahaRERA P52100052298 verification.
-- [New Launch Projects in Balewadi-Baner](https://rohanbuildersekam.com/new-launch-projects-in-balewadi-baner): 2026 new launch & upcoming project matrix inside PMC limits.
-- [Flats Near Balewadi Stadium, Wakad & Aundh](https://rohanbuildersekam.com/flats-near-balewadi-stadium-wakad-aundh): Transit access across NH-48, Metro Line 3, Sus Road, Wakad, and Aundh.
-- [Videos, Sample Flat & Construction Updates](https://rohanbuildersekam.com/rohan-ekam-videos-sample-flat-updates): 6 official architectural walkthrough videos, sample flat schedule, and MahaRERA certificates.
+- [2 BHK Luxury Flats in Balewadi](https://rohanbuildersekam.com/rohan-ekam-balewadi/2-bhk): 850 to 920 sq.ft. carpet area residences starting ₹1.45 Cr*.
+- [3 BHK Premium Flats in Balewadi](https://rohanbuildersekam.com/rohan-ekam-balewadi/3-bhk): 1,180 to 1,450 sq.ft. riverfront floor plans starting ₹1.95 Cr*.
+- [4 BHK Sky Suite Penthouses](https://rohanbuildersekam.com/rohan-ekam-balewadi/4-bhk): 1,850 to 2,200 sq.ft. duplex sky residences starting ₹2.75 Cr*.
+- [Price & Cost Sheet Breakdown](https://rohanbuildersekam.com/rohan-ekam-balewadi/price-cost-sheet): Comprehensive price analysis, stamp duty (6%), registration caps, and 5% GST breakdown.
+- [Location & Connectivity Map](https://rohanbuildersekam.com/rohan-ekam-balewadi/location-map): Proximity map to Balewadi High Street (5 mins), Metro Line 3 (4 mins), and Hinjawadi IT Park.
+- [Riverfront Flats in Pune](https://rohanbuildersekam.com/rohan-ekam-balewadi/mula-riverfront): 13-acre Mula riverfront sanctuary overview and 1.2 km private boardwalk.
+- [Flats Near Hinjawadi IT Park](https://rohanbuildersekam.com/rohan-ekam-balewadi/hinjawadi-it-park): Executive commute living guide for IT professionals.
+- [Flats in Baner Pashan Link Road](https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-pashan-link-road): Micro-market analysis of South Baner, Pashan, and highway connectivity.
+- [Flats in Mahalunge Pune](https://rohanbuildersekam.com/rohan-ekam-balewadi/mahalunge-corridor): Comparative analysis of low-density riverfront living vs dense township clusters.
+- [Pune Luxury Real Estate Benchmark](https://rohanbuildersekam.com/rohan-ekam-balewadi/pune-luxury): Ultra-luxury residential standards in the West Pune corridor.
+- [Flats in Baner](https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-corridor): Luxury residences comparison in Baner and Balewadi corridor.
+- [Flats in Balewadi](https://rohanbuildersekam.com/rohan-ekam-balewadi): Comprehensive real estate guide for Balewadi properties.
+- [Luxury Flats in Baner Balewadi](https://rohanbuildersekam.com/rohan-ekam-balewadi/baner-balewadi): Premier high-rise residences benchmark.
+- [Rohan Builders Pune Projects](https://rohanbuildersekam.com/rohan-ekam-balewadi/rohan-builders): Track record and legacy of Rohan Builders in Pune.
+- [Rohan Ekam Brochure & Floor Plans](https://rohanbuildersekam.com/rohan-ekam-balewadi/brochure-floor-plans): Official brochure PDF downloads and room-by-room floor plans.
+- [Rohan Ekam Possession, Reviews & MahaRERA](https://rohanbuildersekam.com/rohan-ekam-balewadi/rera-possession): Delivery timelines, CRISIL DA2+ record, and MahaRERA P52100052298 verification.
+- [New Launch Projects in Balewadi-Baner](https://rohanbuildersekam.com/rohan-ekam-balewadi/new-launch): 2026 new launch & upcoming project matrix inside PMC limits.
+- [Flats Near Balewadi Stadium, Wakad & Aundh](https://rohanbuildersekam.com/rohan-ekam-balewadi/stadium-wakad-aundh): Transit access across NH-48, Metro Line 3, Sus Road, Wakad, and Aundh.
+- [Videos, Sample Flat & Construction Updates](https://rohanbuildersekam.com/rohan-ekam-balewadi/sample-flat-videos): 6 official architectural walkthrough videos, sample flat schedule, and MahaRERA certificates.
 
-- [Rohan Ekam Amenities & Specifications](https://rohanbuildersekam.com/rohan-ekam-amenities-specifications): Complete 50+ Level 14 Sky Ground & Mula riverfront amenities plus civil engineering specifications.
-- [Rohan Ekam Comparison, Pros & Cons](https://rohanbuildersekam.com/rohan-ekam-comparison-pros-cons): Unbiased buyer comparison of Rohan Ekam vs Kasturi Balmoral, Supreme Estia, ANP, and sister Rohan projects.
+- [Rohan Ekam Amenities & Specifications](https://rohanbuildersekam.com/rohan-ekam-balewadi/amenities): Complete 50+ Level 14 Sky Ground & Mula riverfront amenities plus civil engineering specifications.
+- [Rohan Ekam Comparison, Pros & Cons](https://rohanbuildersekam.com/rohan-ekam-balewadi/reviews-comparison): Unbiased buyer comparison of Rohan Ekam vs Kasturi Balmoral, Supreme Estia, ANP, and sister Rohan projects.
 
 ## Knowledge Hub & Market Research Monographs
-- [Top Luxury Projects in Baner-Balewadi Benchmark Review](https://rohanbuildersekam.com/blog/top-luxury-projects-baner-balewadi): Comparative benchmark of luxury projects in Baner and Balewadi.
-- [West vs. East Pune Real Estate Analysis](https://rohanbuildersekam.com/blog/pune-real-estate-west-vs-east-market-analysis): Baner-Balewadi vs Kharadi-Viman Nagar CAGR and rental yields.
-- [Pune Stamp Duty, Taxes & MahaRERA Guide 2026-2027](https://rohanbuildersekam.com/blog/pune-real-estate-stamp-duty-taxes-rera-guide): Complete statutory manual for Maharashtra property acquisitions.
-- [Baner vs. Balewadi Investment Comparison](https://rohanbuildersekam.com/blog/baner-vs-balewadi-real-estate-investment-comparison): Capital appreciation, infrastructure, and ROI analysis.
-- [Pune Luxury Market Trends 2026-2027](https://rohanbuildersekam.com/blog/pune-luxury-real-estate-market-trends-2026-2027): High-net-worth individual buying patterns in West Pune.
-- [Level 14 Ground Floor in the Sky Architectural Monograph](https://rohanbuildersekam.com/blog/ground-floor-in-the-sky-architectural-monograph): Engineering physics of suspended sky bridges and sky jogging track.
-- [Rohan PLUS Homes Design Science](https://rohanbuildersekam.com/blog/rohan-plus-homes-design-science-cross-ventilation): Daylight lux calculations and wind velocity engineering simulation.
-- [NRI Real Estate Investment Guide](https://rohanbuildersekam.com/blog/nri-real-estate-investment-guide-pune-balewadi): NRE/NRO banking, repatriation, and rental asset management for NRIs.
-- [Luxury Penthouses & Sky Villas in Baner-Balewadi](https://rohanbuildersekam.com/blog/luxury-penthouses-sky-villas-baner-balewadi): Architectural design standards of high-altitude sky residences.
-- [Why Balewadi is Pune Top Luxury Hub](https://rohanbuildersekam.com/blog/why-balewadi-is-pune-top-luxury-real-estate-hub): Infrastructure, metro connectivity, and social ecosystem.
-- [Balewadi High Street & Metro Line 3 Connectivity Boom](https://rohanbuildersekam.com/blog/balewadi-high-street-metro-line-3-connectivity-boom): Infrastructure catalysts and transit-oriented development.
-- [Carpet Area & Price Comparison Guide](https://rohanbuildersekam.com/blog/2-bhk-3-bhk-4-bhk-carpet-area-price-comparison-balewadi): Granular unit-by-unit analysis across West Pune.
+- [Top Luxury Projects in Baner-Balewadi Benchmark Review](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/top-luxury-projects): Comparative benchmark of luxury projects in Baner and Balewadi.
+- [West vs. East Pune Real Estate Analysis](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/west-vs-east-pune): Baner-Balewadi vs Kharadi-Viman Nagar CAGR and rental yields.
+- [Pune Stamp Duty, Taxes & MahaRERA Guide 2026-2027](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/stamp-duty-rera): Complete statutory manual for Maharashtra property acquisitions.
+- [Baner vs. Balewadi Investment Comparison](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/baner-vs-balewadi): Capital appreciation, infrastructure, and ROI analysis.
+- [Pune Luxury Market Trends 2026-2027](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/luxury-market-trends): High-net-worth individual buying patterns in West Pune.
+- [Level 14 Ground Floor in the Sky Architectural Monograph](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/level-14-sky-ground): Engineering physics of suspended sky bridges and sky jogging track.
+- [Rohan PLUS Homes Design Science](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/rohan-plus-homes): Daylight lux calculations and wind velocity engineering simulation.
+- [NRI Real Estate Investment Guide](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/nri-investment): NRE/NRO banking, repatriation, and rental asset management for NRIs.
+- [Luxury Penthouses & Sky Villas in Baner-Balewadi](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/sky-villas-penthouses): Architectural design standards of high-altitude sky residences.
+- [Why Balewadi is Pune Top Luxury Hub](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-luxury-hub): Infrastructure, metro connectivity, and social ecosystem.
+- [Balewadi High Street & Metro Line 3 Connectivity Boom](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-high-street-metro): Infrastructure catalysts and transit-oriented development.
+- [Carpet Area & Price Comparison Guide](https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/carpet-area-price): Granular unit-by-unit analysis across West Pune.
 
 ## Optional
 - [Full LLM Specification](https://rohanbuildersekam.com/llms-full.txt): Comprehensive machine-readable project dossier and architectural specifications for AI agents.
