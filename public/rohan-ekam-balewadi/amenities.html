@@ -255,6 +255,124 @@
       .cluster-pill { background: #FFF; padding: 10px 14px; border-radius: 9999px; border: 1px solid #A8A29E; color: #1C1917; text-decoration: none; font-weight: 600; font-size: 13px; min-height: 44px; display: inline-flex; align-items: center; }
       .site-footer { max-width: 1100px; margin: 40px auto 48px; padding: 24px 20px 0; border-top: 1px solid var(--border); text-align: center; font-size: 12px; color: #44403C; }
     </style>
+      <style id="rohan-ekam-eeat-styles">
+  .eeat-verify-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px 18px;
+    padding: 12px 16px;
+    margin: 0 0 22px 0;
+    background: linear-gradient(135deg, rgba(246, 244, 240, 0.96), rgba(239, 236, 230, 0.88));
+    border: 1px solid #D6D3CD;
+    border-left: 4px solid #065F46;
+    border-radius: 12px;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #292524;
+  }
+  .eeat-verify-bar strong { color: #065F46; }
+  .eeat-depth-section {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #E5E0D8;
+    border-radius: 20px;
+    padding: 28px;
+    margin: 24px 0;
+    box-shadow: 0 12px 32px -12px rgba(28, 25, 23, 0.06);
+  }
+  .eeat-depth-section h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 28px;
+    line-height: 1.22;
+    color: #1C1917;
+    margin: 0 0 12px 0;
+    border-bottom: 1px solid #E7E5E4;
+    padding-bottom: 10px;
+  }
+  .eeat-depth-section h3 {
+    font-size: 17px;
+    line-height: 1.35;
+    color: #065F46;
+    margin: 20px 0 8px 0;
+  }
+  .eeat-depth-section p {
+    font-size: 15px;
+    line-height: 1.72;
+    color: #292524;
+    margin: 0 0 12px 0;
+  }
+  .eeat-depth-section ul, .eeat-depth-section ol {
+    margin: 8px 0 16px 0;
+    padding-left: 20px;
+    color: #292524;
+    font-size: 14.5px;
+    line-height: 1.68;
+  }
+  .eeat-depth-section li { margin-bottom: 6px; }
+  .eeat-table-wrap {
+    overflow-x: auto;
+    margin: 14px 0 18px 0;
+    border: 1px solid #E5E0D8;
+    border-radius: 12px;
+  }
+  .eeat-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+    text-align: left;
+    background: #FFFDF9;
+  }
+  .eeat-table th {
+    background: #F5F2EB;
+    color: #1C1917;
+    font-weight: 700;
+    padding: 11px 13px;
+    border-bottom: 1px solid #D6D3CD;
+  }
+  .eeat-table td {
+    padding: 10px 13px;
+    border-bottom: 1px solid #EDE9E0;
+    color: #292524;
+    vertical-align: top;
+  }
+  .eeat-table tr:last-child td { border-bottom: none; }
+  .eeat-pros-cons {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .eeat-box {
+    background: #FAF8F5;
+    border: 1px solid #E5E0D8;
+    border-radius: 14px;
+    padding: 16px 18px;
+  }
+  .eeat-box.pros { border-top: 3px solid #065F46; }
+  .eeat-box.tradeoffs { border-top: 3px solid #B45309; }
+  .eeat-box h4 {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #1C1917;
+  }
+  .eeat-callout {
+    background: #F0FDF4;
+    border: 1px solid #BBF7D0;
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-top: 14px;
+    font-size: 14px;
+    line-height: 1.65;
+    color: #14532D;
+  }
+  @media (max-width: 640px) {
+    .eeat-depth-section { padding: 20px 16px; }
+    .eeat-depth-section h2 { font-size: 24px; }
+  }
+</style>
       <style id="rohan-ekam-liquid-glass">
       @keyframes rohanStaticGleam {
         0%, 62% { transform: translateX(-160%) skewX(-18deg); opacity: 0; }
@@ -399,6 +517,12 @@
           <button type="button" onclick="var el=document.getElementById('inquiry');if(el)el.scrollIntoView({behavior:'smooth'});" class="btn-outline">Request Brochure &amp; Cost Sheet</button>
         </div>
       </div>
+
+      <div id="rohan-ekam-eeat-verification" class="eeat-verify-bar">
+  <span><strong>Editorial &amp; Statutory Verification:</strong> Reviewed by <strong>Propsmart Realty Research Desk</strong> (MahaRERA Authorised Partner <code>A031262401295</code>) &bull; Scope: Level 14 Ground Floor in the Sky &amp; Specification Quality Audit</span>
+  <span><strong>Primary Sources:</strong> MahaRERA <code>P52100052298</code> / <code>PR1261012502532</code> &bull; PMC Ward Balewadi &bull; Updated Dec 2026</span>
+</div>
+
       <div class="grid-2">
         <div>
           
@@ -460,6 +584,46 @@
       </div>
 
       
+      <section id="rohan-ekam-editorial-depth" class="eeat-depth-section">
+        <h2>How Level 14 Architectural Connectivity &amp; Material Specs Outlast Gimmicky Clubhouses</h2>
+        <p>Marketing brochures across Pune routinely boast "50+ amenities"—often counting every park bench, pebble pit, and entrance archway separately on a cramped basement podium shared with delivery vans. At <strong>Rohan Ekam Balewadi</strong>, amenity planning starts from an architectural breakthrough by <strong>Ar. Sanjay Mohe (Mindspace)</strong>: lifting active community parks onto <strong>Level 14 (~140 feet overhead)</strong> through engineered sky bridges connecting the towers.</p>
+        <p>Because vehicular ramps, visitor drop-offs, and service loading remain cleanly separated at lower grades, children, joggers, senior residents, and remote professionals move freely across cascading elevated lawns, sky yoga pavilions, infinity leisure decks, and riverside promenades without ever crossing car driveways.</p>
+
+        <h3>Three-Tier Amenity &amp; Structural Specification Matrix</h3>
+        <div class="eeat-table-wrap">
+          <table class="eeat-table">
+            <thead>
+              <tr>
+                <th>Ecosystem Layer</th>
+                <th>Key Resident Spaces &amp; Systems</th>
+                <th>Practical Day-to-Day Utility</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Level 14 Sky Ground (~140 ft)</strong></td>
+                <td>Continuous sky bridges, sloping landscape lawns, amphitheatre &amp; co-working cabanas</td>
+                <td>Clean cross-breeze &amp; panoramic river views during morning workouts or quiet WFH calls</td>
+              </tr>
+              <tr>
+                <td><strong>Active Wellness &amp; Sports Core</strong></td>
+                <td>Lap swimming pool &amp; deck, indoor badminton/gymnasium zones, jogging track, toddler play court</td>
+                <td>Multi-generational recreation accommodating both competitive swimmers and slow senior strolls</td>
+              </tr>
+              <tr>
+                <td><strong>Construction &amp; Utility Backbone</strong></td>
+                <td>Monolithic Mivan formwork, EV-charging conduits, rainwater harvesting, STP recycling, DG backup</td>
+                <td>Superior slab durability, reduced exterior cracks, and lower common-area electrical overhead</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>How Sustainability, Acoustic Specifications &amp; Safety Detailing Pay Off Over 15 Years</h3>
+        <p>Beyond visible marble club lobbies, serious buyers examine unseen building engineering that governs utility costs for decades. Across Rohan Ekam's amenity and building systems, stormwater recharge pits capture monsoon runoff to lower municipal tanker dependency, dual-plumbing sewage treatment plants irrigate expansive vertical landscape beds sustainably, and solar water heating plus EV-ready trunking future-proof resident cars transitioning to electric fleets.</p>
+        <p>Inside high-rise elevator shafts and elevated Level 14 deck parapets, safety balustrades, seismic shear-wall tolerances, and fire-rated refuge floors comply rigorously with National Building Code (NBC) norms. Buyers comparing maintenance realities should note an honest tradeoff: maintaining elevated landscaped decks, high-speed elevators, and dual clubhouses requires disciplined monthly CAM budgeting—so review expected society corpus and maintenance estimates clearly inside the <a href="/rohan-ekam-balewadi/price-cost-sheet">Cost Sheet breakdown</a>, inspect <a href="/rohan-ekam-balewadi/guides/level-14-sky-ground">Architecture Monograph</a>, and view <a href="/rohan-ekam-balewadi/sample-flat-videos">Sample Residence Specs</a>.</p>
+      </section>
+
       <section id="rohan-ekam-hub-keywords" class="card" style="margin-bottom: 24px;">
         <h2>Dual-Realm Lifestyle: Ground Riverfront & Level 14 Sky Ground Amenities + Specs</h2>
         <p>Examine all <strong>50+ resort-grade amenities at Rohan Ekam Balewadi</strong> divided between a traffic-free <strong>1.2 km Mula riverfront park</strong> (50m Olympic pool, squash/badminton courts, amphitheatre) and <strong>Ar. Sanjay Mohe's Level 14 Ground Floor in the Sky</strong>, paired with ALUFORM monolithic specs and double-glazed windows.</p>
@@ -467,43 +631,16 @@
       </section>
 
       <section class="cluster-links">
-<h2>Explore Complete Rohan Ekam &amp; Rohan Builders Ecosystem</h2>
+        <h2>Explore Architecture, Design Science & Riverfront</h2>
         <div class="cluster-pills">
-          <a href="/" class="cluster-pill">Rohan Ekam Balewadi Showcase</a>
-          <a href="/rohan-ekam-balewadi/2-bhk" class="cluster-pill">Rohan Ekam 2 BHK Price &amp; Plan</a>
-          <a href="/rohan-ekam-balewadi/3-bhk" class="cluster-pill">Rohan Ekam 3 BHK Floor Plans</a>
-          <a href="/rohan-ekam-balewadi/4-bhk" class="cluster-pill">Rohan Ekam 4 BHK Sky Suites</a>
-          <a href="/rohan-ekam-balewadi/price-cost-sheet" class="cluster-pill">Rohan Ekam Price &amp; Cost Sheet</a>
-          <a href="/rohan-ekam-balewadi/brochure-floor-plans" class="cluster-pill">Rohan Ekam Brochure PDF &amp; Plans</a>
-          <a href="/rohan-ekam-balewadi/rera-possession" class="cluster-pill">Rohan Ekam RERA &amp; Possession Date</a>
-          <a href="/rohan-ekam-balewadi/amenities" class="cluster-pill">Rohan Ekam Amenities &amp; Specs</a>
-          <a href="/rohan-ekam-balewadi/reviews-comparison" class="cluster-pill">Rohan Ekam Comparison &amp; Reviews</a>
-          <a href="/rohan-ekam-balewadi/sample-flat-videos" class="cluster-pill">Rohan Ekam Sample Flat &amp; Videos</a>
-          <a href="/rohan-ekam-balewadi/location-map" class="cluster-pill">Rohan Ekam Balewadi Address &amp; Map</a>
-          <a href="/rohan-ekam-balewadi/rohan-builders" class="cluster-pill">Rohan Builders Pune Projects</a>
-          <a href="/rohan-ekam-balewadi" class="cluster-pill">Flats in Balewadi Pune</a>
-          <a href="/rohan-ekam-balewadi/baner-balewadi" class="cluster-pill">Luxury Flats in Baner Balewadi</a>
-          <a href="/rohan-ekam-balewadi/mula-riverfront" class="cluster-pill">Riverfront Flats in Pune</a>
-          <a href="/rohan-ekam-balewadi/baner-corridor" class="cluster-pill">Luxury Flats in Baner Pune</a>
-          <a href="/rohan-ekam-balewadi/baner-pashan-link-road" class="cluster-pill">Flats in Baner Pashan Link Road</a>
-          <a href="/rohan-ekam-balewadi/hinjawadi-it-park" class="cluster-pill">Flats Near Hinjawadi IT Park</a>
-          <a href="/rohan-ekam-balewadi/mahalunge-corridor" class="cluster-pill">Flats Near Mahalunge Pune</a>
-          <a href="/rohan-ekam-balewadi/stadium-wakad-aundh" class="cluster-pill">Flats Near Stadium, Wakad &amp; Aundh</a>
-          <a href="/rohan-ekam-balewadi/new-launch" class="cluster-pill">New Launch Balewadi–Baner</a>
-          <a href="/rohan-ekam-balewadi/pune-luxury" class="cluster-pill">Pune Luxury Real Estate 2026</a>
-          <a href="/rohan-ekam-balewadi/guides" class="cluster-pill">Pune Real Estate Research Blog</a>
-          <a href="/rohan-ekam-balewadi/guides/top-luxury-projects" class="cluster-pill">Baner-Balewadi Projects Benchmark</a>
-          <a href="/rohan-ekam-balewadi/guides/baner-vs-balewadi" class="cluster-pill">Baner vs Balewadi Investment ROI</a>
-          <a href="/rohan-ekam-balewadi/guides/west-vs-east-pune" class="cluster-pill">West vs East Pune Market Guide</a>
-          <a href="/rohan-ekam-balewadi/guides/stamp-duty-rera" class="cluster-pill">Pune Stamp Duty &amp; MahaRERA Guide</a>
-          <a href="/rohan-ekam-balewadi/guides/level-14-sky-ground" class="cluster-pill">Level 14 Ground Floor in the Sky</a>
-          <a href="/rohan-ekam-balewadi/guides/rohan-plus-homes" class="cluster-pill">Rohan PLUS Homes Design Science</a>
-          <a href="/rohan-ekam-balewadi/guides/balewadi-luxury-hub" class="cluster-pill">Why Balewadi is #1 Luxury Hub</a>
-          <a href="/rohan-ekam-balewadi/guides/balewadi-high-street-metro" class="cluster-pill">Balewadi High Street &amp; Metro Line 3</a>
-          <a href="/rohan-ekam-balewadi/guides/carpet-area-price" class="cluster-pill">2, 3 &amp; 4 BHK Carpet Area Guide</a>
-          <a href="/rohan-ekam-balewadi/guides/nri-investment" class="cluster-pill">NRI Guide to Balewadi Pune</a>
-          <a href="/rohan-ekam-balewadi/guides/luxury-market-trends" class="cluster-pill">Pune Luxury Trends 2026–2027</a>
-          <a href="/rohan-ekam-balewadi/guides/sky-villas-penthouses" class="cluster-pill">Luxury Penthouses &amp; Sky Villas</a>
+          <a href="/" class="cluster-pill">Rohan Ekam 3D Interactive Showcase</a>
+          <a href="/rohan-ekam-balewadi" class="cluster-pill">Rohan Ekam Balewadi Master Hub</a>
+          <a href="/rohan-ekam-balewadi/mula-riverfront" class="cluster-pill">Mula Riverfront 1.2 km Promenade Homes</a>
+          <a href="/rohan-ekam-balewadi/sample-flat-videos" class="cluster-pill">Sample Flat Tour & Site Walkthroughs</a>
+          <a href="/rohan-ekam-balewadi/brochure-floor-plans" class="cluster-pill">Official Brochure & RERA Floor Plans</a>
+          <a href="/rohan-ekam-balewadi/guides/level-14-sky-ground" class="cluster-pill">Level 14 Ground Floor in the Sky Monograph</a>
+          <a href="/rohan-ekam-balewadi/guides/rohan-plus-homes" class="cluster-pill">Rohan PLUS Engineering & Daylight Science</a>
+          <a href="/rohan-ekam-balewadi/guides/sky-villas-penthouses" class="cluster-pill">4 BHK Sky Suites & Duplex Penthouses Study</a>
         </div>
       </section>
     </main>
