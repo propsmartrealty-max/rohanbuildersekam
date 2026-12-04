@@ -7,7 +7,9 @@ import json
 import os
 import re
 
-FRESH_ISO = "2026-12-03T20:30:00+05:30"
+from datetime import datetime, timedelta, timezone
+
+FRESH_ISO = datetime.now(timezone(timedelta(hours=5, minutes=30))).replace(microsecond=0).isoformat()
 
 # Exact CTR-engineered Title (46-59 chars, zero SERP truncation) & Description (132-158 chars)
 # Keys map directly to file paths relative to repo root ("index.html" or "public/<route>.html")

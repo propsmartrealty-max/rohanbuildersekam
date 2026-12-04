@@ -17,8 +17,12 @@ import re
 from xml.sax.saxutils import escape
 
 BASE_URL = "https://rohanbuildersekam.com"
-LASTMOD_ISO = "2026-12-03T20:30:00+05:30"
-FEED_RFC2822 = "Thu, 03 Dec 2026 20:30:00 +0530"
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+
+_NOW_IST = datetime.now(timezone(timedelta(hours=5, minutes=30))).replace(microsecond=0)
+LASTMOD_ISO = _NOW_IST.isoformat()
+FEED_RFC2822 = format_datetime(_NOW_IST)
 
 OFFICIAL_VIDEOS = [
     {

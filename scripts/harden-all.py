@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import subprocess
@@ -70,6 +71,14 @@ def verify_dist_bundle() -> None:
                 raise SystemExit(f"Legacy 9-digit phone (774409295) in compiled {p}")
             scanned += 1
 
+    dist_index = open("dist/index.html", encoding="utf-8").read()
+    if '<link rel="canonical" href="https://rohanbuildersekam.com/" />' not in dist_index:
+        raise SystemExit("dist/index.html missing exact apex canonical link tag.")
+    for jm in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', dist_index, re.S):
+        data = json.loads(jm.group(1))
+        if not data.get("@graph"):
+            raise SystemExit("dist/index.html JSON-LD missing @graph.")
+
     print(
         f"DIST VERIFICATION PASSED: {scanned} files clean | dist/index.html={idx_size:,} B | "
         f"_headers={headers_rules} | _redirects={redirects_rules}"
@@ -79,7 +88,7 @@ def verify_dist_bundle() -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Programmatically harden, build, verify, and ping rohanbuildersekam.com.")
     parser.add_argument("--build", action="store_true", help="Run npm run build and verify compiled dist/ output.")
-    parser.add_argument("--ping", action="store_true", help="Ping WebSub and IndexNow endpoints after hardening.")
+    parser.add_argument("--ping", action="store_true", help="Ping WebSub, IndexNow, and GSC Sitemap endpoints after hardening.")
     args = parser.parse_args()
 
     for label, cmd in PIPELINE_STAGES:
@@ -92,6 +101,7 @@ def main() -> None:
     if args.ping:
         run_stage("PING WEBSUB", ["node", "scripts/ping-websub.js"])
         run_stage("PING INDEXNOW", ["node", "scripts/ping-indexnow.js"])
+        run_stage("PING GSC SITEMAP", ["node", "scripts/ping-gsc-sitemap.mjs"])
 
     print("\nALL PROGRAMMATIC HARDENING STAGES COMPLETED SUCCESSFULLY.")
 
