@@ -16,7 +16,7 @@ FRESH_ISO = datetime.now(timezone(timedelta(hours=5, minutes=30))).replace(micro
 SERP_MAP: dict[str, tuple[str, str]] = {
     "index.html": (
         "Rohan Ekam Balewadi Pune by Rohan Builders | ₹1.45 Cr*",
-        "Official Rohan Ekam Balewadi 3D showcase (P52100052298). 13-acre Mula riverfront 2, 3 & 4 BHK flats with Level 14 Sky Ground from ₹1.45 Cr*. View Plans →",
+        "Rohan Ekam Balewadi 3D showcase (MahaRERA P52100052298). 13-acre Mula riverfront 2, 3 & 4 BHK flats with Level 14 Sky Ground from ₹1.45 Cr*. View Plans →",
     ),
     "public/rohan-ekam-balewadi.html": (
         "Flats in Balewadi Pune | Rohan Ekam 2, 3 & 4 BHK ₹1.45 Cr*",
@@ -44,7 +44,7 @@ SERP_MAP: dict[str, tuple[str, str]] = {
     ),
     "public/rohan-ekam-balewadi/rera-possession.html": (
         "Rohan Ekam Possession Date Dec 2027 & RERA P52100052298",
-        "Official Rohan Ekam Balewadi possession schedule (Dec 2027 Phase 1 / Dec 2028) & MahaRERA P52100052298 / PR1261012502532 filings. Verify QPR & reviews →",
+        "Verified Rohan Ekam Balewadi possession schedule (Dec 2027 Phase 1 / Dec 2028) & MahaRERA P52100052298 / PR1261012502532 filings. Verify QPR & reviews →",
     ),
     "public/rohan-ekam-balewadi/amenities.html": (
         "Rohan Ekam Amenities & Specs | Level 14 Sky Ground",

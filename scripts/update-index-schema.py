@@ -18,9 +18,9 @@ for e in graph:
             "Rohan Ekam Balewadi",
             "Rohan Builders Ekam",
             "Rohan Ekam Pune",
-            "Rohan Ekam Official Showcase"
+            "Rohan Ekam Authorised Showcase"
         ]
-        e["description"] = "Official project showcase and comprehensive real estate guide for Rohan Ekam luxury riverfront residences by Rohan Builders in Balewadi, Pune."
+        e["description"] = "Authorised channel partner project showcase and comprehensive real estate guide for Rohan Ekam luxury riverfront residences by Rohan Builders in Balewadi, Pune."
         e["inLanguage"] = "en-IN"
         e["potentialAction"] = {
             "@type": "SearchAction",
