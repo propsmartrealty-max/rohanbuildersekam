@@ -193,6 +193,21 @@ export default function ResidencesFloorPlans({ onOpenVipModal }) {
           </table>
         </div>
 
+        {/* High-Weight In-Body Contextual Hub Links (SSR + Interactive SEO Equity) */}
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-2xl glass-panel border border-white/80 text-xs">
+          <span className="font-semibold text-stone-800 uppercase tracking-wider font-mono text-[11px]">
+            Explore Detailed Dossiers:
+          </span>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2 font-semibold text-emerald-800">
+            <a href="/rohan-ekam-balewadi" className="hover:text-amber-800 underline">Balewadi Master Hub</a>
+            <a href="/rohan-ekam-balewadi/2-bhk" className="hover:text-amber-800 underline">2 BHK Balewadi Plans</a>
+            <a href="/rohan-ekam-balewadi/3-bhk" className="hover:text-amber-800 underline">3 BHK Riverfront Specs</a>
+            <a href="/rohan-ekam-balewadi/4-bhk" className="hover:text-amber-800 underline">4 &amp; 4.5 BHK Sky Suites</a>
+            <a href="/rohan-ekam-balewadi/price-cost-sheet" className="hover:text-amber-800 underline">2026 Price &amp; Cost Sheet</a>
+            <a href="/rohan-ekam-balewadi/rera-possession" className="hover:text-amber-800 underline">MahaRERA P52100052298</a>
+          </div>
+        </div>
+
         {/* Blueprint Lightbox Modal in Frosted Glass */}
         {isBlueprintLightboxOpen && (
           <div

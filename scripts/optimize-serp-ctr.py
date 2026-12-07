@@ -257,6 +257,23 @@ def main() -> None:
     for node in graph_data.get("@graph", []):
         if node.get("@type") == "Product" and isinstance(node.get("offers"), dict):
             node["offers"]["priceValidUntil"] = "2026-12-31"
+        elif node.get("@type") == "ApartmentComplex":
+            node.setdefault("hasMap", "https://maps.google.com/?q=18.5772,73.7661")
+            node.setdefault(
+                "sameAs",
+                [
+                    "https://rohanbuilders.com/pune-homes/ekam/",
+                    "https://rohanbuilders.com/",
+                ],
+            )
+            node.setdefault(
+                "about",
+                [
+                    {"@type": "Place", "name": "Balewadi, Pune", "sameAs": "https://en.wikipedia.org/wiki/Balewadi"},
+                    {"@type": "Place", "name": "Pune", "sameAs": "https://en.wikipedia.org/wiki/Pune"},
+                    {"@type": "Place", "name": "Mula River", "sameAs": "https://en.wikipedia.org/wiki/Mula_River_(Maharashtra)"},
+                ],
+            )
         elif node.get("@type") == "VideoObject":
             embed = node.get("embedUrl", "")
             for vid_id, clips in clips_by_vid.items():

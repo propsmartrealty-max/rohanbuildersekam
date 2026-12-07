@@ -163,13 +163,35 @@ def upgrade_static_pages():
         # 3. Inject Speculation Rules right before </head>
         txt = txt.replace("</head>", f"{SPECULATION_BLOCK}\n  </head>", 1)
 
-        # 4. Update JSON-LD dateModified and ensure validFrom on all Offer/AggregateOffer nodes
+        # 4. Update JSON-LD dateModified, entity Knowledge Graph grounding, and Offer validity
         def _patch_jsonld(match):
             raw = match.group(1)
             data = json.loads(raw)
             for node in data.get("@graph", []):
-                if node.get("@type") in {"WebPage", "BlogPosting", "CollectionPage"} and "dateModified" in node:
-                    node["dateModified"] = LASTMOD_ISO
+                ntype = node.get("@type")
+                if ntype in {"WebPage", "BlogPosting", "CollectionPage"}:
+                    if "dateModified" in node:
+                        node["dateModified"] = LASTMOD_ISO
+                    node.setdefault("inLanguage", "en-IN")
+                    node.setdefault("primaryImageOfPage", f"{BASE_URL}/images/optimized/hero-riverfront.webp")
+                    node.setdefault(
+                        "about",
+                        [
+                            {"@type": "Thing", "name": "Rohan Ekam Balewadi", "url": f"{BASE_URL}/"},
+                            {"@type": "Place", "name": "Balewadi, Pune", "sameAs": "https://en.wikipedia.org/wiki/Balewadi"},
+                            {"@type": "Place", "name": "Mula River", "sameAs": "https://en.wikipedia.org/wiki/Mula_River_(Maharashtra)"},
+                        ],
+                    )
+                if ntype == "ApartmentComplex":
+                    node.setdefault("hasMap", "https://maps.google.com/?q=18.5772,73.7661")
+                    node.setdefault("geo", {"@type": "GeoCoordinates", "latitude": 18.5772, "longitude": 73.7661})
+                    node.setdefault(
+                        "sameAs",
+                        [
+                            "https://rohanbuilders.com/pune-homes/ekam/",
+                            "https://rohanbuilders.com/",
+                        ],
+                    )
                 offers = node.get("offers")
                 if isinstance(offers, dict):
                     offers.setdefault("validFrom", "2026-01-01")
