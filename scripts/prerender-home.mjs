@@ -36,7 +36,7 @@ async function prerender() {
   }
   html = html.replace('<div id="root"></div>', `<div id="root">${ssrHtml}</div>`);
   // Remove redundant <noscript> fallback since full SSR HTML is now inside #root
-  html = html.replace(/<!-- Crawlable Static Pre-Rendering.*?<noscript>[\s\S]*?<\/noscript>/m, '');
+  html = html.replace(/<!-- Crawlable Static Pre-Rendering[\s\S]*?<noscript>[\s\S]*?<\/noscript>/m, '');
   fs.writeFileSync(distHtmlPath, html, 'utf8');
 
   fs.rmSync(ssrOutDir, { recursive: true, force: true });

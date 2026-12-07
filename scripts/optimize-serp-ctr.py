@@ -19,8 +19,8 @@ SERP_MAP: dict[str, tuple[str, str]] = {
         "Official Rohan Ekam Balewadi 3D showcase (P52100052298). 13-acre Mula riverfront 2, 3 & 4 BHK flats with Level 14 Sky Ground from ₹1.45 Cr*. View Plans →",
     ),
     "public/rohan-ekam-balewadi.html": (
-        "Rohan Ekam Balewadi | Flats in Balewadi Pune ₹1.45 Cr*",
-        "Explore Rohan Ekam Balewadi behind High Street (PIN 411045). 13-acre Mula riverfront 2/3/4 BHK flats, Mivan specs, APF banks & Dec 2027 RERA possession →",
+        "Flats in Balewadi Pune | Rohan Ekam 2, 3 & 4 BHK ₹1.45 Cr*",
+        "Explore flats in Balewadi behind High Street (PIN 411045) at Rohan Ekam. 13-acre Mula riverfront, Mivan specs, APF banks & Dec 2027 RERA possession →",
     ),
     "public/rohan-ekam-balewadi/2-bhk.html": (
         "Rohan Ekam 2 BHK Balewadi Price & Floor Plan | ₹1.45 Cr*",

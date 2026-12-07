@@ -74,6 +74,11 @@ def verify_dist_bundle() -> None:
     dist_index = open("dist/index.html", encoding="utf-8").read()
     if '<link rel="canonical" href="https://rohanbuildersekam.com/" />' not in dist_index:
         raise SystemExit("dist/index.html missing exact apex canonical link tag.")
+    h1_count = len(re.findall(r"<h1\b", dist_index))
+    if h1_count != 1:
+        raise SystemExit(f"dist/index.html must have exactly 1 <h1> for Google ranking clarity (found {h1_count}).")
+    if "<noscript>" in dist_index:
+        raise SystemExit("dist/index.html still contains duplicate <noscript> block alongside SSR #root.")
     for jm in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', dist_index, re.S):
         data = json.loads(jm.group(1))
         if not data.get("@graph"):
