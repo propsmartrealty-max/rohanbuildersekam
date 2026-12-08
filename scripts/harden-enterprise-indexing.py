@@ -182,6 +182,10 @@ def upgrade_static_pages():
                             {"@type": "Place", "name": "Mula River", "sameAs": "https://en.wikipedia.org/wiki/Mula_River_(Maharashtra)"},
                         ],
                     )
+                if ntype == "Product":
+                    node["@type"] = "RealEstateListing"
+                    node.pop("brand", None)
+                    node.setdefault("datePosted", LASTMOD_ISO)
                 if ntype == "ApartmentComplex":
                     node.setdefault("hasMap", "https://maps.google.com/?q=18.5772,73.7661")
                     node.setdefault("geo", {"@type": "GeoCoordinates", "latitude": 18.5772, "longitude": 73.7661})
@@ -332,6 +336,7 @@ def upgrade_headers_canonical_protection():
         "  Referrer-Policy: strict-origin-when-cross-origin",
         "  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()",
         "  Cross-Origin-Opener-Policy: same-origin-allow-popups",
+        "  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://region1.google-analytics.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests",
         "  Access-Control-Allow-Origin: *",
         "  Content-Language: en-IN",
         '  Link: </sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml", </.well-known/ard.json>; rel="ard", </.well-known/ai-catalog.json>; rel="ai-catalog", </llms.txt>; rel="describedby"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown"',

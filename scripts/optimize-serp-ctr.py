@@ -255,8 +255,12 @@ def main() -> None:
     }
 
     for node in graph_data.get("@graph", []):
-        if node.get("@type") == "Product" and isinstance(node.get("offers"), dict):
-            node["offers"]["priceValidUntil"] = "2026-12-31"
+        if node.get("@type") == "Product":
+            node["@type"] = "RealEstateListing"
+            node.pop("brand", None)
+            node.setdefault("datePosted", FRESH_ISO)
+            if isinstance(node.get("offers"), dict):
+                node["offers"]["priceValidUntil"] = "2026-12-31"
         elif node.get("@type") == "ApartmentComplex":
             node.setdefault("hasMap", "https://maps.google.com/?q=18.5772,73.7661")
             node.setdefault(
