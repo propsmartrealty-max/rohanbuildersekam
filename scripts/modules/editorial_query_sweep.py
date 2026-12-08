@@ -1,11 +1,13 @@
-"""Programmatic Google Search-Query Sweep blocks for Rohan Ekam, Balewadi across hubs & guides."""
+"""Programmatic Google Search-Query Sweep blocks for all 34 content pages (zero shared fallback)."""
 
 from __future__ import annotations
 
+from modules.editorial_query_sweep_guides import GUIDE_QUERY_SWEEP_BLOCKS
+
 QUERY_SWEEP_ID = "rohan-ekam-query-sweep"
 
-# Tailored, non-overlapping high-intent query coverage per page
 QUERY_SWEEP_BLOCKS: dict[str, str] = {
+    **GUIDE_QUERY_SWEEP_BLOCKS,
     "public/rohan-ekam-balewadi.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
         <h2>Complete Rohan Ekam Balewadi Master Specifications, Phase Roadmap &amp; APF Banking</h2>
         <p>Prospective buyers searching for <strong>Rohan Ekam Balewadi full details</strong>, <strong>Mivan construction specs</strong>, <strong>bank APF approvals</strong>, and <strong>Phase 1 vs Phase 2 handover schedules</strong> can verify every technical and financial specification in one structured index below.</p>
@@ -249,24 +251,63 @@ QUERY_SWEEP_BLOCKS: dict[str, str] = {
           <li><strong>Rohan Prathama, Rohan Ipsita &amp; Rohan Nidita (Hinjawadi Phase 1):</strong> Tech-corridor communities near Radisson Blu Hotel tailored for young IT professionals.</li>
         </ul>
       </section>""",
+    "public/rohan-ekam-balewadi/baner-balewadi.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Baner–Balewadi Search &amp; Rental Catchment Benchmarks</h2>
+        <p>Key data points for buyers searching <strong>ready vs under-construction flats in Baner Balewadi</strong> and <strong>PMC 2 &amp; 3 BHK appreciation</strong>: Rohan Ekam anchors 13 contiguous riverfront acres 5 mins behind High Street with ₹1.45 Cr*–₹3.10 Cr* configurations, 4 mins to Metro Line 3, and strong corporate leasing liquidity.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/mula-riverfront.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Mula Riverfront Living: Promenade, Flood-Line &amp; Breeze Corridor Facts</h2>
+        <p>Direct answers for searches on <strong>riverfront flats in Pune</strong>: Rohan Ekam integrates a 1.2 km private riverside boardwalk above sanctioned PMC flood-line norms, channeling natural valley cross-breezes across 80%+ open green landscaping.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/baner-pashan-link-road.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Baner–Pashan Link Road Commuter Comparison &amp; Access Notes</h2>
+        <p>For families weighing <strong>Baner Pashan Link Road vs Balewadi</strong>: Rohan Ekam sits 7 mins north across Baner Main Road—retaining quiet natural greenery while adding 13 contiguous acres, Level 14 sky amenities, and faster NH-48/Hinjawadi access.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/baner-corridor.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Baner Luxury Buyers Guide: Switching From Compact Infill to Riverfront Scale</h2>
+        <p>Answering <strong>luxury apartments in Baner Pune price vs carpet</strong>: core Baner 1–2 acre plots rarely match Rohan Ekam's 13-acre riverside spacing, zero-corridor PLUS plans, and ₹1.45 Cr*–₹3.10 Cr*+ range inside neighboring PMC Balewadi.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/hinjawadi-it-park.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Hinjawadi Phase 1–3 Executive Commute &amp; Corporate Leasing Snapshot</h2>
+        <p>Tailored for Infosys, TCS, Wipro, and Cognizant professionals searching <strong>best society near Hinjawadi IT Park</strong>: 12–15 mins (6.8 km) via the riverfront bypass, avoiding main Baner congestion while keeping PMC municipal infrastructure.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/mahalunge-corridor.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Mahalunge PMRDA vs Balewadi PMC: Key Legal &amp; Water Supply Differences</h2>
+        <p>Clarifying queries comparing <strong>flats in Mahalunge vs Balewadi</strong>: Rohan Ekam sits inside PMC Ward 411045 (municipal water pipelines &amp; established DP roads) rather than outer PMRDA township phases dependent on river connector bridges.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/stadium-wakad-aundh.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Balewadi Stadium, Wakad &amp; Aundh Tri-Junction Transit Overview</h2>
+        <p>For buyers comparing <strong>flats near Balewadi Stadium &amp; Wakad</strong>: 5 mins to the Olympic sports complex, 9 mins to Phoenix Mall of the Millennium, and 12 mins to Westend Mall Aundh—backed by upcoming Metro Line 3 connectivity.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/new-launch.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Rohan Ekam Phase 1 &amp; Phase 2 Launch Inventory &amp; Bank APF List</h2>
+        <p>Key facts for <strong>new launch residential projects in Balewadi 2026</strong>: registered under MahaRERA <code>P52100052298</code> (Phase 1) &amp; <code>PR1261012502532</code> (Phase 2), backed by SBI, HDFC, ICICI, Axis, Kotak &amp; Tata Capital APF approvals.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/pune-luxury.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>West Pune Luxury Estate Benchmark: ₹1.45 Cr* to ₹3.10 Cr*+ Tiers</h2>
+        <p>Why affluent Pune families allocate capital toward <strong>Rohan Ekam Balewadi</strong>: combines Ar. Sanjay Mohe architecture, Mivan structural engineering, 1.2 km riverfront promenade, and 5-min Mumbai Expressway access below Koregaon Park pricing.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/brochure-floor-plans.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Official Brochure PDF &amp; Dimensioned RERA Floor Plan Verification</h2>
+        <p>Every downloadable <strong>Rohan Ekam brochure PDF &amp; floor plan</strong> aligns with sanctioned MahaRERA drawings (`P52100052298` &amp; `PR1261012502532`)—request tower-wise stack sheets directly via WhatsApp at <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer">+91 7744009295</a>.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/rera-possession.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>MahaRERA P52100052298 / PR1261012502532 &amp; Dec 2027 Handover Summary</h2>
+        <p>Direct verification summary for <strong>Rohan Ekam RERA status &amp; possession date</strong>: Phase 1 (`P52100052298`) targets Dec 2027 handover onwards through Dec 2028 completion, with SEIAA Environmental Clearance (`09.01.2023`) and CRISIL DA2+ builder rating.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/reviews-comparison.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Rohan Ekam Reviews &amp; Pros/Cons Verdict Summary</h2>
+        <p>Balanced takeaway for <strong>Rohan Ekam Balewadi honest reviews</strong>: leads West Pune peers on 13-acre PMC riverfront scale, Level 14 sky deck, and zero-waste PLUS layouts; weigh Dec 2027–2028 wait window and ₹1.45 Cr*+ entry ticket against ready resale stock.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/sample-flat-videos.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Sample Flat Gallery Timings &amp; 6 Official Video Walkthroughs</h2>
+        <p>Book an in-person or live virtual sample residence walkthrough (open daily 9:30 AM–7:00 PM behind Balewadi High Street) and watch all 6 architectural, landscape, and Level 14 walkthrough videos via <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer">+91 7744009295</a>.</p>
+      </section>""",
 }
 
 
-def build_default_query_sweep(route: str) -> str:
-    """Provide concise, route-specific Search Entity & Intent coverage for remaining hubs/guides."""
-    if "guides/" in route:
-        return """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
-        <h2>Quick Reference Entities &amp; Statutory Anchors for Balewadi Buyers</h2>
-        <p>Verified parameters referenced across this research monograph for <strong>Rohan Ekam Balewadi (Pune 411045)</strong>: 13-acre Mula Riverfront PMC campus designed by <strong>Ar. Sanjay Mohe</strong>, Level 14 Ground Floor in the Sky, zero-waste <strong>Rohan PLUS Homes</strong>, MahaRERA Phase 1 <code>P52100052298</code> &amp; Phase 2 <code>PR1261012502532</code>, with 2/3/4.5 BHK configurations from ₹1.45 Cr*–₹3.10 Cr*+. Verify unit availability via WhatsApp at <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer">+91 7744009295</a>.</p>
-      </section>"""
-    return """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
-        <h2>Essential Project Reference Matrix: Rohan Ekam Balewadi (PMC Limits)</h2>
-        <p>Key verified project facts across this corridor evaluation: <strong>13 contiguous riverfront acres</strong> along the Mula River behind Balewadi High Street (PIN 411045), 9 high-rise G+32 towers, CRISIL DA2+ developer <strong>Rohan Builders (India) Pvt. Ltd.</strong>, MahaRERA <code>P52100052298</code> &amp; <code>PR1261012502532</code>, pre-approved by SBI, HDFC, ICICI &amp; Axis Bank. Request floor-wise availability or a guided site tour via <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer">+91 7744009295</a>.</p>
-      </section>"""
-
-
 def get_query_sweep_block(path: str, route: str) -> str:
-    if path in QUERY_SWEEP_BLOCKS:
-        return QUERY_SWEEP_BLOCKS[path]
-    # Apply concise, non-duplicate entity matrix cleanly to hubs & guides
-    return build_default_query_sweep(route)
+    block = QUERY_SWEEP_BLOCKS.get(path)
+    if not block:
+        raise KeyError(f"Missing page-exclusive query-sweep block for {path} ({route})")
+    return block
