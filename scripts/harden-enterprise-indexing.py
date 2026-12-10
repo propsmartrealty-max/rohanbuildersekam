@@ -143,6 +143,35 @@ def upgrade_static_pages():
         txt = re.sub(r'\s*<link rel="alternate" type="application/rss\+xml"[^>]*>', "", txt)
         txt = re.sub(r'\s*<script type="speculationrules"[^>]*>.*?</script>', "", txt, flags=re.S)
         txt = re.sub(r'\s*<script id="rohan-ekam-canonical-guard">.*?</script>', "", txt, flags=re.S)
+        txt = re.sub(r'\s*<meta name="(?:googlebot|bingbot)"[^>]*>', "", txt, flags=re.I)
+        txt = re.sub(
+            r'(<meta name="robots"[^>]*>)',
+            r'\1\n    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />'
+            r'\n    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />',
+            txt,
+            count=1,
+            flags=re.I,
+        )
+
+        # Ensure og:image:alt and twitter:image:alt exist on every static page
+        title_match = re.search(r"<title[^>]*>(.*?)</title>", txt, flags=re.S | re.I)
+        page_alt = re.sub(r"\s+", " ", title_match.group(1)).strip() if title_match else "Rohan Ekam Balewadi Pune by Rohan Builders"
+        if not re.search(r'<meta[^>]+property="og:image:alt"', txt, flags=re.I):
+            txt = re.sub(
+                r'(<meta[^>]+property="og:image"[^>]*>)',
+                rf'\1\n    <meta property="og:image:alt" content="{page_alt}" />',
+                txt,
+                count=1,
+                flags=re.I,
+            )
+        if not re.search(r'<meta[^>]+name="twitter:image:alt"', txt, flags=re.I):
+            txt = re.sub(
+                r'(<meta[^>]+name="twitter:image"[^>]*>)',
+                rf'\1\n    <meta name="twitter:image:alt" content="{page_alt}" />',
+                txt,
+                count=1,
+                flags=re.I,
+            )
 
         canonical_guard = (
             '\n    <script id="rohan-ekam-canonical-guard">'
@@ -338,6 +367,7 @@ def upgrade_headers_canonical_protection():
         "  Cross-Origin-Opener-Policy: same-origin-allow-popups",
         "  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://region1.google-analytics.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests",
         "  Access-Control-Allow-Origin: *",
+        "  X-DNS-Prefetch-Control: on",
         "  Content-Language: en-IN",
         '  Link: </sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml", </.well-known/ard.json>; rel="ard", </.well-known/ai-catalog.json>; rel="ai-catalog", </llms.txt>; rel="describedby"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown"',
         "",

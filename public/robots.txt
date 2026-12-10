@@ -2,28 +2,14 @@
 # ENTERPRISE ROBOTS CONFIGURATION • ROHAN EKAM BALEWADI, PUNE
 # Domain: https://rohanbuildersekam.com
 # Compliance: RFC 9309 (Robot Exclusion Standard) & Google Search Central Guidelines
-# Fully Hardened for AI Search Engines: ChatGPT, Claude, Google Gemini, Perplexity
+# Full Whitelist: Google Crawlers, Search Engines, Social Previews & AI Search Bots
 # ==============================================================================
 
-# Default Access Policy for Compliant Crawlers (Allow query-tagged links so Google consolidates rel=canonical)
+# Default Access Policy for All Compliant Crawlers
 User-agent: *
 Allow: /
 
-# OpenAI & ChatGPT Ecosystem (Training, Citations & Live Browsing)
-User-agent: GPTBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-# Anthropic Claude Ecosystem (Claude Search, Retrieval & Analysis)
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-Web
-Allow: /
-
-# Google Gemini & Search Ecosystem (Search, Mobile, Images, News & AI Grounding)
+# Google Search, Indexing, Inspection, Ads, News, Video & AI Grounding Crawlers
 User-agent: Googlebot
 Allow: /
 
@@ -36,23 +22,82 @@ Allow: /
 User-agent: Googlebot-News
 Allow: /
 
+User-agent: Googlebot-Video
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
 User-agent: GoogleOther
 Allow: /
 
+User-agent: GoogleOther-Image
+Allow: /
+
+User-agent: GoogleOther-Video
+Allow: /
+
 User-agent: Google-InspectionTool
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+User-agent: Google-Safety
+Allow: /
+
+User-agent: Storebot-Google
 Allow: /
 
 User-agent: AdsBot-Google
 Allow: /
 
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
 User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: APIs-Google
+Allow: /
+
+User-agent: Feedfetcher-Google
+Allow: /
+
+User-agent: DuplexWeb-Google
+Allow: /
+
+User-agent: Google-Read-Aloud
+Allow: /
+
+# OpenAI & ChatGPT Search / Retrieval Ecosystem
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic Claude Ecosystem
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-Web
 Allow: /
 
 # Perplexity AI Ecosystem
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 # Apple Intelligence & Search Ecosystem
@@ -66,19 +111,77 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# Cohere AI Ecosystem
+User-agent: msnbot
+Allow: /
+
+User-agent: adidxbot
+Allow: /
+
+# Global Search, AI & Social Preview Crawlers
+User-agent: DuckDuckBot
+Allow: /
+
 User-agent: cohere-ai
 Allow: /
 
-# Meta AI Ecosystem
 User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
 Allow: /
 
 User-agent: FacebookBot
 Allow: /
 
-# Amazon AI Ecosystem
 User-agent: Amazonbot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: Yandex
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: Sogou
+Allow: /
+
+User-agent: SeznamBot
+Allow: /
+
+User-agent: ia_archiver
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: Slackbot
+Allow: /
+
+User-agent: Discordbot
 Allow: /
 
 # XML Sitemaps & RSS Syndication Feeds
