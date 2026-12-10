@@ -16,6 +16,7 @@ if SCRIPT_DIR not in sys.path:
 from modules.editorial_guides_deep import EDITORIAL_GUIDES_DEEP
 from modules.editorial_hubs_part1 import EDITORIAL_HUBS_PART1
 from modules.editorial_hubs_part2 import EDITORIAL_HUBS_PART2
+from modules.editorial_hubs_part3 import EDITORIAL_HUBS_PART3
 from modules.editorial_query_sweep import QUERY_SWEEP_ID, get_query_sweep_block
 from modules.editorial_legal_and_clusters import (
     EDITORIAL_DEPTH_ID,
@@ -213,6 +214,7 @@ def apply_editorial_depth() -> list[str]:
     all_content = {
         **EDITORIAL_HUBS_PART1,
         **EDITORIAL_HUBS_PART2,
+        **EDITORIAL_HUBS_PART3,
         **EDITORIAL_GUIDES_DEEP,
     }
     updated_files: list[str] = []
@@ -306,6 +308,7 @@ def audit_google_content_standards() -> None:
         set(
             list(EDITORIAL_HUBS_PART1.keys())
             + list(EDITORIAL_HUBS_PART2.keys())
+            + list(EDITORIAL_HUBS_PART3.keys())
             + list(EDITORIAL_GUIDES_DEEP.keys())
         )
     )

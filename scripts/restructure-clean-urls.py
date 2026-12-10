@@ -275,6 +275,15 @@ def update_all_static_pages():
     for legal in LEGAL_PATHS:
         route_by_file[route_to_public_file(legal)] = legal
     route_by_file["public/404.html"] = "/404"
+    for r in [
+        "/rohan-ekam-balewadi/4-5-bhk",
+        "/rohan-ekam-balewadi/master-plan-towers",
+        "/rohan-ekam-balewadi/construction-status",
+        "/rohan-ekam-balewadi/specifications",
+        "/rohan-ekam-balewadi/payment-plan-home-loan",
+        "/rohan-ekam-balewadi/site-visit",
+    ]:
+        route_by_file[route_to_public_file(r)] = r
 
     updated = 0
     for path, route in sorted(route_by_file.items()):
@@ -361,7 +370,14 @@ def validate_all_clean_urls():
             errors.append(f"Hash fragment found in feed.xml: {tag}")
 
     html_files = ["index.html"] + discover_public_html_files()
-    valid_routes = {"/"} | set(URL_MAP.values()) | LEGAL_PATHS
+    valid_routes = {"/"} | set(URL_MAP.values()) | LEGAL_PATHS | {
+        "/rohan-ekam-balewadi/4-5-bhk",
+        "/rohan-ekam-balewadi/master-plan-towers",
+        "/rohan-ekam-balewadi/construction-status",
+        "/rohan-ekam-balewadi/specifications",
+        "/rohan-ekam-balewadi/payment-plan-home-loan",
+        "/rohan-ekam-balewadi/site-visit",
+    }
 
     for p in html_files:
         txt = open(p, "r", encoding="utf-8").read()

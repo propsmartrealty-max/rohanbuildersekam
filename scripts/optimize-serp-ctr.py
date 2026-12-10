@@ -58,6 +58,30 @@ SERP_MAP: dict[str, tuple[str, str]] = {
         "Rohan Ekam Sample Flat, Videos & Site Status [2026]",
         "Watch 6 official Rohan Ekam Balewadi walkthrough videos, verify live construction status & book a guided sample flat tour in Pune 411045 (+91 7744009295) →",
     ),
+    "public/rohan-ekam-balewadi/4-5-bhk.html": (
+        "Rohan Ekam 4.5 BHK Balewadi | Sky Villas & Duplex Price",
+        "Explore Rohan Ekam 4.5 BHK sky villas & duplexes in Balewadi (2,033–2,150 sq.ft. carpet) from ₹3.55 Cr*+. Private study, staff suite & Mula river views →",
+    ),
+    "public/rohan-ekam-balewadi/master-plan-towers.html": (
+        "Rohan Ekam Balewadi Master Plan | 9 Towers & 13 Acres",
+        "Inspect Rohan Ekam's 13-acre Balewadi master plan: 9 towers (A–I), 80% open riverfront greens, Level 14 sky-bridge & Phase 1/2 zoning. View Site Plan →",
+    ),
+    "public/rohan-ekam-balewadi/construction-status.html": (
+        "Rohan Ekam Construction Status | Balewadi Tower Progress",
+        "Track Rohan Ekam Balewadi construction status & Mivan ALUFORM slab cycles across Phase 1 (P52100052298) & Phase 2 (PR1261012502532). Check Handover →",
+    ),
+    "public/rohan-ekam-balewadi/specifications.html": (
+        "Rohan Ekam Specifications | Interiors & Civil Specs [2026]",
+        "Verify Rohan Ekam Balewadi specifications: ALUFORM monolithic RCC, acoustic double glazing, Kohler fittings, digital locks & EV bays. View Full Specs →",
+    ),
+    "public/rohan-ekam-balewadi/payment-plan-home-loan.html": (
+        "Rohan Ekam Payment Plan & Home Loan | CLP & Banks [2026]",
+        "Download Rohan Ekam Balewadi CLP payment schedule, 10% booking milestones, SBI/HDFC/ICICI APF home loans & 7% stamp duty breakup. Calculate EMI →",
+    ),
+    "public/rohan-ekam-balewadi/site-visit.html": (
+        "Rohan Ekam Balewadi Site Visit | Book Sample Flat Tour",
+        "Book an official Rohan Ekam Balewadi Experience Centre & sample flat tour (10 AM–7 PM IST, PIN 411045). Direct Priority Desk: +91 7744009295 →",
+    ),
     "public/rohan-ekam-balewadi/location-map.html": (
         "Rohan Ekam Balewadi Address, Location Map & PIN 411045",
         "Verified Rohan Ekam address behind Balewadi High Street (18.5772, 73.7661): 4 mins Metro Line 3, 5 mins NH-48 & 12 mins Hinjawadi IT Park. View Map →",

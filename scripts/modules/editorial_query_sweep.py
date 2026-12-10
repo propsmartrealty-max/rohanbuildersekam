@@ -303,6 +303,30 @@ QUERY_SWEEP_BLOCKS: dict[str, str] = {
         <h2>Sample Flat Gallery Timings &amp; 6 Official Video Walkthroughs</h2>
         <p>Book an in-person or live virtual sample residence walkthrough (open daily 9:30 AM–7:00 PM behind Balewadi High Street) and watch all 6 architectural, landscape, and Level 14 walkthrough videos via <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer">+91 7744009295</a>.</p>
       </section>""",
+    "public/rohan-ekam-balewadi/4-5-bhk.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>4.5 BHK Sky Villa Search Queries: Duplexes, Private Foyers &amp; River Decks</h2>
+        <p>Answers top buyer queries for <strong>Rohan Ekam 4.5 BHK Balewadi</strong>, <strong>4.5 BHK carpet area (2,033–2,150 sq.ft.)</strong>, and <strong>Rohan Ekam duplex penthouse pricing (₹3.55 Cr*+)</strong>—highlighting dedicated study rooms, staff quarters, and double-height Mula River balconies.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/master-plan-towers.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Master Plan Search Queries: 13 Acres, 9 Towers &amp; Sun-Path Orientation</h2>
+        <p>Covers <strong>Rohan Ekam master plan PDF</strong>, <strong>9-tower layout (A–I)</strong>, <strong>80% open podium &amp; riverfront green ratio</strong>, and <strong>Phase 1 vs Phase 2 tower placement</strong> along the Mula River bend behind Balewadi High Street.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/construction-status.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Construction Status Queries: Mivan ALUFORM &amp; Phase-Wise Handover</h2>
+        <p>Addresses <strong>Rohan Ekam construction status today</strong>, <strong>Balewadi site progress</strong>, <strong>Phase 1 (P52100052298) vs Phase 2 (PR1261012502532) slab cycles</strong>, and <strong>2027–2028 possession windows</strong> built with monolithic ALUFORM technology.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/specifications.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Specifications Search Queries: Acoustic Glazing, Kohler &amp; EV Bays</h2>
+        <p>Answers <strong>Rohan Ekam Balewadi interior specifications</strong>, <strong>Mivan RCC wall finish</strong>, <strong>acoustic double-glazed windows</strong>, <strong>digital smart locks</strong>, and <strong>EV car charging infrastructure</strong> across all 9 residential towers.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/payment-plan-home-loan.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Payment Plan &amp; Home Loan Queries: CLP Slabs, SBI/HDFC APF &amp; Taxes</h2>
+        <p>Covers <strong>Rohan Ekam CLP payment schedule</strong>, <strong>10% booking &amp; agreement milestones</strong>, <strong>SBI/HDFC/ICICI/Axis approved home loan banks</strong>, <strong>7% stamp duty (6% women)</strong>, and <strong>5% GST</strong> for West Pune buyers and NRIs.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/site-visit.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Site Visit Search Queries: Balewadi Experience Centre &amp; Sample Flat</h2>
+        <p>Provides <strong>Rohan Ekam Balewadi site visit booking</strong>, <strong>Experience Centre timings (10 AM–7 PM IST)</strong>, <strong>PIN 411045 navigation</strong>, and instant appointment confirmation on <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer">+91 7744009295</a>.</p>
+      </section>""",
 }
 
 

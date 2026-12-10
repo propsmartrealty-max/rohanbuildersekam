@@ -600,9 +600,10 @@ def validate_enterprise_indexing():
     videos = re.findall(r"<video:video>", sm)
     images = re.findall(r"<image:image>", sm)
 
-    if len(locs) != 38:
-        errors.append(f"Expected 38 sitemap URLs, got {len(locs)}")
-    if len(hreflang_en) != 38 or len(hreflang_def) != 38:
+    expected_count = len(discover_indexable_static_files()) + 1
+    if len(locs) != expected_count:
+        errors.append(f"Expected {expected_count} sitemap URLs, got {len(locs)}")
+    if len(hreflang_en) != expected_count or len(hreflang_def) != expected_count:
         errors.append(f"Mismatch hreflang counts in sitemap.xml: en-IN={len(hreflang_en)} x-default={len(hreflang_def)}")
     if len(videos) < 12:
         errors.append(f"Expected >= 12 video sitemap nodes across / and video hub, got {len(videos)}")

@@ -686,6 +686,102 @@ HUBS_CONTENT = {
              "Yes, the official experience center and model residence gallery in Balewadi are open daily by prior VIP appointment via +91 7744009295 or WhatsApp.")
         ]
     },
+    "public/rohan-ekam-balewadi/4-5-bhk.html": {
+        "title": "4.5 BHK Sky Villas & Duplex Penthouses at Rohan Ekam Balewadi",
+        "summary": (
+            "Explore <strong>Rohan Ekam 4.5 BHK sky villas in Balewadi</strong> spanning 2,033–2,150+ sq.ft. RERA carpet from ₹3.55 Cr*+, "
+            "featuring private study suites, independent staff quarters, double-height Mula riverfront decks, and Level 14 Sky Ground access."
+        ),
+        "bullets": [
+            "<strong>Ultra-Spacious Floorplate:</strong> Dedicated work-from-home study, walk-in closets, and private elevator foyers in select riverfront towers.",
+            "<strong>Dual-Realm Lifestyle:</strong> Direct sky-bridge access to Level 14 Sky Ground plus 1.2 km Mula riverfront promenade.",
+            "<strong>Compare Options:</strong> <a href=\"/rohan-ekam-balewadi/4-bhk\">4 BHK Riverfront Suites</a> &bull; <a href=\"/rohan-ekam-balewadi/price-cost-sheet\">Full Price &amp; Cost Sheet</a>."
+        ],
+        "extra_faqs": [
+            ("What is the carpet area and price of 4.5 BHK at Rohan Ekam Balewadi?",
+             "The flagship 4.5 BHK sky villas and duplexes span ~2,033–2,150+ sq.ft. RERA carpet starting from ₹3.55 Cr*+ all-inclusive depending on floor rise and river view.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/master-plan-towers.html": {
+        "title": "13-Acre Master Plan, 9 Towers (A–I) & Open Space Architecture",
+        "summary": (
+            "Examine the <strong>13-acre Rohan Ekam Balewadi master plan</strong> designed by Ar. Sanjay Mohe—organizing <strong>9 high-rise towers</strong> "
+            "around 80% traffic-free landscaped greens, underground perimeter parking, and the suspended Level 14 sky-bridge."
+        ),
+        "bullets": [
+            "<strong>Zero-Vehicle Ground &amp; Sky Realms:</strong> Basement ramps divert cars at the gate so families enjoy uninterrupted riverfront parks.",
+            "<strong>Sun-Path &amp; Wind Optimization:</strong> Staggered tower geometry maximizes natural daylight and Mula valley cross-ventilation.",
+            "<strong>Explore Layout:</strong> <a href=\"/rohan-ekam-balewadi/brochure-floor-plans\">Tower Floor Plans</a> &bull; <a href=\"/rohan-ekam-balewadi/amenities\">50+ Dual-Realm Amenities</a>."
+        ],
+        "extra_faqs": [
+            ("How many towers and acres are in the Rohan Ekam Balewadi master plan?",
+             "Rohan Ekam spans 13 contiguous acres along the Mula Riverfront with 9 high-rise residential towers up to 30 storeys linked at Level 14.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/construction-status.html": {
+        "title": "Construction Status, Mivan ALUFORM Cycles & Possession Timeline",
+        "summary": (
+            "Track live <strong>Rohan Ekam Balewadi construction status</strong> across <strong>Phase 1 (P52100052298)</strong> and <strong>Phase 2 (PR1261012502532)</strong>—"
+            "engineered with monolithic Mivan ALUFORM shuttering for faster, leak-resistant tower delivery."
+        ),
+        "bullets": [
+            "<strong>ALUFORM Monolithic Speed:</strong> Single-pour concrete walls and slabs eliminate masonry cracks and accelerate upper-floor cycles.",
+            "<strong>Phase-Wise Delivery:</strong> Phase 1 structural slabs lead toward the targeted Dec 2027–2028* possession window.",
+            "<strong>Verify Filings:</strong> <a href=\"/rohan-ekam-balewadi/rera-possession\">MahaRERA Certificates</a> &bull; <a href=\"/rohan-ekam-balewadi/site-visit\">Book Site Inspection</a>."
+        ],
+        "extra_faqs": [
+            ("What construction technology is used at Rohan Ekam Balewadi?",
+             "Rohan Ekam uses monolithic Mivan ALUFORM aluminum shuttering RCC construction, ensuring superior seismic safety, smooth wall finishes, and faster floor-cycle timelines.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/specifications.html": {
+        "title": "Civil, Acoustic Glazing, Sanitaryware & Smart-Home Specifications",
+        "summary": (
+            "Review verified <strong>Rohan Ekam Balewadi specifications</strong>: Seismic Zone-III ALUFORM RCC, acoustic double-glazed windows, "
+            "Kohler/Grohe bath fittings, digital smart main-door locks, and EV-ready covered parking bays."
+        ),
+        "bullets": [
+            "<strong>Rohan PLUS Comfort:</strong> Cross-ventilated layouts with zero-wastage corridors and wide river-facing balconies.",
+            "<strong>Acoustic &amp; Thermal Envelope:</strong> High-grade UPVC/anodized glazing cuts heat gain and urban noise.",
+            "<strong>See More:</strong> <a href=\"/rohan-ekam-balewadi/guides/rohan-plus-homes\">Rohan PLUS Design Study</a> &bull; <a href=\"/rohan-ekam-balewadi/amenities\">Clubhouse &amp; Amenities</a>."
+        ],
+        "extra_faqs": [
+            ("Do Rohan Ekam Balewadi apartments include EV charging and smart locks?",
+             "Yes, residences feature digital smart-lock main doors, video door phones, and EV charging provisions in covered parking bays.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/payment-plan-home-loan.html": {
+        "title": "RERA CLP Payment Plan, Approved Banks & Stamp Duty Guide",
+        "summary": (
+            "Understand the <strong>Rohan Ekam Balewadi Construction-Linked Payment (CLP) schedule</strong>, 10% booking &amp; agreement flow, "
+            "<strong>SBI, HDFC, ICICI &amp; Axis APF home loan</strong> approvals, and Maharashtra stamp duty/GST rules."
+        ),
+        "bullets": [
+            "<strong>Milestone-Triggered Slabs:</strong> Bank disbursements align strictly with certified plinth, tower slab, and finishing stages.",
+            "<strong>All-Inclusive Clarity:</strong> Transparent 7% Pune stamp duty (6% women), 5% GST, and 1% registration (capped at ₹30,000).",
+            "<strong>Next Steps:</strong> <a href=\"/rohan-ekam-balewadi/price-cost-sheet\">Detailed Cost Sheet</a> &bull; <a href=\"/rohan-ekam-balewadi/guides/stamp-duty-rera\">Stamp Duty &amp; RERA Manual</a>."
+        ],
+        "extra_faqs": [
+            ("Which banks have approved home loans for Rohan Ekam Balewadi?",
+             "Major APF-approved banks including SBI, HDFC Bank, ICICI Bank, Axis Bank, and Kotak Mahindra Bank offer home loans for Rohan Ekam Phase 1 and Phase 2.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/site-visit.html": {
+        "title": "Official Balewadi Experience Centre & Sample Flat Tour Booking",
+        "summary": (
+            "Schedule your <strong>official Rohan Ekam Balewadi site visit</strong> at the Experience Centre near Mula Riverfront (PIN 411045), "
+            "open daily <strong>10:00 AM – 7:00 PM IST</strong> for 3D scale-model briefings and sample flat tours."
+        ),
+        "bullets": [
+            "<strong>Zero-Brokerage Priority Desk:</strong> Direct Relationship Manager walkthrough of floor plans, MahaRERA files, and tower inventory.",
+            "<strong>Instant Appointment:</strong> Book via <a href=\"https://wa.me/917744009295\" target=\"_blank\" rel=\"noreferrer\">WhatsApp +91 7744009295</a> or the official form above.",
+            "<strong>Prepare for Visit:</strong> <a href=\"/rohan-ekam-balewadi/location-map\">Google Map Pin (18.5772, 73.7661)</a> &bull; <a href=\"/rohan-ekam-balewadi/sample-flat-videos\">Video Walkthroughs</a>."
+        ],
+        "extra_faqs": [
+            ("What are the Rohan Ekam Balewadi Experience Centre timings?",
+             "The Rohan Ekam Experience Centre and sample flat gallery in Balewadi (Pune 411045) are open daily from 10:00 AM to 7:00 PM IST by prior appointment via +91 7744009295.")
+        ]
+    },
     "public/rohan-ekam-balewadi/location-map.html": {
         "title": "Rohan Ekam Balewadi Address, Google Map Pin & Daily Commute Matrix (411045)",
         "summary": (
