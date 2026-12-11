@@ -360,6 +360,101 @@ GUIDES_CONTENT = {
              "Two full realms of amenities—Ground Riverfront boardwalk, 50m Olympic pool, squash/tennis courts, and Ar. Sanjay Mohe's Level 14 Sky Ground lounges—provide both indoor hospitality and tranquil high-altitude relaxation.")
         ]
     },
+    "public/rohan-ekam-balewadi/guides/schools-hospitals-balewadi.html": {
+        "quick_answer_title": "Quick Answer: Top Schools, Colleges & Hospitals Near Rohan Ekam Balewadi",
+        "quick_answer": (
+            "Families at <strong>Rohan Ekam Balewadi (PIN 411045)</strong> enjoy 3–12 minute access to <strong>NICMAR, MITCON, CM International, Vibgyor High, and Orchid School</strong>, "
+            "plus 7–10 minute emergency reach to <strong>Jupiter Hospital and Manipal Hospital Baner</strong>. Explore <a href=\"/rohan-ekam-balewadi/location-map\">Location &amp; Pin Map</a>."
+        ),
+        "deep_dive_title": "Balewadi 411045 Family Ecosystem: School-Bus Corridors & Healthcare Proximity",
+        "deep_dive_html": (
+            "<p>Relocating families searching for <strong>best schools near Rohan Ekam Balewadi</strong> and <strong>hospitals near Balewadi High Street</strong> prioritize wide PMC DP roads that keep morning school-bus pickups and medical commutes stress-free.</p>"
+            "<ul>"
+            "<li><strong>K–12 &amp; Higher Education:</strong> Dedicated school-bus routes for CBSE, ICSE, and IB campuses plus walkable proximity to NICMAR and MITCON.</li>"
+            "<li><strong>Multi-Specialty Care:</strong> Jupiter Hospital and Manipal Hospital sit 7–10 minutes away via Baner–Balewadi links.</li>"
+            "</ul>"
+        ),
+        "keywords": [
+            "schools near Rohan Ekam Balewadi", "hospitals near Balewadi High Street", "family apartments Balewadi 411045",
+            "NICMAR MITCON Balewadi flats", "Jupiter Hospital Baner proximity"
+        ],
+        "faqs": [
+            ("Which top schools are closest to Rohan Ekam Balewadi?",
+             "CM International, Vibgyor High, and Orchid School sit within 6 to 12 minutes via Baner and Balewadi DP roads."),
+            ("How far are Jupiter Hospital and Manipal Hospital from Rohan Ekam?",
+             "Both Jupiter Hospital and Manipal Hospital in Baner are approximately 7 to 10 minutes by car from Rohan Ekam."),
+            ("Are colleges like NICMAR and MITCON near Rohan Ekam?",
+             "Yes, NICMAR University and MITCON Institute in Balewadi are roughly 3 to 5 minutes from the site."),
+            ("Do school buses pick up directly from Rohan Ekam Balewadi?",
+             "Yes, major Baner, Aundh, and Wakad CBSE/ICSE school buses run routes along the wide Balewadi DP road outside the gate."),
+            ("Are daily clinics and pharmacies walkable from Rohan Ekam?",
+             "Balewadi High Street clinics, pediatricians, and 24-hour pharmacies are 4 to 5 minutes from the main entrance.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/guides/it-commute-balewadi.html": {
+        "quick_answer_title": "Quick Answer: Daily Commute Times from Rohan Ekam Balewadi to Pune IT Hubs",
+        "quick_answer": (
+            "<strong>Rohan Ekam Balewadi</strong> cuts West Pune tech commutes to <strong>3–6 mins for Balewadi High Street MNCs</strong>, "
+            "<strong>6–10 mins for Baner Tech Parks</strong>, and <strong>12–20 mins for Hinjawadi IT Park Phases 1–3</strong>, backed by "
+            "<strong>Pune Metro Line 3 (~4 mins)</strong>. Check <a href=\"/rohan-ekam-balewadi/hinjawadi-it-park\">Hinjawadi Corridor Guide</a>."
+        ),
+        "deep_dive_title": "West Pune Tech Triangle: Road, Bypass & Metro Line 3 Efficiency",
+        "deep_dive_html": (
+            "<p>Tech professionals searching for <strong>flats near Hinjawadi IT Park inside PMC</strong> and <strong>Balewadi to Baner IT commute</strong> choose Rohan Ekam for signal-light-free NH-48 and Metro Line 3 access.</p>"
+            "<ul>"
+            "<li><strong>Direct Bypass &amp; Metro:</strong> ~4 mins to Balewadi Metro Line 3 stations connecting Hinjawadi to Shivajinagar.</li>"
+            "<li><strong>Hybrid Work-From-Sky:</strong> Level 14 co-working pods and acoustic Rohan PLUS study corners support remote workdays.</li>"
+            "</ul>"
+        ),
+        "keywords": [
+            "Balewadi to Hinjawadi IT Park commute", "flats near Balewadi High Street offices", "Metro Line 3 Balewadi station flats",
+            "Baner IT park residential project", "Rohan Ekam IT professionals Pune"
+        ],
+        "faqs": [
+            ("How long is the commute from Rohan Ekam Balewadi to Hinjawadi IT Park?",
+             "Hinjawadi Phases 1, 2, and 3 are roughly 12 to 20 minutes via the NH-48 bypass or the upcoming Pune Metro Line 3 corridor."),
+            ("How close is Rohan Ekam to Balewadi High Street corporate offices?",
+             "Balewadi High Street offices and Cummins India Campus are just 3 to 6 minutes from Rohan Ekam."),
+            ("Which Metro Line 3 stations serve Rohan Ekam Balewadi?",
+             "Balewadi Phata and Balewadi Stadium stations on Pune Metro Line 3 sit approximately 4 minutes from the project."),
+            ("Does Rohan Ekam support work-from-home professionals?",
+             "Yes, acoustic double-glazed windows, FTTH conduits, and Level 14 outdoor co-working pods support seamless hybrid work."),
+            ("How long does it take to reach Baner Panchshil Business Bay?",
+             "Baner tech parks along Baner–Balewadi Link Road are 6 to 10 minutes away.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/guides/riverfront-microclimate-living.html": {
+        "quick_answer_title": "Quick Answer: Mula Riverfront Safety, Flood-Line & Passive Cooling at Rohan Ekam",
+        "quick_answer": (
+            "<strong>Rohan Ekam Balewadi</strong> pairs statutory <strong>PMC blue/red flood-line setbacks</strong> atop elevated podiums with a "
+            "<strong>1.2 km green riparian buffer</strong> and <strong>Rohan PLUS cross-ventilation</strong>—delivering cooler indoor microclimates "
+            "away from highway exhaust. Explore <a href=\"/rohan-ekam-balewadi/mula-riverfront\">Mula Riverfront Hub</a>."
+        ),
+        "deep_dive_title": "Engineering Waterfront Serenity: Flood-Line Compliance & Mosquito-Free Ventilation",
+        "deep_dive_html": (
+            "<p>Buyers researching <strong>riverfront flats in Balewadi flood line safety</strong> and <strong>Mula riverfront apartments Pune</strong> look for verifiable civil setbacks, stormwater bio-swales, and integrated insect-screen glazing.</p>"
+            "<ul>"
+            "<li><strong>Elevated Podium &amp; Setbacks:</strong> Habitable towers sit cleanly outside river flood buffers with engineered drainage.</li>"
+            "<li><strong>Natural Breeze Corridors:</strong> Staggered 9-tower alignment channels Mula valley breezes through every apartment.</li>"
+            "</ul>"
+        ),
+        "keywords": [
+            "Rohan Ekam Mula riverfront flood line", "riverfront microclimate flats Pune", "Balewadi river view apartments safety",
+            "Rohan PLUS cross ventilation Balewadi", "1.2 km river boardwalk Rohan Ekam"
+        ],
+        "faqs": [
+            ("Is Rohan Ekam Balewadi compliant with Mula River blue and red flood lines?",
+             "Yes, all habitable residential towers follow statutory PMC and MahaRERA river-buffer setbacks atop elevated podium structures."),
+            ("How does riverfront living affect indoor temperature at Rohan Ekam?",
+             "The 1.2 km green riparian tree buffer and Rohan PLUS dual-aspect cross-ventilation help keep apartments naturally cooler during summer."),
+            ("Are mosquito screens provided for river-facing balconies and windows?",
+             "Yes, anodized aluminum / UPVC multi-track sliding systems include integrated mosquito-mesh panels."),
+            ("Is Rohan Ekam quieter than apartments directly on NH-48 highway?",
+             "Yes, its sheltered riverfront position behind Balewadi High Street avoids direct highway diesel exhaust and tire noise."),
+            ("Can residents walk along the Mula Riverfront inside the project?",
+             "Yes, the 13-acre master plan includes a vehicle-free 1.2 km landscaped riverfront boardwalk promenade.")
+        ]
+    },
     "public/rohan-ekam-balewadi/guides/stamp-duty-rera.html": {
         "quick_answer_title": "Quick Answer: Pune Stamp Duty (2026) & Rohan Ekam MahaRERA Numbers",
         "quick_answer": (
@@ -782,6 +877,86 @@ HUBS_CONTENT = {
              "The Rohan Ekam Experience Centre and sample flat gallery in Balewadi (Pune 411045) are open daily from 10:00 AM to 7:00 PM IST by prior appointment via +91 7744009295.")
         ]
     },
+    "public/rohan-ekam-balewadi/phase-1-vs-phase-2.html": {
+        "title": "Phase 1 (P52100052298) vs Phase 2 (PR1261012502532) Guide",
+        "summary": (
+            "Compare <strong>Rohan Ekam Phase 1 vs Phase 2 in Balewadi</strong> across tower mix, central-lawn vs riverfront sightlines, "
+            "CLP payment runway, and 2027–2028* possession targets—sharing full access to the 13-acre clubhouse &amp; Level 14 Sky Ground."
+        ),
+        "bullets": [
+            "<strong>Phase 1 (P52100052298):</strong> Advanced superstructure slabs targeting earlier 2027–2028* family move-in.",
+            "<strong>Phase 2 (PR1261012502532):</strong> Newer 3, 4 &amp; 4.5 BHK river-bend towers with staggered CLP cash-flow spread.",
+            "<strong>Verify More:</strong> <a href=\"/rohan-ekam-balewadi/rera-possession\">MahaRERA Filings</a> &bull; <a href=\"/rohan-ekam-balewadi/construction-status\">Live Construction Status</a>."
+        ],
+        "extra_faqs": [
+            ("Do Phase 1 and Phase 2 residents share the same clubhouse and Level 14 Sky Ground?",
+             "Yes, both MahaRERA phases sit within the unified 13-acre master plan and share full access to the 50m pool, clubhouse, and Level 14 sky-bridge amenities.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/clubhouse-pool.html": {
+        "title": "Double-Height Clubhouse, 50m Olympic Pool & Indoor Sports",
+        "summary": (
+            "Explore <strong>Rohan Ekam Balewadi's central lifestyle spine</strong>: a 50-meter Olympic infinity lap pool, kids' splash pool, "
+            "AC badminton &amp; squash courts, private movie theatre, banquet lawn, and elevated Level 14 Sky Ground lounges."
+        ),
+        "bullets": [
+            "<strong>Monsoon-Proof Indoor Sports:</strong> Climate-controlled badminton, squash, gym, and Pilates studios stay active year-round.",
+            "<strong>Vehicle-Free Access:</strong> Shaded pedestrian walkways link all 9 tower lobbies directly to the aquatic &amp; clubhouse plaza.",
+            "<strong>Explore More:</strong> <a href=\"/rohan-ekam-balewadi/amenities\">All 50+ Amenities</a> &bull; <a href=\"/rohan-ekam-balewadi/master-plan-towers\">13-Acre Master Plan</a>."
+        ],
+        "extra_faqs": [
+            ("Is the 50m Olympic swimming pool at Rohan Ekam open all year?",
+             "Yes, the riverfront infinity lap pool and kids' splash pool are integrated with the central clubhouse deck, complemented by indoor AC sports courts during Pune monsoons.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/carpet-area-dimensions.html": {
+        "title": "Room Dimensions, Balcony Sizes & Rohan PLUS Carpet Efficiency",
+        "summary": (
+            "Inspect <strong>Rohan Ekam Balewadi room-by-room dimensions</strong> across 2 BHK (~790–920 sq.ft.), 3 BHK (~1,150–1,450 sq.ft.), "
+            "4 BHK (~1,620–1,850 sq.ft.) &amp; 4.5 BHK (~2,033–2,150+ sq.ft.) RERA carpet layouts engineered with zero corridor waste."
+        ),
+        "bullets": [
+            "<strong>Square Living-Dining Proportions:</strong> Generous furniture circulation plus deep river-facing sit-out balconies.",
+            "<strong>Dedicated Dry Utility Balcony:</strong> Separates washing/dishwasher plumbing from primary kitchen counters.",
+            "<strong>Check Layouts:</strong> <a href=\"/rohan-ekam-balewadi/brochure-floor-plans\">Download Floor Plans</a> &bull; <a href=\"/rohan-ekam-balewadi/guides/carpet-area-price\">Carpet Area Price Matrix</a>."
+        ],
+        "extra_faqs": [
+            ("How does Rohan PLUS design maximize usable space inside the carpet area?",
+             "Rohan PLUS eliminates dark internal passages and shared light-wells, converting wall-to-wall RERA carpet into bright square rooms and wide balconies.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/maintenance-charges-corpus.html": {
+        "title": "Society Maintenance Charges, Corpus Fund & Green Cost Savers",
+        "summary": (
+            "Review <strong>Rohan Ekam Balewadi monthly maintenance</strong>, possession-stage interest-bearing corpus fund, MSEB/PMC utility charges, "
+            "and how 13-acre scale + STP/solar engineering keep recurring society bills predictable."
+        ),
+        "bullets": [
+            "<strong>PMC Municipal Water Advantage:</strong> Piped PMC Balewadi water lowers summer tanker surcharges.",
+            "<strong>Solar &amp; STP Economies:</strong> Common-area solar power and greywater landscape irrigation trim monthly society costs.",
+            "<strong>Cost Details:</strong> <a href=\"/rohan-ekam-balewadi/price-cost-sheet\">Official Cost Sheet</a> &bull; <a href=\"/rohan-ekam-balewadi/payment-plan-home-loan\">CLP Payment Plan</a>."
+        ],
+        "extra_faqs": [
+            ("When are advance maintenance and corpus fund payable at Rohan Ekam?",
+             "Advance society maintenance and one-time corpus/sinking fund contributions are payable at the Occupancy Certificate (OC) / possession handover stage as itemized in the cost sheet.")
+        ]
+    },
+    "public/rohan-ekam-balewadi/rental-yield-resale.html": {
+        "title": "Balewadi Rental Income, Corporate Leases & 2026–2030 Resale ROI",
+        "summary": (
+            "Evaluate <strong>Rohan Ekam Balewadi rental yield</strong> and capital appreciation driven by Balewadi High Street MNCs, "
+            "Hinjawadi IT Park, Metro Line 3 (~4 mins), and scarce 13-acre PMC riverfront supply."
+        ),
+        "bullets": [
+            "<strong>High Tenant Retention:</strong> Preferred by IT directors, expats, and medical/corporate families near top Baner–Balewadi schools.",
+            "<strong>Resale Liquidity:</strong> CRISIL DA2+ ALUFORM construction and Level 14 sky amenities sustain secondary buyer demand.",
+            "<strong>Investor Guides:</strong> <a href=\"/rohan-ekam-balewadi/guides/nri-investment\">NRI Investment Manual</a> &bull; <a href=\"/rohan-ekam-balewadi/reviews-comparison\">Peer Comparison</a>."
+        ],
+        "extra_faqs": [
+            ("Why does Rohan Ekam command strong rental demand in Balewadi?",
+             "Its 13-acre riverfront gated campus sits 3–6 mins from Balewadi High Street offices, 4 mins from Metro Line 3, and 12–20 mins from Hinjawadi IT Park.")
+        ]
+    },
     "public/rohan-ekam-balewadi/location-map.html": {
         "title": "Rohan Ekam Balewadi Address, Google Map Pin & Daily Commute Matrix (411045)",
         "summary": (
@@ -1173,7 +1348,7 @@ def harden_hubs():
 def validate_keyword_hardening():
     errors = []
     guides = sorted(glob.glob("public/rohan-ekam-balewadi/guides/*.html"))
-    assert len(guides) == 12, f"Expected 12 guides, got {len(guides)}"
+    assert len(guides) == len(GUIDES_CONTENT), f"Expected {len(GUIDES_CONTENT)} guides, got {len(guides)}"
     for g in guides:
         txt = open(g, "r", encoding="utf-8").read()
         if 'id="rohan-ekam-quick-answer"' not in txt:

@@ -112,4 +112,28 @@ GUIDE_QUERY_SWEEP_BLOCKS: dict[str, str] = {
           <li><strong>EV &amp; Parking Provision:</strong> 2–3 covered parking bays with EV charging infrastructure.</li>
         </ul>
       </section>""",
+    "public/rohan-ekam-balewadi/guides/schools-hospitals-balewadi.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Schools, Universities &amp; Hospitals Near Rohan Ekam Balewadi (411045)</h2>
+        <p>Verified drive-time summary for families searching <strong>schools near Rohan Ekam Balewadi</strong> and <strong>hospitals near Balewadi High Street</strong>:</p>
+        <ul>
+          <li><strong>Schools &amp; Campuses:</strong> CM International, Vibgyor High &amp; Orchid School (6–12 mins); NICMAR &amp; MITCON (3–5 mins).</li>
+          <li><strong>Tertiary Hospitals:</strong> Jupiter Hospital Baner &amp; Manipal Hospital Baner (7–10 mins).</li>
+        </ul>
+      </section>""",
+    "public/rohan-ekam-balewadi/guides/it-commute-balewadi.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>IT Commute &amp; Metro Line 3 Distance Summary from Rohan Ekam</h2>
+        <p>Key transit answers for queries on <strong>Balewadi to Hinjawadi commute time</strong> and <strong>Metro Line 3 access</strong>:</p>
+        <ul>
+          <li><strong>Tech Hubs:</strong> Balewadi High Street MNCs (3–6 mins), Baner Panchshil Business Bay (6–10 mins), Hinjawadi IT Park Phases 1–3 (12–20 mins).</li>
+          <li><strong>Metro &amp; Hybrid Work:</strong> ~4 mins to Metro Line 3 Balewadi stations plus Level 14 outdoor co-working pods.</li>
+        </ul>
+      </section>""",
+    "public/rohan-ekam-balewadi/guides/riverfront-microclimate-living.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Mula Riverfront Flood-Line &amp; Microclimate Engineering Facts</h2>
+        <p>Quick answers for buyer queries on <strong>Rohan Ekam Mula riverfront flood line safety</strong> and <strong>passive cooling</strong>:</p>
+        <ul>
+          <li><strong>Statutory Safety:</strong> Blue/red flood-line compliant tower setbacks atop elevated podium plinths with 1.2 km riparian green buffer.</li>
+          <li><strong>Microclimate Comfort:</strong> Dual-aspect Rohan PLUS cross-ventilation paired with fine-gauge mosquito mesh glazing.</li>
+        </ul>
+      </section>""",
 }

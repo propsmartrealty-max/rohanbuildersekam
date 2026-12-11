@@ -201,7 +201,15 @@ def upgrade_static_pages():
                 if ntype in {"WebPage", "BlogPosting", "CollectionPage"}:
                     if "dateModified" in node:
                         node["dateModified"] = LASTMOD_ISO
+                    node["lastReviewed"] = LASTMOD_ISO
                     node.setdefault("inLanguage", "en-IN")
+                    node.setdefault(
+                        "speakable",
+                        {
+                            "@type": "SpeakableSpecification",
+                            "cssSelector": ["h1", "#rohan-ekam-quick-answer"],
+                        },
+                    )
                     node.setdefault("primaryImageOfPage", f"{BASE_URL}/images/optimized/hero-riverfront.webp")
                     node.setdefault(
                         "about",

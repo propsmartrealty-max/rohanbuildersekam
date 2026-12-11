@@ -282,6 +282,14 @@ def update_all_static_pages():
         "/rohan-ekam-balewadi/specifications",
         "/rohan-ekam-balewadi/payment-plan-home-loan",
         "/rohan-ekam-balewadi/site-visit",
+        "/rohan-ekam-balewadi/phase-1-vs-phase-2",
+        "/rohan-ekam-balewadi/clubhouse-pool",
+        "/rohan-ekam-balewadi/carpet-area-dimensions",
+        "/rohan-ekam-balewadi/maintenance-charges-corpus",
+        "/rohan-ekam-balewadi/rental-yield-resale",
+        "/rohan-ekam-balewadi/guides/schools-hospitals-balewadi",
+        "/rohan-ekam-balewadi/guides/it-commute-balewadi",
+        "/rohan-ekam-balewadi/guides/riverfront-microclimate-living",
     ]:
         route_by_file[route_to_public_file(r)] = r
 
@@ -377,6 +385,14 @@ def validate_all_clean_urls():
         "/rohan-ekam-balewadi/specifications",
         "/rohan-ekam-balewadi/payment-plan-home-loan",
         "/rohan-ekam-balewadi/site-visit",
+        "/rohan-ekam-balewadi/phase-1-vs-phase-2",
+        "/rohan-ekam-balewadi/clubhouse-pool",
+        "/rohan-ekam-balewadi/carpet-area-dimensions",
+        "/rohan-ekam-balewadi/maintenance-charges-corpus",
+        "/rohan-ekam-balewadi/rental-yield-resale",
+        "/rohan-ekam-balewadi/guides/schools-hospitals-balewadi",
+        "/rohan-ekam-balewadi/guides/it-commute-balewadi",
+        "/rohan-ekam-balewadi/guides/riverfront-microclimate-living",
     }
 
     for p in html_files:

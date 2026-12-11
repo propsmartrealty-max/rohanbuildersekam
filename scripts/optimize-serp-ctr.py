@@ -82,6 +82,38 @@ SERP_MAP: dict[str, tuple[str, str]] = {
         "Rohan Ekam Balewadi Site Visit | Book Sample Flat Tour",
         "Book an official Rohan Ekam Balewadi Experience Centre & sample flat tour (10 AM–7 PM IST, PIN 411045). Direct Priority Desk: +91 7744009295 →",
     ),
+    "public/rohan-ekam-balewadi/phase-1-vs-phase-2.html": (
+        "Rohan Ekam Phase 1 vs Phase 2 | RERA, Towers & Possession",
+        "Compare Rohan Ekam Phase 1 (P52100052298) vs Phase 2 (PR1261012502532) in Balewadi: 2/3/4/4.5 BHK mix, riverfront views, CLP slabs & handover dates →",
+    ),
+    "public/rohan-ekam-balewadi/clubhouse-pool.html": (
+        "Rohan Ekam Clubhouse & 50m Olympic Pool | Sports & Sky Club",
+        "Tour Rohan Ekam Balewadi's double-height clubhouse, 50m Olympic infinity pool, indoor badminton/squash courts, theatre & Level 14 sky lounges. View →",
+    ),
+    "public/rohan-ekam-balewadi/carpet-area-dimensions.html": (
+        "Rohan Ekam Room Dimensions & Carpet Efficiency | 2–4.5 BHK",
+        "Check room-by-room dimensions, balcony depths & zero-waste Rohan PLUS carpet efficiency across 2, 3, 4 & 4.5 BHK flats at Rohan Ekam Balewadi →",
+    ),
+    "public/rohan-ekam-balewadi/maintenance-charges-corpus.html": (
+        "Rohan Ekam Maintenance Charges, Corpus & Society Fees",
+        "Understand Rohan Ekam Balewadi monthly maintenance, possession-stage corpus fund, PMC municipal water & solar/STP society cost savings. Check Now →",
+    ),
+    "public/rohan-ekam-balewadi/rental-yield-resale.html": (
+        "Rohan Ekam Balewadi Rental Yield, Rent & Resale ROI [2026]",
+        "Analyze expected monthly rent, corporate/NRI lease demand & 2026–2030 resale ROI at Rohan Ekam Balewadi near Metro Line 3 & Hinjawadi IT Park →",
+    ),
+    "public/rohan-ekam-balewadi/guides/schools-hospitals-balewadi.html": (
+        "Schools, Colleges & Hospitals Near Rohan Ekam Balewadi",
+        "Verified drive times from Rohan Ekam Balewadi (411045) to top CBSE/ICSE schools, NICMAR, MITCON, Jupiter Hospital & Manipal Hospital Baner →",
+    ),
+    "public/rohan-ekam-balewadi/guides/it-commute-balewadi.html": (
+        "Balewadi IT Commute Guide | Rohan Ekam to Hinjawadi & Baner",
+        "Daily commute guide from Rohan Ekam Balewadi to Hinjawadi Phases 1–3, Baner tech parks, Balewadi High Street MNCs & Metro Line 3 stations →",
+    ),
+    "public/rohan-ekam-balewadi/guides/riverfront-microclimate-living.html": (
+        "Mula Riverfront Living at Rohan Ekam | Flood-Line & Cooling",
+        "How Rohan Ekam Balewadi combines Mula Riverfront flood-line setbacks, 1.2 km green riparian buffer & Rohan PLUS cross-ventilation for cooler living →",
+    ),
     "public/rohan-ekam-balewadi/location-map.html": (
         "Rohan Ekam Balewadi Address, Location Map & PIN 411045",
         "Verified Rohan Ekam address behind Balewadi High Street (18.5772, 73.7661): 4 mins Metro Line 3, 5 mins NH-48 & 12 mins Hinjawadi IT Park. View Map →",

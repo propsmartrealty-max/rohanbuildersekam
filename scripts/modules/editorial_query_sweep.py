@@ -327,6 +327,26 @@ QUERY_SWEEP_BLOCKS: dict[str, str] = {
         <h2>Site Visit Search Queries: Balewadi Experience Centre &amp; Sample Flat</h2>
         <p>Provides <strong>Rohan Ekam Balewadi site visit booking</strong>, <strong>Experience Centre timings (10 AM–7 PM IST)</strong>, <strong>PIN 411045 navigation</strong>, and instant appointment confirmation on <a href="https://wa.me/917744009295" target="_blank" rel="noreferrer">+91 7744009295</a>.</p>
       </section>""",
+    "public/rohan-ekam-balewadi/phase-1-vs-phase-2.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Phase 1 vs. Phase 2 Search Queries: P52100052298 vs. PR1261012502532</h2>
+        <p>Answers buyer queries comparing <strong>Rohan Ekam Phase 1 vs Phase 2</strong>, <strong>tower inventory differences</strong>, <strong>2027–2028 possession gap</strong>, and <strong>river-facing corner availability</strong> inside the 13-acre Balewadi estate.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/clubhouse-pool.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Clubhouse &amp; Pool Search Queries: 50m Olympic Lap Pool &amp; Indoor Courts</h2>
+        <p>Covers <strong>Rohan Ekam clubhouse size</strong>, <strong>50m Olympic infinity pool</strong>, <strong>indoor badminton &amp; squash courts</strong>, <strong>private screening theatre</strong>, and <strong>Level 14 sky lounges</strong>.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/carpet-area-dimensions.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Room Dimensions Queries: RERA Carpet, Balcony Depth &amp; PLUS Efficiency</h2>
+        <p>Addresses <strong>Rohan Ekam 2 BHK, 3 BHK, 4 BHK &amp; 4.5 BHK room dimensions</strong>, <strong>dry balcony sizes</strong>, <strong>ceiling height</strong>, and <strong>zero-corridor-waste PLUS layouts</strong>.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/maintenance-charges-corpus.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Maintenance &amp; Corpus Queries: Monthly Society Fee &amp; Sinking Fund</h2>
+        <p>Answers <strong>Rohan Ekam Balewadi monthly maintenance per sq.ft.</strong>, <strong>advance maintenance at possession</strong>, <strong>interest-bearing corpus fund</strong>, and <strong>PMC water savings</strong>.</p>
+      </section>""",
+    "public/rohan-ekam-balewadi/rental-yield-resale.html": """<section id="rohan-ekam-query-sweep" class="eeat-depth-section">
+        <h2>Rental Yield &amp; Resale Queries: Monthly Rent &amp; 5-Year Appreciation</h2>
+        <p>Covers <strong>Rohan Ekam Balewadi expected rent</strong>, <strong>corporate &amp; expat lease demand</strong>, <strong>Metro Line 3 price impact</strong>, and <strong>resale liquidity vs Baner &amp; Wakad</strong>.</p>
+      </section>""",
 }
 
 
