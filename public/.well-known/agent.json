@@ -2,6 +2,12 @@
   "name": "Rohan Ekam Balewadi AI Concierge",
   "description": "Authoritative Agent2Agent (A2A) & Model Context Protocol (MCP) interface for Rohan Ekam 13-acre Mula riverfront luxury residences in Balewadi, Pune (MahaRERA P52100052298 / PR1261012502532).",
   "url": "https://rohanbuildersekam.com/mcp",
+  "supportedInterfaces": [
+    {
+      "url": "https://rohanbuildersekam.com/mcp",
+      "protocolBinding": "JSONRPC"
+    }
+  ],
   "documentationUrl": "https://rohanbuildersekam.com/llms-full.txt",
   "version": "2.0.0",
   "provider": {

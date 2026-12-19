@@ -32,7 +32,7 @@ Answer concisely, accurately, and helpfully using ONLY these verified facts:
 - Official Contact / Site Visit: WhatsApp or Call +91 7744009295, or visit https://rohanbuildersekam.com/rohan-ekam-balewadi/site-visit.
 Never invent unverified discounts or possession dates. Keep answers crisp (under 140 words) with bullet points when comparing.`;
 
-const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+const GEMINI_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-2.5-flash'];
 
 const TOPIC_CITATIONS = [
   { match: /2\s*bhk|1\.45/i, url: 'https://rohanbuildersekam.com/rohan-ekam-balewadi/2-bhk', label: '2 BHK Floor Plans & Price' },
@@ -126,26 +126,30 @@ export async function onRequest(context) {
   const startedAt = Date.now();
   let lastError = null;
   for (const model of GEMINI_MODELS) {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
-    const res = await fetch(endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(requestPayload),
-    });
+    try {
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+      const res = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(requestPayload),
+      });
 
-    const data = await res.json().catch(() => ({}));
-    if (res.ok) {
-      const reply = data?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('').trim();
-      if (reply) {
-        return jsonResponse({
-          reply,
-          model,
-          latencyMs: Date.now() - startedAt,
-          citations: resolveCitations(userMessage, reply),
-        });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok) {
+        const reply = data?.candidates?.[0]?.content?.parts?.map((p) => p.text || '').join('').trim();
+        if (reply) {
+          return jsonResponse({
+            reply,
+            model,
+            latencyMs: Date.now() - startedAt,
+            citations: resolveCitations(userMessage, reply),
+          });
+        }
       }
+      lastError = data?.error?.message || `HTTP ${res.status}`;
+    } catch (err) {
+      lastError = err?.message || 'Fetch error';
     }
-    lastError = data?.error?.message || `HTTP ${res.status}`;
   }
 
   return jsonResponse(
