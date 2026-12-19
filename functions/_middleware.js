@@ -125,6 +125,7 @@ function htmlToMarkdown(html, canonicalUrl) {
     `title: "${title.replace(/"/g, '\\"')}"`,
     desc ? `description: "${desc.replace(/"/g, '\\"')}"` : null,
     `canonical: ${canonicalUrl}`,
+    `search: ${CANONICAL_ORIGIN}/api/search?q={searchTerms}`,
     `source: ${CANONICAL_ORIGIN}/llms.txt`,
     '---',
     '',
