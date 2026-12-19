@@ -618,6 +618,7 @@ EXPANSION_PAGES: list[dict] = [
           <div class="card">
             <h2>Why Contiguous 13-Acre Scale Wins Over Standalone Towers</h2>
             <p>In standalone 1-acre buildings along Pancard Club Road, children play in driveway margins and residents lack dedicated jogging tracks. At <strong>Rohan Ekam</strong>, 80%+ open space creates a true resort ecosystem inside PMC limits—without sacrificing proximity to Baner's schools, clinics, and cafes.</p>
+            <p>Furthermore, resale buyers in West Pune's 2026–2030 secondary market consistently favour multi-tower gated communities with full clubhouse ecosystems, 50m lap pools, and riverfront promenades over single-tower infill plots. Combined with 4-minute access to the upcoming Pune Metro Line 3 Balewadi Station and NH-48 bypass, Rohan Ekam protects both daily family convenience and long-term capital appreciation.</p>
             <p>Compare broader corridors on <a href="/rohan-ekam-balewadi/baner-balewadi">Baner–Balewadi Luxury Residences</a> or <a href="/rohan-ekam-balewadi/baner-pashan-link-road">Baner–Pashan Link Road Access</a>.</p>
           </div>
         """,
@@ -760,6 +761,7 @@ EXPANSION_PAGES: list[dict] = [
           <div class="card">
             <h2>Why Green Engineering Boosts 2026–2035 Resale Value</h2>
             <p>Institutional buyers, MNC tenants, and younger tech families actively filter for EV-ready parking and green-certified communities. Retrofitting high-power EV charging into 15-year-old apartment basements is expensive and legally contentious; buying into an EV-ready Mivan community like <strong>Rohan Ekam</strong> future-proofs your asset from day one.</p>
+            <p>Beyond electric mobility, closed-loop STP greywater recycling, deep monsoon rainwater harvesting pits, and rooftop solar common-area arrays insulate residents from rising municipal utility tariffs across Pune. Over a 10-year ownership horizon, energy-efficient riverfront towers maintain lower monthly society maintenance per square foot while commanding stronger corporate lease preference along the Balewadi–Baner–Hinjawadi corridor, backed by Rohan Builders' CRISIL DA2+ engineering standards.</p>
             <p>Explore riverfront ecology in <a href="/rohan-ekam-balewadi/guides/riverfront-microclimate-living">Mula Riverfront Microclimate Living</a> or review full <a href="/rohan-ekam-balewadi/specifications">Civil &amp; MEP Specifications</a>.</p>
           </div>
         """,

@@ -82,6 +82,13 @@ const GROUNDING_DATA = {
     apfBanks: ['SBI', 'HDFC Bank', 'ICICI Bank', 'Axis Bank', 'Kotak Mahindra Bank', 'Tata Capital'],
     sustainability: ['EV-ready parking', 'Rooftop solar common lighting', '100% STP greywater recycling', 'Rainwater harvesting'],
   },
+  puneRealEstateMarket: {
+    corridor: 'West Pune (Balewadi–Baner–Hinjawadi–Wakad–Aundh)',
+    historicalAppreciation: '8.5% - 11.5% p.a. in PMC Balewadi–Baner luxury micro-market',
+    grossRentalYield: '3.5% - 4.5% p.a. driven by Balewadi High Street GCCs & Hinjawadi IT Park',
+    infrastructureDrivers: ['Pune Metro Line 3 (Hinjawadi–Shivajinagar)', 'Pune Ring Road', 'NH-48 Mumbai–Bangalore Bypass'],
+    comparisonHub: 'https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/west-vs-east-pune',
+  },
   contact: {
     whatsapp: '+91 7744009295',
     siteVisitPortal: 'https://rohanbuildersekam.com/rohan-ekam-balewadi/site-visit',

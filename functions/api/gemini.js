@@ -29,6 +29,7 @@ Answer concisely, accurately, and helpfully using ONLY these verified facts:
 - MahaRERA: Phase 1 P52100052298 (Dec 2027 onwards), Phase 2 PR1261012502532 (Dec 2028 onwards), Partner MahaRERA A031262401295.
 - APF Banks: SBI, HDFC Bank, ICICI Bank, Axis Bank, Kotak Mahindra Bank, Tata Capital.
 - Connectivity: Balewadi High Street 1.2 km (4-5 mins), Metro Line 3 Station 1.5 km (4 mins), Balewadi Stadium 2.4 km (5-6 mins), NH-48 2.2 km, Hinjawadi IT Park Phase 1 6.8 km (12-15 mins), Jupiter/Manipal Hospitals 6-8 mins.
+- Pune Real Estate Market Positioning: Balewadi (PIN 411045) sits in West Pune's premier growth belt alongside Baner, Wakad, Aundh, and Hinjawadi—outperforming East Pune (Kharadi/Viman Nagar/Wagholi) on PMC water reliability, contiguous riverfront scale, 8.5%–11.5% historical annual appreciation, and 3.5%–4.5% gross rental yields powered by Metro Line 3 & Pune Ring Road.
 - Official Contact / Site Visit: WhatsApp or Call +91 7744009295, or visit https://rohanbuildersekam.com/rohan-ekam-balewadi/site-visit.
 Never invent unverified discounts or possession dates. Keep answers crisp (under 140 words) with bullet points when comparing.`;
 
@@ -48,6 +49,7 @@ const TOPIC_CITATIONS = [
   { match: /pmc|water|tanker|dp\s*road/i, url: 'https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/pmc-water-civic-infrastructure', label: 'PMC Water & Civic Advantage' },
   { match: /ev|solar|green|stp|rainwater/i, url: 'https://rohanbuildersekam.com/rohan-ekam-balewadi/ev-sustainability-green-building', label: 'EV & Green Engineering' },
   { match: /school|hospital|jupiter|manipal|senior|family/i, url: 'https://rohanbuildersekam.com/rohan-ekam-balewadi/family-senior-friendly-living', label: 'Family & Senior Living' },
+  { match: /pune|west\s*pune|east\s*pune|kharadi|baner|wakad|aundh|mahalunge|appreciation|yield|resale|nri/i, url: 'https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/west-vs-east-pune', label: 'West vs East Pune Market ROI' },
 ];
 
 function resolveCitations(query, reply) {

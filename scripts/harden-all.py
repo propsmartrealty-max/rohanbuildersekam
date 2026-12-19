@@ -12,7 +12,8 @@ import sys
 
 PIPELINE_STAGES: list[tuple[str, list[str]]] = [
     ("0/6 Balewadi Ecosystem Programmatic Expansion", [sys.executable, "scripts/expand-balewadi-ecosystem.py"]),
-    ("1/6 Keyword Ecosystem & FAQ/Schema Parity", [sys.executable, "scripts/harden-keywords-content.py"]),
+    ("1/7 Keyword Ecosystem & FAQ/Schema Parity", [sys.executable, "scripts/harden-keywords-content.py"]),
+    ("2/7 Pune Real Estate Market & Balewadi Ecosystem", [sys.executable, "scripts/harden-pune-market-ecosystem.py"]),
     ("2/6 Content Depth, E-E-A-T, Query Sweep & UI Privacy", [sys.executable, "scripts/harden-content-depth.py"]),
     ("3/6 SERP CTR Titles, Descriptions & Rich Results", [sys.executable, "scripts/optimize-serp-ctr.py"]),
     ("4/6 Clean URLs, Breadcrumbs & Structural Integrity", [sys.executable, "scripts/restructure-clean-urls.py"]),
