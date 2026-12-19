@@ -1,0 +1,54 @@
+{
+  "name": "Rohan Ekam Balewadi AI Concierge",
+  "description": "Authoritative Agent2Agent (A2A) & Model Context Protocol (MCP) interface for Rohan Ekam 13-acre Mula riverfront luxury residences in Balewadi, Pune (MahaRERA P52100052298 / PR1261012502532).",
+  "url": "https://rohanbuildersekam.com/mcp",
+  "documentationUrl": "https://rohanbuildersekam.com/llms-full.txt",
+  "version": "2.0.0",
+  "provider": {
+    "organization": "Rohan Ekam Authorised Relationship Desk",
+    "url": "https://rohanbuildersekam.com/"
+  },
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": ["text/plain", "application/json"],
+  "defaultOutputModes": ["application/json", "text/markdown", "text/plain"],
+  "authentication": {
+    "schemes": ["none"]
+  },
+  "endpoints": {
+    "mcp": "https://rohanbuildersekam.com/mcp",
+    "aiGrounding": "https://rohanbuildersekam.com/api/ai-grounding",
+    "openApi": "https://rohanbuildersekam.com/.well-known/openapi.yaml",
+    "llmsTxt": "https://rohanbuildersekam.com/llms.txt",
+    "llmsFullTxt": "https://rohanbuildersekam.com/llms-full.txt"
+  },
+  "skills": [
+    {
+      "id": "floor-plans-pricing",
+      "name": "Floor Plans & 2026 Pricing Lookup",
+      "description": "Retrieve RERA carpet areas, room dimensions, and starting prices for 2, 3, 4 & 4.5 BHK residences at Rohan Ekam Balewadi.",
+      "tags": ["real-estate", "balewadi", "pune", "floor-plans", "pricing"]
+    },
+    {
+      "id": "cost-sheet-emi-calculator",
+      "name": "All-In Cost Sheet & Home Loan EMI Calculator",
+      "description": "Calculate Maharashtra 6%/5% PMC stamp duty, ₹30k registration, 5% GST, and APF bank home loan EMIs.",
+      "tags": ["finance", "stamp-duty", "emi", "apf-banks"]
+    },
+    {
+      "id": "balewadi-ecosystem-intelligence",
+      "name": "Balewadi Ecosystem & Connectivity Intelligence",
+      "description": "Query Pune Metro Line 3 distances, Balewadi Stadium, Mivan ALUFORM specs, PMC water security, and Level 14 Sky Ground.",
+      "tags": ["balewadi", "metro-line-3", "mivan", "pmc-water", "connectivity"]
+    },
+    {
+      "id": "maharera-verification",
+      "name": "MahaRERA & Possession Schedule Verification",
+      "description": "Verify MahaRERA Phase 1 (P52100052298) & Phase 2 (PR1261012502532) filings, SEIAA EC, and possession dates.",
+      "tags": ["maharera", "compliance", "possession"]
+    }
+  ]
+}

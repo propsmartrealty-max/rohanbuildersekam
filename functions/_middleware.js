@@ -207,7 +207,7 @@ export async function onRequest(context) {
         `<${CANONICAL_ORIGIN}/feed.xml>; rel="alternate"; type="application/rss+xml"`,
         `<${CANONICAL_ORIGIN}/feed.json>; rel="alternate"; type="application/feed+json"`,
         `<${CANONICAL_ORIGIN}/llms.txt>; rel="describedby"; type="text/markdown"`,
-        `<${CANONICAL_ORIGIN}/.well-known/agent.json>; rel="agent"; type="application/json"`,
+        `<${CANONICAL_ORIGIN}/.well-known/agent-card.json>; rel="agent"; type="application/json"`,
         `<${CANONICAL_ORIGIN}/.well-known/agent-skills/index.json>; rel="agent-skills"; type="application/json"`,
         `<${CANONICAL_ORIGIN}/.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json"`,
         `<${CANONICAL_ORIGIN}/.well-known/http-message-signatures-directory>; rel="http-message-signatures-directory"; type="application/http-message-signatures-directory+json"`,

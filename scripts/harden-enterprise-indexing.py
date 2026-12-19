@@ -243,7 +243,8 @@ def upgrade_static_pages():
             f'\n    <link rel="alternate" type="application/feed+json" title="Rohan Ekam Balewadi JSON Feed" href="{BASE_URL}/feed.json" />'
             f'\n    <link rel="ai-catalog" type="application/json" href="{BASE_URL}/.well-known/ai-catalog.json" />'
             f'\n    <link rel="api-catalog" type="application/linkset+json" href="{BASE_URL}/.well-known/api-catalog" />'
-            f'\n    <link rel="agent" type="application/json" href="{BASE_URL}/.well-known/agent.json" />'
+            f'\n    <link rel="agent" type="application/json" href="{BASE_URL}/.well-known/agent-card.json" />'
+            f'\n    <link rel="search" type="application/opensearchdescription+xml" title="Rohan Ekam Balewadi Search" href="{BASE_URL}/opensearch.xml" />'
             f'\n    <link rel="service-desc" type="application/yaml" href="{BASE_URL}/.well-known/openapi.yaml" />'
             f'\n    <link rel="describedby" type="text/markdown" href="{BASE_URL}/llms.txt" />'
             f'\n    <link rel="alternate" type="text/markdown" title="Full AI LLM Architectural Specification" href="{BASE_URL}/llms-full.txt" />'
@@ -647,6 +648,14 @@ def upgrade_headers_canonical_protection():
         "  Access-Control-Allow-Origin: *",
         "/.well-known/agent.json",
         "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/agent-card.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/opensearch.xml",
+        "  Content-Type: application/opensearchdescription+xml; charset=utf-8",
         "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
         "  Access-Control-Allow-Origin: *",
         "/.well-known/agent-skills/index.json",
