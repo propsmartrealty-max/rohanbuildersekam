@@ -247,6 +247,7 @@ function executeCalibrationAudit(urls) {
     'functions/_middleware.js',
     'functions/mcp.js',
     'functions/api/gemini.js',
+    'functions/api/search.js',
     'functions/api/ai-grounding.js',
     'public/sitemap.xml',
     'public/feed.xml',

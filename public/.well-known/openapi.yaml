@@ -6,6 +6,23 @@ info:
 servers:
   - url: https://rohanbuildersekam.com
 paths:
+  /api/search:
+    get:
+      summary: Search Rohan Ekam Balewadi hubs, guides, floor plans & pricing
+      operationId: searchKnowledgeBase
+      parameters:
+        - name: q
+          in: query
+          required: false
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Matching canonical pages and summaries
+          content:
+            application/json:
+              schema:
+                type: object
   /api/gemini:
     post:
       summary: Query the Grounded Gemini AI Property Concierge for Rohan Ekam Balewadi

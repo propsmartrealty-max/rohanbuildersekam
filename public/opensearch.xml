@@ -3,6 +3,6 @@
   <ShortName>Rohan Ekam Balewadi</ShortName>
   <Description>Search floor plans, pricing, MahaRERA, and Balewadi guides for Rohan Ekam by Rohan Builders.</Description>
   <InputEncoding>UTF-8</InputEncoding>
-  <Url type="application/json" template="https://rohanbuildersekam.com/api/ai-grounding?topic={searchTerms}" />
+  <Url type="application/json" template="https://rohanbuildersekam.com/api/search?q={searchTerms}" />
   <Url type="text/html" template="https://rohanbuildersekam.com/rohan-ekam-balewadi/guides" />
 </OpenSearchDescription>

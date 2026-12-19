@@ -52,7 +52,9 @@ const TOPIC_CITATIONS = [
 
 function resolveCitations(query, reply) {
   const hay = `${query} ${reply}`;
-  const matched = TOPIC_CITATIONS.filter((c) => c.match.test(hay)).slice(0, 3);
+  const matched = TOPIC_CITATIONS.filter((c) => c.match.test(hay))
+    .slice(0, 3)
+    .map(({ url, label }) => ({ url, label }));
   if (matched.length > 0) return matched;
   return [
     { url: 'https://rohanbuildersekam.com/rohan-ekam-balewadi', label: 'Rohan Ekam Balewadi Overview' },

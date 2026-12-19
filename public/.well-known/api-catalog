@@ -43,6 +43,27 @@
       ]
     },
     {
+      "anchor": "https://rohanbuildersekam.com/api/search",
+      "service-desc": [
+        {
+          "href": "https://rohanbuildersekam.com/.well-known/openapi.yaml",
+          "type": "application/yaml"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://rohanbuildersekam.com/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://rohanbuildersekam.com/api/search",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
       "anchor": "https://rohanbuildersekam.com/mcp",
       "service-desc": [
         {
