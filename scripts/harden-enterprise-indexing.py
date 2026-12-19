@@ -11,6 +11,7 @@ Upgrades applied idempotently across all 38 canonical routes:
 """
 
 import glob
+import hashlib
 import json
 import os
 import re
@@ -79,8 +80,25 @@ SPECULATION_BLOCK = """    <script type="speculationrules" id="rohan-ekam-specul
       {
         "prerender": [
           {
-            "where": { "href_matches": "/rohan-ekam-balewadi/*" },
+            "where": {
+              "or": [
+                { "href_matches": "/" },
+                { "href_matches": "/rohan-ekam-balewadi" },
+                { "href_matches": "/rohan-ekam-balewadi/*" }
+              ]
+            },
             "eagerness": "moderate"
+          }
+        ],
+        "prefetch": [
+          {
+            "where": {
+              "and": [
+                { "href_matches": "/*" },
+                { "not": { "href_matches": "/cdn-cgi/*" } }
+              ]
+            },
+            "eagerness": "conservative"
           }
         ]
       }
@@ -140,22 +158,42 @@ def upgrade_static_pages():
         # Clean previously injected enterprise links to remain idempotent
         txt = re.sub(r'\s*<link rel="alternate" hreflang="(?:en-IN|x-default)"[^>]*>', "", txt)
         txt = re.sub(r'\s*<link rel="sitemap"[^>]*>', "", txt)
-        txt = re.sub(r'\s*<link rel="alternate" type="application/rss\+xml"[^>]*>', "", txt)
+        txt = re.sub(r'\s*<link rel="alternate" type="application/(?:rss\+xml|feed\+json)"[^>]*>', "", txt)
+        txt = re.sub(r'\s*<link rel="(?:ai-catalog|api-catalog|agent|service-desc|describedby|author)"[^>]*>', "", txt)
+        txt = re.sub(r'\s*<link rel="alternate" type="text/markdown"[^>]*>', "", txt)
         txt = re.sub(r'\s*<script type="speculationrules"[^>]*>.*?</script>', "", txt, flags=re.S)
         txt = re.sub(r'\s*<script id="rohan-ekam-canonical-guard">.*?</script>', "", txt, flags=re.S)
-        txt = re.sub(r'\s*<meta name="(?:googlebot|bingbot)"[^>]*>', "", txt, flags=re.I)
+        txt = re.sub(r'\s*<meta name="(?:googlebot|bingbot|GPTBot|OAI-SearchBot|ClaudeBot|PerplexityBot|Google-Extended)"[^>]*>', "", txt, flags=re.I)
         txt = re.sub(
             r'(<meta name="robots"[^>]*>)',
             r'\1\n    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />'
-            r'\n    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />',
+            r'\n    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />'
+            r'\n    <meta name="GPTBot" content="index, follow, max-image-preview:large, max-snippet:-1" />'
+            r'\n    <meta name="OAI-SearchBot" content="index, follow, max-image-preview:large, max-snippet:-1" />'
+            r'\n    <meta name="ClaudeBot" content="index, follow, max-image-preview:large, max-snippet:-1" />'
+            r'\n    <meta name="PerplexityBot" content="index, follow, max-image-preview:large, max-snippet:-1" />'
+            r'\n    <meta name="Google-Extended" content="index, follow" />',
             txt,
             count=1,
             flags=re.I,
         )
 
-        # Ensure og:image:alt and twitter:image:alt exist on every static page
+        # Ensure og:image & twitter:image use 1280w Google Discover-grade architectural photo + alt parity
         title_match = re.search(r"<title[^>]*>(.*?)</title>", txt, flags=re.S | re.I)
         page_alt = re.sub(r"\s+", " ", title_match.group(1)).strip() if title_match else "Rohan Ekam Balewadi Pune by Rohan Builders"
+        discover_img = f"{BASE_URL}/images/optimized/hero-riverfront.webp"
+        txt = re.sub(
+            r'(<meta[^>]+property="og:image"[^>]+content=")[^"]*(")',
+            rf'\1{discover_img}\2',
+            txt,
+            flags=re.I,
+        )
+        txt = re.sub(
+            r'(<meta[^>]+name="twitter:image"[^>]+content=")[^"]*(")',
+            rf'\1{discover_img}\2',
+            txt,
+            flags=re.I,
+        )
         if not re.search(r'<meta[^>]+property="og:image:alt"', txt, flags=re.I):
             txt = re.sub(
                 r'(<meta[^>]+property="og:image"[^>]*>)',
@@ -173,6 +211,23 @@ def upgrade_static_pages():
                 flags=re.I,
             )
 
+        # Ensure Geo & Author meta tags exist on every static page for Pune Local SEO
+        txt = re.sub(r'\s*<meta name="(?:geo\.region|geo\.placename|geo\.position|ICBM|author)"[^>]*>', "", txt, flags=re.I)
+        geo_meta = (
+            '\n    <meta name="author" content="Rohan Ekam Authorised Relationship Desk &amp; Rohan Builders (India) Pvt. Ltd." />'
+            '\n    <meta name="geo.region" content="IN-MH" />'
+            '\n    <meta name="geo.placename" content="Balewadi, Pune, Maharashtra, India" />'
+            '\n    <meta name="geo.position" content="18.5772;73.7661" />'
+            '\n    <meta name="ICBM" content="18.5772, 73.7661" />'
+        )
+        txt = re.sub(
+            r'(<meta name="bingbot"[^>]*>)',
+            rf'\1{geo_meta}',
+            txt,
+            count=1,
+            flags=re.I,
+        )
+
         canonical_guard = (
             '\n    <script id="rohan-ekam-canonical-guard">'
             "if(window.location.hostname===('www.'+'rohanbuildersekam.com')||(window.location.protocol==='http:'&&window.location.hostname==='rohanbuildersekam.com'))"
@@ -185,6 +240,13 @@ def upgrade_static_pages():
             f"{canonical_guard}"
             f'\n    <link rel="sitemap" type="application/xml" title="Rohan Ekam Balewadi XML Sitemap" href="{BASE_URL}/sitemap.xml" />'
             f'\n    <link rel="alternate" type="application/rss+xml" title="Rohan Ekam Balewadi RSS Feed" href="{BASE_URL}/feed.xml" />'
+            f'\n    <link rel="alternate" type="application/feed+json" title="Rohan Ekam Balewadi JSON Feed" href="{BASE_URL}/feed.json" />'
+            f'\n    <link rel="ai-catalog" type="application/json" href="{BASE_URL}/.well-known/ai-catalog.json" />'
+            f'\n    <link rel="api-catalog" type="application/linkset+json" href="{BASE_URL}/.well-known/api-catalog" />'
+            f'\n    <link rel="agent" type="application/json" href="{BASE_URL}/.well-known/agent.json" />'
+            f'\n    <link rel="service-desc" type="application/yaml" href="{BASE_URL}/.well-known/openapi.yaml" />'
+            f'\n    <link rel="describedby" type="text/markdown" href="{BASE_URL}/llms.txt" />'
+            f'\n    <link rel="alternate" type="text/markdown" title="Full AI LLM Architectural Specification" href="{BASE_URL}/llms-full.txt" />'
             f"{favicon_block}"
         )
         txt = re.sub(canonical_pattern, discovery_links, txt, count=1)
@@ -210,7 +272,13 @@ def upgrade_static_pages():
                             "cssSelector": ["h1", "#rohan-ekam-quick-answer"],
                         },
                     )
-                    node.setdefault("primaryImageOfPage", f"{BASE_URL}/images/optimized/hero-riverfront.webp")
+                    node["primaryImageOfPage"] = {
+                        "@type": "ImageObject",
+                        "url": f"{BASE_URL}/images/optimized/hero-riverfront.webp",
+                        "width": 1280,
+                        "height": 564,
+                        "caption": "Rohan Ekam 13-acre Mula riverfront residential sanctuary in Balewadi, Pune",
+                    }
                     node.setdefault(
                         "about",
                         [
@@ -300,6 +368,9 @@ def upgrade_sitemap_xml():
       <video:publication_date>{escape(v['publication_date'])}</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:live>no</video:live>
+      <video:category>Real Estate</video:category>
+      <video:tag>Rohan Ekam Balewadi</video:tag>
+      <video:tag>Rohan Builders Pune</video:tag>
     </video:video>"""
         for v in OFFICIAL_VIDEOS
     )
@@ -308,6 +379,14 @@ def upgrade_sitemap_xml():
         f"{BASE_URL}/",
         f"{BASE_URL}/rohan-ekam-balewadi/sample-flat-videos",
     }
+
+    default_image_block = (
+        f"    <image:image>\n"
+        f"      <image:loc>{BASE_URL}/images/optimized/hero-riverfront.webp</image:loc>\n"
+        f"      <image:title>Rohan Ekam Balewadi 13-Acre Mula Riverfront Sanctuary</image:title>\n"
+        f"      <image:caption>Rohan Ekam luxury 2, 3 &amp; 4 BHK riverfront residences in Balewadi, Pune by Rohan Builders.</image:caption>\n"
+        f"    </image:image>"
+    )
 
     def _enrich_url_block(match):
         block = match.group(0)
@@ -320,6 +399,8 @@ def upgrade_sitemap_xml():
             f'    <xhtml:link rel="alternate" hreflang="x-default" href="{escape(loc)}" />'
         )
         block = re.sub(r"(<priority>[^<]+</priority>)", rf"\1\n{hreflang_nodes}", block, count=1)
+        if "<image:image>" not in block:
+            block = block.replace("  </url>", f"{default_image_block}\n  </url>", 1)
         if loc in video_pages:
             block = block.replace("  </url>", f"{video_xml_block}\n  </url>", 1)
         return block
@@ -328,23 +409,116 @@ def upgrade_sitemap_xml():
 
     with open("public/sitemap.xml", "w", encoding="utf-8") as f:
         f.write(sm)
-    print("Upgraded public/sitemap.xml with xhtml hreflang (38 URLs), 45 images, and 6 video sitemaps on Showcase + Video Hub.")
+    url_cnt = len(re.findall(r"<loc>https://", sm))
+    img_cnt = sm.count("<image:image>")
+    vid_cnt = sm.count("<video:video>")
+    print(f"Upgraded public/sitemap.xml with xhtml hreflang ({url_cnt} URLs), {img_cnt} images, and {vid_cnt} video entries.")
 
 
 def upgrade_feed_xml():
-    with open("public/feed.xml", "r", encoding="utf-8") as f:
-        feed = f.read()
-    feed = re.sub(r"<lastBuildDate>[^<]+</lastBuildDate>", f"<lastBuildDate>{FEED_RFC2822}</lastBuildDate>", feed, count=1)
-    if 'rel="hub"' not in feed:
-        feed = re.sub(
-            r'(<atom:link[^>]*rel="self"[^>]*/>)',
-            r'\1\n    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />',
-            feed,
-            count=1,
-        )
+    import html as _html
+
+    all_pages = ["index.html"] + discover_indexable_static_files()
+    # Order homepage and primary Balewadi hub first, then hubs, then guides, then legal
+    def _sort_key(p: str):
+        if p == "index.html":
+            return (0, p)
+        if p == "public/rohan-ekam-balewadi.html":
+            return (1, p)
+        if "/guides/" not in p and p not in {"public/privacy-policy.html", "public/terms.html", "public/disclaimer.html"}:
+            return (2, p)
+        if "/guides/" in p:
+            return (3, p)
+        return (4, p)
+
+    items_data = []
+    for p in sorted(all_pages, key=_sort_key):
+        txt = open(p, "r", encoding="utf-8").read()
+        url = file_to_url(p)
+        t_m = re.search(r"<title[^>]*>(.*?)</title>", txt, re.S | re.I)
+        d_m = re.search(r'<meta\s+name="description"\s+content="([^"]*)"', txt, re.I)
+        title = _html.unescape(re.sub(r"\s+", " ", t_m.group(1)).strip()) if t_m else "Rohan Ekam Balewadi"
+        desc = _html.unescape(re.sub(r"\s+", " ", d_m.group(1)).strip()) if d_m else title
+        tags = ["Rohan Ekam", "Balewadi", "Pune Real Estate"]
+        if "/guides/" in url:
+            tags.append("Research Guide")
+        elif url == f"{BASE_URL}/":
+            tags.append("Flagship Showcase")
+        items_data.append({
+            "url": url,
+            "title": title,
+            "summary": desc,
+            "tags": tags,
+        })
+
+    rss_items = "\n".join(
+        f"""    <item>
+      <title>{escape(it['title'])}</title>
+      <link>{escape(it['url'])}</link>
+      <guid isPermaLink="true">{escape(it['url'])}</guid>
+      <pubDate>{FEED_RFC2822}</pubDate>
+      <description>{escape(it['summary'])}</description>
+    </item>"""
+        for it in items_data
+    )
+
+    rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rohan Ekam Balewadi | Project Showcase &amp; Real Estate Insights</title>
+    <link>{BASE_URL}/</link>
+    <description>Authoritative project updates, floor plans, pricing, MahaRERA filings, and Balewadi ecosystem research for Rohan Ekam by Rohan Builders in Balewadi, Pune.</description>
+    <language>en-in</language>
+    <lastBuildDate>{FEED_RFC2822}</lastBuildDate>
+    <atom:link href="{BASE_URL}/feed.xml" rel="self" type="application/rss+xml" />
+    <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+{rss_items}
+  </channel>
+</rss>
+"""
     with open("public/feed.xml", "w", encoding="utf-8") as f:
-        f.write(feed)
-    print("Upgraded public/feed.xml with Google WebSub (PubSubHubbub) hub endpoint.")
+        f.write(rss_xml)
+
+    json_feed = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": "Rohan Ekam Balewadi | Project Showcase & Real Estate Insights",
+        "home_page_url": f"{BASE_URL}/",
+        "feed_url": f"{BASE_URL}/feed.json",
+        "description": "Authoritative project updates, floor plans, pricing, MahaRERA filings, and Balewadi ecosystem research for Rohan Ekam by Rohan Builders in Balewadi, Pune.",
+        "icon": f"{BASE_URL}/favicon-512x512.png",
+        "favicon": f"{BASE_URL}/favicon-32x32.png",
+        "language": "en-IN",
+        "authors": [
+            {
+                "name": "Rohan Ekam Authorised Relationship Desk",
+                "url": f"{BASE_URL}/",
+            }
+        ],
+        "hubs": [
+            {
+                "type": "WebSub",
+                "url": "https://pubsubhubbub.appspot.com/",
+            }
+        ],
+        "items": [
+            {
+                "id": it["url"],
+                "url": it["url"],
+                "title": it["title"],
+                "summary": it["summary"],
+                "date_published": LASTMOD_ISO,
+                "date_modified": LASTMOD_ISO,
+                "image": f"{BASE_URL}/images/optimized/hero-riverfront.webp",
+                "tags": it["tags"],
+            }
+            for it in items_data
+        ],
+    }
+    with open("public/feed.json", "w", encoding="utf-8") as f:
+        json.dump(json_feed, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+    print(f"Synced public/feed.xml (RSS 2.0 + WebSub) & public/feed.json (JSON Feed 1.1) across {len(items_data)} canonical URLs.")
 
 
 def discover_canonical_routes():
@@ -356,12 +530,13 @@ def discover_canonical_routes():
 
 
 def upgrade_headers_canonical_protection():
-    routes = discover_canonical_routes()
+    # Per-route Link: <canonical> & X-Robots-Tag are enforced dynamically by functions/_middleware.js,
+    # keeping public/_headers lean and permanently below Cloudflare's 100-rule limit.
     lines = [
         "# ==============================================================================",
         "# ENTERPRISE-GRADE CLOUDFLARE EDGE INFRASTRUCTURE HEADERS",
         "# Domain: rohanbuildersekam.com (Zone: 89ee1144bc371c5c322b749de98dd2b5)",
-        "# Hardened for Google Search Central Canonical Consistency & Preview Noindex",
+        "# Per-route Link: rel=\"canonical\" & X-Robots-Tag handled by functions/_middleware.js",
         "# ==============================================================================",
         "",
         "# Global Edge Security & Discovery Policies (No global X-Robots-Tag to protect 404 & pages.dev)",
@@ -373,23 +548,13 @@ def upgrade_headers_canonical_protection():
         "  Referrer-Policy: strict-origin-when-cross-origin",
         "  Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()",
         "  Cross-Origin-Opener-Policy: same-origin-allow-popups",
-        "  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://region1.google-analytics.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests",
+        "  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://www.google.com https://maps.google.com; connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://stats.g.doubleclick.net; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; upgrade-insecure-requests",
         "  Access-Control-Allow-Origin: *",
         "  X-DNS-Prefetch-Control: on",
         "  Content-Language: en-IN",
-        '  Link: </sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml", </.well-known/ard.json>; rel="ard", </.well-known/ai-catalog.json>; rel="ai-catalog", </llms.txt>; rel="describedby"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown"',
-        "",
-        "# Explicit Per-Route Canonical Link & Indexing Headers (Apex Domain Only)",
+        "  Content-Signal: ai-train=yes, search=yes, ai-input=yes",
+        '  Link: </sitemap.xml>; rel="sitemap"; type="application/xml", </feed.xml>; rel="alternate"; type="application/rss+xml", </feed.json>; rel="alternate"; type="application/feed+json", </.well-known/ard.json>; rel="ard", </.well-known/ai-catalog.json>; rel="ai-catalog", </.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", </.well-known/agent.json>; rel="agent"; type="application/json", </.well-known/agent-skills/index.json>; rel="agent-skills"; type="application/json", </.well-known/openapi.yaml>; rel="service-desc"; type="application/yaml", </llms.txt>; rel="describedby"; type="text/markdown", </llms-full.txt>; rel="alternate"; type="text/markdown"',
     ]
-    for route in routes:
-        max_age = 3600 if route in {"/privacy-policy", "/terms", "/disclaimer"} else 300
-        canonical = f"{BASE_URL}{route}"
-        lines.extend([
-            f"{BASE_URL}{route}",
-            f"  Cache-Control: public, max-age={max_age}, stale-while-revalidate=86400",
-            f'  Link: <{canonical}>; rel="canonical"',
-            "  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
-        ])
 
     lines.extend([
         "",
@@ -411,6 +576,11 @@ def upgrade_headers_canonical_protection():
         "  X-Robots-Tag: all",
         "/feed.xml",
         "  Content-Type: application/rss+xml; charset=utf-8",
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
+        "  Access-Control-Allow-Origin: *",
+        "  X-Robots-Tag: all",
+        "/feed.json",
+        "  Content-Type: application/feed+json; charset=utf-8",
         "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
         "  Access-Control-Allow-Origin: *",
         "  X-Robots-Tag: all",
@@ -455,12 +625,36 @@ def upgrade_headers_canonical_protection():
         "  Content-Type: application/mcp-server-card+json; charset=utf-8",
         "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
         "  Access-Control-Allow-Origin: *",
+        "/.well-known/mcp/server-card.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
         "/.well-known/ai-plugin.json",
         "  Content-Type: application/json; charset=utf-8",
         "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
         "  Access-Control-Allow-Origin: *",
         "/.well-known/openapi.yaml",
         "  Content-Type: text/yaml; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/api-catalog",
+        "  Content-Type: application/linkset+json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/http-message-signatures-directory",
+        "  Content-Type: application/http-message-signatures-directory+json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/agent.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/agent-skills/index.json",
+        "  Content-Type: application/json; charset=utf-8",
+        "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
+        "  Access-Control-Allow-Origin: *",
+        "/.well-known/agent-skills/*",
+        "  Content-Type: text/markdown; charset=utf-8",
         "  Cache-Control: public, max-age=86400, stale-while-revalidate=3600",
         "  Access-Control-Allow-Origin: *",
         "",
@@ -524,6 +718,47 @@ def upgrade_headers_canonical_protection():
     with open("public/_headers", "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
     print(f"Upgraded public/_headers with per-route canonical Link headers and pages.dev noindex guard.")
+
+
+def upgrade_agent_skills_index():
+    skill_specs = [
+        (
+            "rohan-ekam-concierge",
+            "Query verified floor plans, carpet areas, Level 14 Sky Ground, Mivan specs, and Balewadi connectivity for Rohan Ekam Pune via MCP, AI Grounding, or Gemini API.",
+        ),
+        (
+            "balewadi-cost-emi-calculator",
+            "Calculate Maharashtra PMC stamp duty (6% or 5% sole female rebate), ₹30,000 registration, 5% GST, and APF bank home loan EMIs for Rohan Ekam Balewadi.",
+        ),
+        (
+            "maharera-verification",
+            "Verify MahaRERA registration numbers, SEIAA environmental clearance, possession timelines, and Mivan ALUFORM structural credentials for Rohan Ekam Balewadi.",
+        ),
+    ]
+    skills = []
+    for name, desc in skill_specs:
+        md_path = f"public/.well-known/agent-skills/{name}/SKILL.md"
+        digest = hashlib.sha256(open(md_path, "rb").read()).hexdigest()
+        skills.append({
+            "name": name,
+            "type": "skill-md",
+            "description": desc,
+            "url": f"{BASE_URL}/.well-known/agent-skills/{name}/SKILL.md",
+            "digest": f"sha256:{digest}",
+        })
+    os.makedirs("public/.well-known/agent-skills", exist_ok=True)
+    with open("public/.well-known/agent-skills/index.json", "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+                "skills": skills,
+            },
+            f,
+            indent=2,
+            ensure_ascii=False,
+        )
+        f.write("\n")
+    print(f"Generated public/.well-known/agent-skills/index.json with {len(skills)} SHA-256 verified skills.")
 
 
 def upgrade_redirects_cleanliness():
@@ -621,10 +856,61 @@ def validate_enterprise_indexing():
         errors.append("feed.xml missing WebSub hub https://pubsubhubbub.appspot.com/")
     if f"<link>{BASE_URL}/rohan-ekam-balewadi</link>" not in feed:
         errors.append("feed.xml missing core hub item https://rohanbuildersekam.com/rohan-ekam-balewadi")
+    if feed.count("<item>") != expected_count:
+        errors.append(f"feed.xml item count {feed.count('<item>')} != expected {expected_count}")
+
+    if not os.path.isfile("public/.well-known/api-catalog"):
+        errors.append("Missing RFC 9727 public/.well-known/api-catalog")
+    else:
+        ac = json.loads(open("public/.well-known/api-catalog", "r", encoding="utf-8").read())
+        if not isinstance(ac.get("linkset"), list) or len(ac["linkset"]) < 1:
+            errors.append("public/.well-known/api-catalog missing valid linkset array")
+
+    wba_path = "public/.well-known/http-message-signatures-directory"
+    if not os.path.isfile(wba_path):
+        errors.append("Missing Web Bot Auth JWKS at public/.well-known/http-message-signatures-directory")
+    else:
+        wba = json.loads(open(wba_path, "r", encoding="utf-8").read())
+        keys = wba.get("keys", [])
+        if not isinstance(keys, list) or not keys or not keys[0].get("kty") or not keys[0].get("x"):
+            errors.append("http-message-signatures-directory missing valid public JWK")
+
+    mcp_card_path = "public/.well-known/mcp/server-card.json"
+    if not os.path.isfile(mcp_card_path):
+        errors.append("Missing SEP-1649 public/.well-known/mcp/server-card.json")
+    else:
+        mc = json.loads(open(mcp_card_path, "r", encoding="utf-8").read())
+        if not mc.get("serverInfo", {}).get("name") or not mc.get("endpoint") or not mc.get("capabilities"):
+            errors.append("public/.well-known/mcp/server-card.json missing serverInfo, endpoint, or capabilities")
+
+    skills_idx_path = "public/.well-known/agent-skills/index.json"
+    if not os.path.isfile(skills_idx_path):
+        errors.append("Missing Agent Skills Discovery index.json")
+    else:
+        sidx = json.loads(open(skills_idx_path, "r", encoding="utf-8").read())
+        if sidx.get("$schema") != "https://schemas.agentskills.io/discovery/0.2.0/schema.json":
+            errors.append("agent-skills/index.json has invalid $schema")
+        for sk in sidx.get("skills", []):
+            md_file = f"public/.well-known/agent-skills/{sk.get('name')}/SKILL.md"
+            if not os.path.isfile(md_file):
+                errors.append(f"Missing skill artifact: {md_file}")
+            else:
+                expected_dig = "sha256:" + hashlib.sha256(open(md_file, "rb").read()).hexdigest()
+                if sk.get("digest") != expected_dig:
+                    errors.append(f"Digest mismatch for {md_file}")
+
+    if not os.path.isfile("public/feed.json"):
+        errors.append("Missing public/feed.json (JSON Feed 1.1)")
+    else:
+        jf = json.loads(open("public/feed.json", "r", encoding="utf-8").read())
+        if jf.get("version") != "https://jsonfeed.org/version/1.1" or len(jf.get("items", [])) != expected_count:
+            errors.append(f"public/feed.json invalid version or item count ({len(jf.get('items', []))} != {expected_count})")
 
     robots_txt = open("public/robots.txt", "r", encoding="utf-8").read()
     if "Disallow: /*?*" in robots_txt:
         errors.append("robots.txt blocks query-parameter canonical discovery with Disallow: /*?*")
+    if "Content-Signal:" not in robots_txt:
+        errors.append("robots.txt missing Content-Signal directive (ai-train, search, ai-input)")
 
     redirects_raw = [ln.strip() for ln in open("public/_redirects", "r", encoding="utf-8") if ln.strip() and not ln.strip().startswith("#")]
     if len(redirects_raw) > 1000:
@@ -640,18 +926,22 @@ def validate_enterprise_indexing():
 
     headers = open("public/_headers", "r", encoding="utf-8").read()
     header_rules = [ln for ln in headers.splitlines() if ln.strip() and not ln.startswith("#") and not ln.startswith(" ") and not ln.startswith("\t")]
-    if len(header_rules) >= 100:
-        errors.append(f"Cloudflare _headers rule count {len(header_rules)} reaches or exceeds 100 limit")
+    if len(header_rules) >= 50:
+        errors.append(f"Cloudflare _headers rule count {len(header_rules)} should stay < 50 (middleware handles per-route headers)")
     if "/* " in headers:
         errors.append("C-style /* ... */ comment left inside public/_headers")
     if 'rel="sitemap"' not in headers or 'X-Robots-Tag: noindex, follow' not in headers:
         errors.append("_headers missing Link sitemap header or 404 noindex header")
     if "https://rohanbuildersekam.pages.dev/*" not in headers or "X-Robots-Tag: noindex, nofollow" not in headers:
         errors.append("_headers missing pages.dev noindex protection")
-    for route in discover_canonical_routes():
-        canonical = f"{BASE_URL}{route}"
-        if f'Link: <{canonical}>; rel="canonical"' not in headers:
-            errors.append(f"_headers missing Link canonical header for {route}")
+
+    if not os.path.isfile("functions/_middleware.js"):
+        errors.append("Missing Cloudflare Edge Middleware functions/_middleware.js")
+    else:
+        mw = open("functions/_middleware.js", "r", encoding="utf-8").read()
+        for req_tok in ('rel="canonical"', "X-Robots-Tag", "noindex, nofollow", "max-image-preview:large", "text/markdown", "Vary"):
+            if req_tok not in mw:
+                errors.append(f"functions/_middleware.js missing required directive: {req_tok}")
 
     # Validate zero www. / http:// leaks across entire repo (excluding _headers explicit pages.dev noindex rule)
     scan_files = (
@@ -688,6 +978,12 @@ def validate_enterprise_indexing():
             errors.append(f"Missing Chrome Speculation Rules in {p}")
         if 'href="https://rohanbuildersekam.com/feed.xml"' not in txt:
             errors.append(f"Missing RSS feed autodiscovery in {p}")
+        if 'href="https://rohanbuildersekam.com/feed.json"' not in txt:
+            errors.append(f"Missing JSON Feed autodiscovery in {p}")
+        if 'rel="agent"' not in txt or 'rel="service-desc"' not in txt:
+            errors.append(f"Missing A2A agent or OpenAPI service-desc autodiscovery in {p}")
+        if 'name="OAI-SearchBot"' not in txt or 'name="ClaudeBot"' not in txt or 'name="PerplexityBot"' not in txt:
+            errors.append(f"Missing AI Fetcher bot directives in {p}")
         if "/rohan-ekam-logo.svg" in txt:
             errors.append(f"Legacy /rohan-ekam-logo.svg still referenced in {p}")
 
@@ -772,6 +1068,7 @@ if __name__ == "__main__":
     upgrade_static_pages()
     upgrade_sitemap_xml()
     upgrade_feed_xml()
+    upgrade_agent_skills_index()
     upgrade_headers_canonical_protection()
     upgrade_redirects_cleanliness()
     validate_enterprise_indexing()

@@ -1,18 +1,69 @@
-openapi: 3.0.3
+openapi: 3.1.0
 info:
-  title: Rohan Ekam Property Concierge API
+  title: Rohan Ekam Property Concierge & AI Grounding API
   description: OpenAPI interface for Rohan Ekam luxury riverfront residences in Balewadi, Pune by Rohan Builders & Ar. Sanjay Mohe.
-  version: 1.0.0
+  version: 2.0.0
 servers:
   - url: https://rohanbuildersekam.com
 paths:
+  /api/gemini:
+    post:
+      summary: Query the Grounded Gemini AI Property Concierge for Rohan Ekam Balewadi
+      operationId: queryGeminiConcierge
+      responses:
+        '200':
+          description: Grounded Gemini response with canonical Rohan Ekam citations
+          content:
+            application/json:
+              schema:
+                type: object
+  /api/ai-grounding:
+    get:
+      summary: Retrieve structured JSON fact sheet for AI grounding & RAG
+      operationId: getAiGrounding
+      parameters:
+        - name: topic
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [developer, registrations, siteMetrics, configurations, balewadiEcosystem, contact, protocols]
+      responses:
+        '200':
+          description: Verified JSON fact sheet for Rohan Ekam Balewadi
+          content:
+            application/json:
+              schema:
+                type: object
+  /mcp:
+    post:
+      summary: Invoke Model Context Protocol (MCP v2.0) JSON-RPC 2.0 tools, resources, and prompts
+      operationId: invokeMcpRpc
+      responses:
+        '200':
+          description: JSON-RPC 2.0 MCP response
+          content:
+            application/json:
+              schema:
+                type: object
+  /.well-known/agent.json:
+    get:
+      summary: Retrieve Google Agent2Agent (A2A) protocol discovery card
+      operationId: getA2aAgentCard
+      responses:
+        '200':
+          description: A2A Agent Card JSON
+          content:
+            application/json:
+              schema:
+                type: object
   /llms.txt:
     get:
       summary: Retrieve concise LLM markdown directory
       operationId: getLlmsSummary
       responses:
         '200':
-          description: Plain text markdown summary of inventory and site map
+          description: Plain text markdown summary of all 62 canonical URLs
           content:
             text/markdown:
               schema:

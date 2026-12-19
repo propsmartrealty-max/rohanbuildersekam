@@ -15,6 +15,7 @@ const sections = {
   FinancialSuite: lazy(() => import('./components/FinancialSuite')),
   Footer: lazy(() => import('./components/Footer')),
   VIPExperienceModal: lazy(() => import('./components/VIPExperienceModal')),
+  GeminiConciergeWidget: lazy(() => import('./components/GeminiConciergeWidget')),
 };
 
 export default function App() {

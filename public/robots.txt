@@ -8,6 +8,8 @@
 # Default Access Policy for All Compliant Crawlers
 User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Google Search, Indexing, Inspection, Ads, News, Video & AI Grounding Crawlers
 User-agent: Googlebot
@@ -80,6 +82,9 @@ Allow: /
 User-agent: ChatGPT-User
 Allow: /
 
+User-agent: Operator
+Allow: /
+
 # Anthropic Claude Ecosystem
 User-agent: ClaudeBot
 Allow: /
@@ -137,6 +142,33 @@ User-agent: Amazonbot
 Allow: /
 
 User-agent: MistralAI-User
+Allow: /
+
+User-agent: GrokBot
+Allow: /
+
+User-agent: xAI-Grok
+Allow: /
+
+User-agent: DeepSeekBot
+Allow: /
+
+User-agent: Gemini-Deep-Research
+Allow: /
+
+User-agent: Google-NotebookLM
+Allow: /
+
+User-agent: PhindBot
+Allow: /
+
+User-agent: Kagi-Fetcher
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: NovaAct
 Allow: /
 
 User-agent: Bytespider

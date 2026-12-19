@@ -1348,7 +1348,7 @@ def harden_hubs():
 def validate_keyword_hardening():
     errors = []
     guides = sorted(glob.glob("public/rohan-ekam-balewadi/guides/*.html"))
-    assert len(guides) == len(GUIDES_CONTENT), f"Expected {len(GUIDES_CONTENT)} guides, got {len(guides)}"
+    assert len(guides) >= len(GUIDES_CONTENT), f"Expected >= {len(GUIDES_CONTENT)} guides, got {len(guides)}"
     for g in guides:
         txt = open(g, "r", encoding="utf-8").read()
         if 'id="rohan-ekam-quick-answer"' not in txt:

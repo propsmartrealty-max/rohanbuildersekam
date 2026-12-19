@@ -8,10 +8,10 @@
   "entries": [
     {
       "identifier": "urn:air:rohanbuildersekam.com:mcp:server",
-      "displayName": "Rohan Ekam Real Estate Concierge MCP",
+      "displayName": "Rohan Ekam Real Estate Concierge MCP v2.0",
       "type": "application/mcp-server-card+json",
       "url": "https://rohanbuildersekam.com/.well-known/mcp-card.json",
-      "description": "Interactive Model Context Protocol server for Rohan Ekam luxury riverfront residences in Balewadi, Pune.",
+      "description": "Interactive Model Context Protocol server (8 tools, 3 resources, 3 prompts) for Rohan Ekam luxury riverfront residences in Balewadi, Pune.",
       "representativeQueries": [
         "Rohan Ekam Balewadi Pune by Rohan Builders",
         "Rohan Ekam Balewadi price list and cost sheet 2026",
@@ -19,8 +19,22 @@
         "Rohan Ekam MahaRERA P52100052298 PR1261012502532 and possession date Dec 2027",
         "Rohan Ekam Level 14 Ground Floor in the Sky by Ar. Sanjay Mohe",
         "Rohan PLUS Homes Mula Riverfront Balewadi High Street Pune Metro Line 3",
-        "Rohan Builders Pune projects portfolio and reviews"
+        "Mivan ALUFORM construction PMC water Balewadi Stadium and EV readiness"
       ]
+    },
+    {
+      "identifier": "urn:air:rohanbuildersekam.com:a2a:agent",
+      "displayName": "Rohan Ekam Balewadi A2A Agent Card",
+      "type": "application/json",
+      "url": "https://rohanbuildersekam.com/.well-known/agent.json",
+      "description": "Google Agent2Agent (A2A) protocol card for cross-agent real estate intelligence and EMI/cost-sheet calculation."
+    },
+    {
+      "identifier": "urn:air:rohanbuildersekam.com:api:grounding",
+      "displayName": "Rohan Ekam Structured AI Grounding API",
+      "type": "application/json",
+      "url": "https://rohanbuildersekam.com/api/ai-grounding",
+      "description": "Zero-auth structured JSON grounding endpoint for ChatGPT, Gemini, Claude, Perplexity, and RAG agents."
     }
   ]
 }

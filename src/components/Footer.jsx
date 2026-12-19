@@ -112,6 +112,9 @@ export default function Footer() {
                 <li><a href="/rohan-ekam-balewadi/mahalunge-corridor" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Near Mahalunge Corridor</a></li>
                 <li><a href="/rohan-ekam-balewadi/pune-luxury" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Pune Luxury Real Estate</a></li>
                 <li><a href="/rohan-ekam-balewadi/stadium-wakad-aundh" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Stadium, Wakad &amp; Aundh Access</a></li>
+                <li><a href="/rohan-ekam-balewadi/vasant-nagar-pancard-club-road" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Balewadi vs Pancard Club Road</a></li>
+                <li><a href="/rohan-ekam-balewadi/family-senior-friendly-living" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Family &amp; Senior-Friendly Living</a></li>
+                <li><a href="/rohan-ekam-balewadi/ev-sustainability-green-building" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">EV Readiness &amp; Green Building</a></li>
               </ul>
             </div>
 
@@ -132,6 +135,7 @@ export default function Footer() {
                 <li><a href="/rohan-ekam-balewadi/location-map" className="inline-block py-1 hover:text-stone-900 font-medium">Rohan Ekam Balewadi Address &amp; Map</a></li>
                 <li><a href="/rohan-ekam-balewadi/rohan-builders" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Rohan Builders Pune Projects</a></li>
                 <li><a href="/rohan-ekam-balewadi/new-launch" className="inline-block py-1 hover:text-stone-900 font-medium">New Launch Balewadi Residences</a></li>
+                <li><a href="/rohan-ekam-balewadi/home-loan-emi-calculator" className="inline-block py-1 hover:text-stone-900 font-medium">Home Loan, APF &amp; EMI Guide</a></li>
               </ul>
             </div>
 
@@ -147,6 +151,9 @@ export default function Footer() {
                 <li><a href="/rohan-ekam-balewadi/guides/baner-vs-balewadi" className="inline-block py-1 hover:text-stone-900">Baner vs Balewadi Investment ROI</a></li>
                 <li><a href="/rohan-ekam-balewadi/guides/luxury-market-trends" className="inline-block py-1 hover:text-stone-900">Pune Luxury Trends 2026-2027</a></li>
                 <li><a href="/rohan-ekam-balewadi/guides/sky-villas-penthouses" className="inline-block py-1 hover:text-stone-900">Penthouses &amp; Sky Villas</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/balewadi-corporate-tech-parks" className="inline-block py-1 hover:text-stone-900">Balewadi Corporate &amp; Tech Parks</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/pmc-water-civic-infrastructure" className="inline-block py-1 hover:text-stone-900">PMC Water &amp; Civic Infrastructure</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/balewadi-dining-retail-social-life" className="inline-block py-1 hover:text-stone-900">Balewadi Dining &amp; Social Life</a></li>
               </ul>
             </div>
 
@@ -161,6 +168,9 @@ export default function Footer() {
                 <li><a href="/rohan-ekam-balewadi/guides/nri-investment" className="inline-block py-1 hover:text-stone-900">NRI Investment Guide: Balewadi</a></li>
                 <li><a href="/rohan-ekam-balewadi/guides/balewadi-high-street-metro" className="inline-block py-1 hover:text-stone-900">Metro Line 3 &amp; High Street Boom</a></li>
                 <li><a href="/rohan-ekam-balewadi/guides/carpet-area-price" className="inline-block py-1 hover:text-stone-900">2, 3 &amp; 4 BHK Carpet &amp; Price Guide</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/balewadi-stadium-sports-ecosystem" className="inline-block py-1 hover:text-stone-900">Balewadi Stadium Sports Ecosystem</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/mivan-aluform-construction-quality" className="inline-block py-1 hover:text-stone-900">Mivan ALUFORM Engineering Guide</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/vastu-sunlight-cross-ventilation" className="inline-block py-1 hover:text-stone-900">Vastu, Sunlight &amp; Ventilation</a></li>
                 <li>
                   <a
                     href="/rohan-ekam-balewadi/rera-possession"

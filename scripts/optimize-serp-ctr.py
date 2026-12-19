@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Programmatic Google SERP CTR & Rich-Result Hardening across all 38 canonical routes."""
+"""Programmatic Google SERP CTR & Rich-Result Hardening across all canonical routes."""
 
 from __future__ import annotations
 
@@ -210,6 +210,46 @@ SERP_MAP: dict[str, tuple[str, str]] = {
         "Luxury Penthouses & Sky Villas in Baner-Balewadi [2026]",
         "Inside West Pune's finest 4 & 4.5 BHK sky suites & duplex penthouses along the Mula River. Double-height decks, private foyers & Level 14 access →",
     ),
+    "public/rohan-ekam-balewadi/guides/balewadi-stadium-sports-ecosystem.html": (
+        "Balewadi Stadium Sports Ecosystem & Rohan Ekam [2026]",
+        "Explore living 5 mins from Shree Shiv Chhatrapati Sports Complex (Balewadi Stadium) at Rohan Ekam. Olympic pools, tracks & active family living →",
+    ),
+    "public/rohan-ekam-balewadi/guides/mivan-aluform-construction-quality.html": (
+        "Mivan ALUFORM Quality at Rohan Ekam Balewadi [2026]",
+        "Technical analysis of monolithic Mivan (ALUFORM) construction at Rohan Ekam Balewadi: seismic Zone III safety, zero seepage & lower maintenance →",
+    ),
+    "public/rohan-ekam-balewadi/guides/balewadi-corporate-tech-parks.html": (
+        "Balewadi Corporate Ecosystem & High Street MNCs [2026]",
+        "Map West Pune's employment engine around Rohan Ekam Balewadi: High Street MNCs, Cummins, Baner Biz Hub & Hinjawadi IT Park commute times & ROI →",
+    ),
+    "public/rohan-ekam-balewadi/guides/vastu-sunlight-cross-ventilation.html": (
+        "Vastu, Sunlight & Cross-Ventilation at Rohan Ekam",
+        "Discover how Ar. Sanjay Mohe's staggered tower geometry at Rohan Ekam Balewadi delivers Vastu compliance, 3-side daylight & Mula River breeze →",
+    ),
+    "public/rohan-ekam-balewadi/guides/pmc-water-civic-infrastructure.html": (
+        "PMC Water, DP Roads & Balewadi Civic Advantage [2026]",
+        "Why Balewadi PIN 411045 PMC municipal water, 24m/30m DP roads & underground power beat outer-ring tanker-dependent suburbs for Rohan Ekam buyers →",
+    ),
+    "public/rohan-ekam-balewadi/guides/balewadi-dining-retail-social-life.html": (
+        "Balewadi High Street Dining, Malls & Social Life",
+        "Discover the walkable lifestyle around Rohan Ekam Balewadi: 1.2 km to Balewadi High Street cafes, dining, Westend Mall Aundh & Phoenix Wakad →",
+    ),
+    "public/rohan-ekam-balewadi/home-loan-emi-calculator.html": (
+        "Rohan Ekam Home Loan, APF Banks & EMI Guide [2026]",
+        "Compare SBI, HDFC, ICICI & Axis APF home loans for Rohan Ekam Balewadi. Check 2, 3 & 4 BHK EMI scenarios, 80:20 LTV & 1% women stamp duty rebate →",
+    ),
+    "public/rohan-ekam-balewadi/vasant-nagar-pancard-club-road.html": (
+        "Balewadi Riverfront vs Pancard Club Road & Baner",
+        "Hyper-local comparison of Rohan Ekam Mula Riverfront Balewadi vs Pancard Club Road & Baner Hill slopes: flat terrain, PMC water & carpet ROI →",
+    ),
+    "public/rohan-ekam-balewadi/family-senior-friendly-living.html": (
+        "Family, Kid-Safe & Senior Living at Rohan Ekam Pune",
+        "Explore multi-generational living at Rohan Ekam Balewadi: vehicle-free Level 14 Sky Ground, step-free access, schools & Jupiter/Manipal hospitals →",
+    ),
+    "public/rohan-ekam-balewadi/ev-sustainability-green-building.html": (
+        "Rohan Ekam Green Building, Solar & EV Charging [2026]",
+        "Explore sustainable engineering at Rohan Ekam Balewadi: EV-ready parking, rooftop solar lighting, rainwater harvesting, STP recycling & 80% greens →",
+    ),
     "public/disclaimer.html": (
         "MahaRERA Disclaimer & Partner Disclosure | Rohan Ekam",
         "Official MahaRERA registration details (P52100052298, PR1261012502532), buyer verification steps & Authorised Channel Partner disclosure (A031262401295) →",
@@ -346,7 +386,7 @@ def main() -> None:
     idx_html = idx_html[: ld_match.start(2)] + new_ld + idx_html[ld_match.end(2) :]
     open("index.html", "w", encoding="utf-8").write(idx_html)
 
-    print(f"SERP CTR HARDENING PASSED: {updated}/38 canonical URLs strictly length-checked & refreshed to {FRESH_ISO}!")
+    print(f"SERP CTR HARDENING PASSED: {updated}/{len(SERP_MAP)} canonical URLs strictly length-checked & refreshed to {FRESH_ISO}!")
 
 
 if __name__ == "__main__":

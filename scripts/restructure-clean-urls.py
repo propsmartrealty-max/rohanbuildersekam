@@ -290,6 +290,16 @@ def update_all_static_pages():
         "/rohan-ekam-balewadi/guides/schools-hospitals-balewadi",
         "/rohan-ekam-balewadi/guides/it-commute-balewadi",
         "/rohan-ekam-balewadi/guides/riverfront-microclimate-living",
+        "/rohan-ekam-balewadi/guides/balewadi-stadium-sports-ecosystem",
+        "/rohan-ekam-balewadi/guides/mivan-aluform-construction-quality",
+        "/rohan-ekam-balewadi/guides/balewadi-corporate-tech-parks",
+        "/rohan-ekam-balewadi/guides/vastu-sunlight-cross-ventilation",
+        "/rohan-ekam-balewadi/guides/pmc-water-civic-infrastructure",
+        "/rohan-ekam-balewadi/guides/balewadi-dining-retail-social-life",
+        "/rohan-ekam-balewadi/home-loan-emi-calculator",
+        "/rohan-ekam-balewadi/vasant-nagar-pancard-club-road",
+        "/rohan-ekam-balewadi/family-senior-friendly-living",
+        "/rohan-ekam-balewadi/ev-sustainability-green-building",
     ]:
         route_by_file[route_to_public_file(r)] = r
 
@@ -393,6 +403,16 @@ def validate_all_clean_urls():
         "/rohan-ekam-balewadi/guides/schools-hospitals-balewadi",
         "/rohan-ekam-balewadi/guides/it-commute-balewadi",
         "/rohan-ekam-balewadi/guides/riverfront-microclimate-living",
+        "/rohan-ekam-balewadi/guides/balewadi-stadium-sports-ecosystem",
+        "/rohan-ekam-balewadi/guides/mivan-aluform-construction-quality",
+        "/rohan-ekam-balewadi/guides/balewadi-corporate-tech-parks",
+        "/rohan-ekam-balewadi/guides/vastu-sunlight-cross-ventilation",
+        "/rohan-ekam-balewadi/guides/pmc-water-civic-infrastructure",
+        "/rohan-ekam-balewadi/guides/balewadi-dining-retail-social-life",
+        "/rohan-ekam-balewadi/home-loan-emi-calculator",
+        "/rohan-ekam-balewadi/vasant-nagar-pancard-club-road",
+        "/rohan-ekam-balewadi/family-senior-friendly-living",
+        "/rohan-ekam-balewadi/ev-sustainability-green-building",
     }
 
     for p in html_files:

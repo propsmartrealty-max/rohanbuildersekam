@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "crv": "Ed25519",
+      "x": "izutrMHUl1fXkbV7cbHLab8AR0l-vyZDfA08CUCqIQw",
+      "kty": "OKP",
+      "kid": "rohan-ekam-bot-2026",
+      "use": "sig",
+      "alg": "EdDSA"
+    }
+  ]
+}

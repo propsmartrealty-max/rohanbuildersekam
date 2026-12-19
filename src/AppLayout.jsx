@@ -23,6 +23,7 @@ export default function AppLayout({
   FinancialSuite,
   Footer,
   VIPExperienceModal,
+  GeminiConciergeWidget,
 }) {
   const [isVipModalOpen, setIsVipModalOpen] = useState(false);
   const [modalConfig, setModalConfig] = useState('3bhk-type1');
@@ -152,6 +153,12 @@ export default function AppLayout({
       </Suspense>
 
       <OfficialWhatsAppBar />
+
+      {GeminiConciergeWidget && (
+        <Suspense fallback={null}>
+          <GeminiConciergeWidget />
+        </Suspense>
+      )}
 
       {isVipModalOpen && (
         <Suspense fallback={null}>

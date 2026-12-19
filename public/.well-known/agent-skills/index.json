@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "rohan-ekam-concierge",
+      "type": "skill-md",
+      "description": "Query verified floor plans, carpet areas, Level 14 Sky Ground, Mivan specs, and Balewadi connectivity for Rohan Ekam Pune via MCP, AI Grounding, or Gemini API.",
+      "url": "https://rohanbuildersekam.com/.well-known/agent-skills/rohan-ekam-concierge/SKILL.md",
+      "digest": "sha256:afdafd17025c55f9ef8f3a2ccf47e40598f9e08e19f10e90ec5907ced92e9f17"
+    },
+    {
+      "name": "balewadi-cost-emi-calculator",
+      "type": "skill-md",
+      "description": "Calculate Maharashtra PMC stamp duty (6% or 5% sole female rebate), ₹30,000 registration, 5% GST, and APF bank home loan EMIs for Rohan Ekam Balewadi.",
+      "url": "https://rohanbuildersekam.com/.well-known/agent-skills/balewadi-cost-emi-calculator/SKILL.md",
+      "digest": "sha256:ca8155942c7261550e545028f696e5abc77ad04dedab3bddd038b9facdb1fe3f"
+    },
+    {
+      "name": "maharera-verification",
+      "type": "skill-md",
+      "description": "Verify MahaRERA registration numbers, SEIAA environmental clearance, possession timelines, and Mivan ALUFORM structural credentials for Rohan Ekam Balewadi.",
+      "url": "https://rohanbuildersekam.com/.well-known/agent-skills/maharera-verification/SKILL.md",
+      "digest": "sha256:234bd2fa547a28808b2ade6c4638f2dfc1443e761906f6066b7200a5f4a2542a"
+    }
+  ]
+}

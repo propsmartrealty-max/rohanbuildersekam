@@ -1,0 +1,51 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "serverInfo": {
+    "name": "com.rohanbuildersekam/property-concierge",
+    "version": "2.0.0",
+    "title": "Rohan Ekam Real Estate Concierge",
+    "description": "Authoritative Model Context Protocol (MCP v2.0) server for Rohan Ekam 13-acre Mula riverfront luxury residences in Balewadi, Pune (MahaRERA P52100052298 / PR1261012502532)."
+  },
+  "endpoint": "https://rohanbuildersekam.com/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://rohanbuildersekam.com/mcp",
+    "supportedProtocolVersions": [
+      "2026-07-28",
+      "2025-06-18"
+    ]
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    "get_project_overview",
+    "get_floor_plans_and_pricing",
+    "calculate_all_in_cost",
+    "calculate_home_loan_emi",
+    "get_connectivity_and_landmarks",
+    "get_balewadi_ecosystem_intel",
+    "get_rera_and_possession_status",
+    "search_knowledge_base"
+  ],
+  "resources": [
+    "https://rohanbuildersekam.com/llms.txt",
+    "https://rohanbuildersekam.com/llms-full.txt",
+    "https://rohanbuildersekam.com/api/ai-grounding"
+  ],
+  "prompts": [
+    "compare_rohan_ekam_vs_balewadi",
+    "calculate_nri_investment_roi",
+    "plan_family_site_visit"
+  ],
+  "documentationUrl": "https://rohanbuildersekam.com/llms.txt"
+}

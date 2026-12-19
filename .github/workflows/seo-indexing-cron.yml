@@ -11,27 +11,51 @@ on:
 
 jobs:
   indexnow-dispatch:
-    name: Dispatch Sitemaps & URLs to Search Indexers
+    name: Verify Canonical Edge Headers & Dispatch Search Indexers
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Verify Live Endpoints & Sitemaps
+      - name: Verify Live Canonical Endpoints, Sitemaps & Edge Headers
         run: |
-          echo "Checking live production endpoints..."
-          curl -sI "https://rohanbuildersekam.com/" | head -n 5
-          curl -sI "https://rohanbuildersekam.com/sitemap.xml" | head -n 5
-          curl -sI "https://rohanbuildersekam.com/blog" | head -n 5
-          curl -sI "https://rohanbuildersekam.com/rohan-builders-pune-projects" | head -n 5
-          curl -sI "https://rohanbuildersekam.com/rohan-ekam-brochure-floor-plans" | head -n 5
-          curl -sI "https://rohanbuildersekam.com/rohan-ekam-possession-reviews-rera" | head -n 5
-          curl -sI "https://rohanbuildersekam.com/price-and-cost-sheet" | head -n 5
+          echo "Checking live production endpoints & edge indexing headers..."
+          for path in \
+            "/" \
+            "/rohan-ekam-balewadi" \
+            "/rohan-ekam-balewadi/2-bhk" \
+            "/rohan-ekam-balewadi/3-bhk" \
+            "/rohan-ekam-balewadi/4-bhk" \
+            "/rohan-ekam-balewadi/brochure-floor-plans" \
+            "/rohan-ekam-balewadi/price-cost-sheet" \
+            "/rohan-ekam-balewadi/rera-possession" \
+            "/rohan-ekam-balewadi/guides"; do
+            url="https://rohanbuildersekam.com${path}"
+            headers=$(curl -sSI "$url")
+            status=$(echo "$headers" | head -n 1 | awk '{print $2}')
+            echo "[$status] $url"
+            [ "$status" = "200" ]
+            echo "$headers" | grep -qi 'rel="canonical"'
+            echo "$headers" | grep -qi 'x-robots-tag:.*index'
+          done
+          curl -fsSI "https://rohanbuildersekam.com/sitemap.xml" | head -n 5
+          curl -fsSI "https://rohanbuildersekam.com/feed.xml" | head -n 5
+          curl -fsSI "https://rohanbuildersekam.com/robots.txt" | head -n 5
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
+      - name: Dispatch Google WebSub Feed Ping
+        run: node scripts/ping-websub.js
+
       - name: Dispatch Canonical Sitemap URLs to IndexNow Engine API
         run: node scripts/ping-indexnow.js
+
+      - name: Dispatch Google Search Console & Indexing APIs
+        env:
+          GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+        run: |
+          node scripts/ping-gsc-sitemap.mjs
+          node scripts/google-api-suite.mjs --indexing --sitemaps --inspect --limit=20

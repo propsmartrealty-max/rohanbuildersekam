@@ -1,0 +1,67 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://rohanbuildersekam.com/api/ai-grounding",
+      "service-desc": [
+        {
+          "href": "https://rohanbuildersekam.com/.well-known/openapi.yaml",
+          "type": "application/yaml"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://rohanbuildersekam.com/llms-full.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://rohanbuildersekam.com/api/ai-grounding",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://rohanbuildersekam.com/api/gemini",
+      "service-desc": [
+        {
+          "href": "https://rohanbuildersekam.com/.well-known/openapi.yaml",
+          "type": "application/yaml"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://rohanbuildersekam.com/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://rohanbuildersekam.com/api/gemini",
+          "type": "application/json"
+        }
+      ]
+    },
+    {
+      "anchor": "https://rohanbuildersekam.com/mcp",
+      "service-desc": [
+        {
+          "href": "https://rohanbuildersekam.com/.well-known/mcp-card.json",
+          "type": "application/mcp-server-card+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://rohanbuildersekam.com/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://rohanbuildersekam.com/mcp",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}

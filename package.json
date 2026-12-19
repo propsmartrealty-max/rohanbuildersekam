@@ -10,7 +10,13 @@
     "harden": "python3 scripts/harden-all.py",
     "harden:build": "python3 scripts/harden-all.py --build",
     "harden:deploy": "python3 scripts/harden-all.py --build --ping",
-    "indexnow": "node scripts/ping-indexnow.js"
+    "indexnow": "node scripts/ping-indexnow.js",
+    "google:index": "node scripts/google-api-suite.mjs --indexing",
+    "google:gsc": "node scripts/google-api-suite.mjs --sitemaps --inspect --analytics",
+    "google:psi": "node scripts/google-api-suite.mjs --psi",
+    "google:gemini": "node scripts/test-gemini.mjs",
+    "google:calibrate": "node scripts/google-api-suite.mjs --calibrate",
+    "google:all": "node scripts/google-api-suite.mjs --all"
   },
   "dependencies": {
     "clsx": "^2.1.1",
