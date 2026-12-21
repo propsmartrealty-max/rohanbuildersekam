@@ -216,6 +216,9 @@ Allow: /
 User-agent: Discordbot
 Allow: /
 
-# XML Sitemaps & RSS Syndication Feeds
+# XML Sitemaps, Image/Video Sitemaps & RSS Syndication Feeds
 Sitemap: https://rohanbuildersekam.com/sitemap.xml
+Sitemap: https://rohanbuildersekam.com/sitemap-index.xml
+Sitemap: https://rohanbuildersekam.com/sitemap-images.xml
+Sitemap: https://rohanbuildersekam.com/sitemap-videos.xml
 Sitemap: https://rohanbuildersekam.com/feed.xml

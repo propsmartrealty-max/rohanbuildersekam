@@ -9,6 +9,9 @@ import { getGoogleAccessToken } from './lib/google-auth.mjs';
 const SITE_PROPERTY = process.env.GSC_SITE_URL || 'sc-domain:rohanbuildersekam.com';
 const FEEDS = [
   'https://rohanbuildersekam.com/sitemap.xml',
+  'https://rohanbuildersekam.com/sitemap-index.xml',
+  'https://rohanbuildersekam.com/sitemap-images.xml',
+  'https://rohanbuildersekam.com/sitemap-videos.xml',
   'https://rohanbuildersekam.com/feed.xml',
 ];
 

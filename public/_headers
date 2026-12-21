@@ -36,6 +36,21 @@
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800
   Access-Control-Allow-Origin: *
   X-Robots-Tag: all
+/sitemap-index.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600, stale-while-revalidate=1800
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: all
+/sitemap-images.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600, stale-while-revalidate=1800
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: all
+/sitemap-videos.xml
+  Content-Type: application/xml; charset=utf-8
+  Cache-Control: public, max-age=3600, stale-while-revalidate=1800
+  Access-Control-Allow-Origin: *
+  X-Robots-Tag: all
 /feed.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800

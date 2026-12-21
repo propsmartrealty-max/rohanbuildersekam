@@ -15,6 +15,7 @@ import hashlib
 import json
 import os
 import re
+import xml.etree.ElementTree as ET
 from xml.sax.saxutils import escape
 
 BASE_URL = "https://rohanbuildersekam.com"
@@ -416,6 +417,70 @@ def upgrade_sitemap_xml():
     vid_cnt = sm.count("<video:video>")
     print(f"Upgraded public/sitemap.xml with xhtml hreflang ({url_cnt} URLs), {img_cnt} images, and {vid_cnt} video entries.")
 
+    # Generate dedicated Google Image Sitemap (public/sitemap-images.xml)
+    img_assets = sorted(
+        [
+            p[len("public") :]
+            for p in glob.glob("public/images/optimized/**/*.webp", recursive=True)
+            if not p.endswith("-480w.webp") and not p.endswith("-800w.webp")
+        ]
+        + ["/rohan-ekam-logo.png", "/rohan-ekam-logo-colorful.png"]
+    )
+    img_nodes = "\n".join(
+        f"""    <image:image>
+      <image:loc>{escape(BASE_URL + rel)}</image:loc>
+      <image:title>{escape('Rohan Ekam Balewadi — ' + os.path.basename(rel).replace('-', ' ').replace('.webp', '').replace('.png', '').title())}</image:title>
+    </image:image>"""
+        for rel in img_assets
+    )
+    sitemap_images = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>{BASE_URL}/</loc>
+    <lastmod>{LASTMOD_ISO}</lastmod>
+{img_nodes}
+  </url>
+</urlset>
+"""
+    with open("public/sitemap-images.xml", "w", encoding="utf-8") as f:
+        f.write(sitemap_images)
+
+    # Generate dedicated Google Video Sitemap (public/sitemap-videos.xml)
+    sitemap_videos = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>{BASE_URL}/rohan-ekam-balewadi/sample-flat-videos</loc>
+    <lastmod>{LASTMOD_ISO}</lastmod>
+{video_xml_block}
+  </url>
+</urlset>
+"""
+    with open("public/sitemap-videos.xml", "w", encoding="utf-8") as f:
+        f.write(sitemap_videos)
+
+    # Generate Enterprise Sitemap Index (public/sitemap-index.xml)
+    sitemap_index = f"""<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>{BASE_URL}/sitemap.xml</loc>
+    <lastmod>{LASTMOD_ISO}</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>{BASE_URL}/sitemap-images.xml</loc>
+    <lastmod>{LASTMOD_ISO}</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>{BASE_URL}/sitemap-videos.xml</loc>
+    <lastmod>{LASTMOD_ISO}</lastmod>
+  </sitemap>
+</sitemapindex>
+"""
+    with open("public/sitemap-index.xml", "w", encoding="utf-8") as f:
+        f.write(sitemap_index)
+    print(f"Generated public/sitemap-index.xml, public/sitemap-images.xml ({len(img_assets)} images) & public/sitemap-videos.xml ({len(OFFICIAL_VIDEOS)} videos).")
+
 
 def upgrade_feed_xml():
     import html as _html
@@ -586,6 +651,21 @@ def upgrade_headers_canonical_protection():
         "",
         "# Search Engine Crawl & Syndication Directives",
         "/sitemap.xml",
+        "  Content-Type: application/xml; charset=utf-8",
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
+        "  Access-Control-Allow-Origin: *",
+        "  X-Robots-Tag: all",
+        "/sitemap-index.xml",
+        "  Content-Type: application/xml; charset=utf-8",
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
+        "  Access-Control-Allow-Origin: *",
+        "  X-Robots-Tag: all",
+        "/sitemap-images.xml",
+        "  Content-Type: application/xml; charset=utf-8",
+        "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
+        "  Access-Control-Allow-Origin: *",
+        "  X-Robots-Tag: all",
+        "/sitemap-videos.xml",
         "  Content-Type: application/xml; charset=utf-8",
         "  Cache-Control: public, max-age=3600, stale-while-revalidate=1800",
         "  Access-Control-Allow-Origin: *",
@@ -875,6 +955,31 @@ def validate_enterprise_indexing():
     if len(videos) < 12:
         errors.append(f"Expected >= 12 video sitemap nodes across / and video hub, got {len(videos)}")
 
+    # Strict XML well-formedness audit across all sitemaps, feeds, and OpenSearch
+    for xml_file in (
+        "public/sitemap.xml",
+        "public/sitemap-index.xml",
+        "public/sitemap-images.xml",
+        "public/sitemap-videos.xml",
+        "public/feed.xml",
+        "public/opensearch.xml",
+    ):
+        if not os.path.isfile(xml_file):
+            errors.append(f"Missing required XML file: {xml_file}")
+        else:
+            try:
+                ET.fromstring(open(xml_file, "r", encoding="utf-8").read())
+            except ET.ParseError as exc:
+                errors.append(f"XML parse error in {xml_file}: {exc}")
+
+    # Verify every <image:loc> and <video:thumbnail_loc> in sitemaps exists on disk under public/
+    for sm_file in ("public/sitemap.xml", "public/sitemap-images.xml", "public/sitemap-videos.xml"):
+        sm_txt = open(sm_file, "r", encoding="utf-8").read()
+        for media_url in re.findall(r"<(?:image:loc|video:thumbnail_loc)>(https://rohanbuildersekam\.com/[^<]+)</", sm_txt):
+            rel_path = "public" + media_url[len(BASE_URL) :]
+            if not os.path.isfile(rel_path):
+                errors.append(f"Broken media URL in {sm_file}: {media_url} (missing {rel_path})")
+
     feed = open("public/feed.xml", "r", encoding="utf-8").read()
     if 'https://pubsubhubbub.appspot.com/' not in feed:
         errors.append("feed.xml missing WebSub hub https://pubsubhubbub.appspot.com/")
@@ -1010,6 +1115,12 @@ def validate_enterprise_indexing():
             errors.append(f"Missing AI Fetcher bot directives in {p}")
         if "/rohan-ekam-logo.svg" in txt:
             errors.append(f"Legacy /rohan-ekam-logo.svg still referenced in {p}")
+        if p != "index.html":
+            h1_cnt = len(re.findall(r"<h1\b", txt, re.I))
+            if h1_cnt != 1:
+                errors.append(f"Expected exactly 1 <h1> in {p}, found {h1_cnt}")
+        if 'name="viewport"' not in txt or 'charset="UTF-8"' not in txt:
+            errors.append(f"Missing charset or viewport meta tag in {p}")
 
         for href in re.findall(r'href=["\']([^"\']*)["\']', txt):
             if "#" in href and not href.startswith("mailto:") and not href.startswith("tel:"):
