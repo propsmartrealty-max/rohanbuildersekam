@@ -1,4 +1,4 @@
-name: SEO Automated Indexing & Search Engine Dispatch
+name: SEO, Gemini AI & Cloudflare Edge Indexing Automation
 
 on:
   push:
@@ -11,22 +11,30 @@ on:
 
 jobs:
   indexnow-dispatch:
-    name: Verify Canonical Edge Headers & Dispatch Search Indexers
+    name: Calibrate, Verify Cloudflare Edge, Gemini AI & Dispatch Google Indexing
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Verify Live Canonical Endpoints, Sitemaps & Edge Headers
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Full-Stack API & Feed Calibration Audit
+        run: node scripts/google-api-suite.mjs --calibrate
+
+      - name: Verify Live Cloudflare Edge, Markdown Negotiation, Sitemaps & AI Endpoints
         run: |
-          echo "Checking live production endpoints & edge indexing headers..."
+          echo "Checking live canonical routes & Cloudflare edge headers..."
           for path in \
             "/" \
             "/rohan-ekam-balewadi" \
             "/rohan-ekam-balewadi/2-bhk" \
             "/rohan-ekam-balewadi/3-bhk" \
             "/rohan-ekam-balewadi/4-bhk" \
-            "/rohan-ekam-balewadi/brochure-floor-plans" \
+            "/rohan-ekam-balewadi/phase-1-towers-maharera-p52100052298" \
             "/rohan-ekam-balewadi/price-cost-sheet" \
             "/rohan-ekam-balewadi/rera-possession" \
             "/rohan-ekam-balewadi/guides"; do
@@ -40,12 +48,12 @@ jobs:
           done
           curl -fsSI "https://rohanbuildersekam.com/sitemap.xml" | head -n 5
           curl -fsSI "https://rohanbuildersekam.com/feed.xml" | head -n 5
+          curl -fsSI "https://rohanbuildersekam.com/feed.json" | head -n 5
           curl -fsSI "https://rohanbuildersekam.com/robots.txt" | head -n 5
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
+          curl -fsS -H "Accept: text/markdown" "https://rohanbuildersekam.com/" | head -n 6
+          curl -fsS "https://rohanbuildersekam.com/api/search?q=balewadi" | head -n 10
+          curl -fsS "https://rohanbuildersekam.com/api/ai-grounding" | head -n 10
+          curl -fsS "https://rohanbuildersekam.com/mcp" | head -n 10
 
       - name: Dispatch Google WebSub Feed Ping
         run: node scripts/ping-websub.js
@@ -53,9 +61,28 @@ jobs:
       - name: Dispatch Canonical Sitemap URLs to IndexNow Engine API
         run: node scripts/ping-indexnow.js
 
-      - name: Dispatch Google Search Console & Indexing APIs
+      - name: Dispatch Google Search Console, Indexing, PSI & Gemini Edge Suite
         env:
           GSC_SA_JSON: ${{ secrets.GSC_SA_JSON }}
+          GOOGLE_PSI_API_KEY: ${{ secrets.GOOGLE_PSI_API_KEY }}
         run: |
           node scripts/ping-gsc-sitemap.mjs
-          node scripts/google-api-suite.mjs --indexing --sitemaps --inspect --limit=20
+          node scripts/google-api-suite.mjs --indexing --sitemaps --inspect --psi --gemini --limit=20
+
+      - name: Verify Direct Gemini API (if GEMINI_API_KEY secret configured)
+        if: ${{ secrets.GEMINI_API_KEY != '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: node scripts/test-gemini.mjs "Verify Rohan Ekam Balewadi Phase 1 MahaRERA and 2 BHK price."
+
+      - name: Purge Cloudflare Edge Cache on Push (if Cloudflare secrets configured)
+        if: ${{ github.event_name == 'push' && secrets.CLOUDFLARE_API_KEY != '' && secrets.CLOUDFLARE_EMAIL != '' }}
+        env:
+          CF_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
+          CF_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+        run: |
+          curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/89ee1144bc371c5c322b749de98dd2b5/purge_cache" \
+            -H "X-Auth-Email: ${CF_EMAIL}" \
+            -H "X-Auth-Key: ${CF_KEY}" \
+            -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}'

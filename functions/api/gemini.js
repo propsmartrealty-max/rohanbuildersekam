@@ -1,8 +1,10 @@
 /**
- * Cloudflare Pages Function — Grounded Gemini AI Property Concierge
+ * Cloudflare Pages Function — Grounded Gemini AI Property Concierge (78-Page RAG)
  * Route: https://rohanbuildersekam.com/api/gemini
  * Requires Cloudflare Pages Environment Secret: GEMINI_API_KEY (or local .dev.vars)
  */
+
+import { SEARCH_INDEX } from './search-index.js';
 
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
@@ -52,11 +54,47 @@ const TOPIC_CITATIONS = [
   { match: /pune|west\s*pune|east\s*pune|kharadi|baner|wakad|aundh|mahalunge|appreciation|yield|resale|nri/i, url: 'https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/west-vs-east-pune', label: 'West vs East Pune Market ROI' },
 ];
 
-function resolveCitations(query, reply) {
+function retrieveGroundedPages(query, limit = 4) {
+  const terms = String(query || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter((t) => t.length > 1);
+  if (!terms.length) return SEARCH_INDEX.slice(0, limit);
+
+  return SEARCH_INDEX.map((item) => {
+    const title = item.title.toLowerCase();
+    const url = item.url.toLowerCase();
+    const tags = item.tags.toLowerCase();
+    const summary = item.summary.toLowerCase();
+    let score = 0;
+    for (const t of terms) {
+      if (title.includes(t)) score += 5;
+      if (url.includes(t)) score += 4;
+      if (tags.includes(t)) score += 3;
+      if (summary.includes(t)) score += 2;
+    }
+    return { item, score };
+  })
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .slice(0, limit)
+    .map((x) => x.item);
+}
+
+function resolveCitations(query, reply, ragPages = []) {
   const hay = `${query} ${reply}`;
   const matched = TOPIC_CITATIONS.filter((c) => c.match.test(hay))
     .slice(0, 3)
     .map(({ url, label }) => ({ url, label }));
+  const seen = new Set(matched.map((m) => m.url));
+  for (const p of ragPages) {
+    if (matched.length >= 3) break;
+    if (!seen.has(p.url)) {
+      matched.push({ url: p.url, label: p.title.split('|')[0].trim().slice(0, 44) });
+      seen.add(p.url);
+    }
+  }
   if (matched.length > 0) return matched;
   return [
     { url: 'https://rohanbuildersekam.com/rohan-ekam-balewadi', label: 'Rohan Ekam Balewadi Overview' },
@@ -80,6 +118,7 @@ export async function onRequest(context) {
       service: 'Rohan Ekam Balewadi Gemini AI Concierge',
       models: GEMINI_MODELS,
       configured: Boolean(env?.GEMINI_API_KEY),
+      indexedPages: SEARCH_INDEX.length,
       grounding: 'https://rohanbuildersekam.com/api/ai-grounding',
     });
   }
@@ -118,8 +157,14 @@ export async function onRequest(context) {
 
   contents.push({ role: 'user', parts: [{ text: userMessage.slice(0, 1000) }] });
 
+  const ragPages = retrieveGroundedPages(userMessage, 4);
+  const ragContext = ragPages.length
+    ? `\n\nRelevant verified pages from rohanbuildersekam.com (${SEARCH_INDEX.length}-page index):\n` +
+      ragPages.map((p) => `- ${p.title}: ${p.summary} (${p.url})`).join('\n')
+    : '';
+
   const requestPayload = {
-    systemInstruction: { parts: [{ text: SYSTEM_INSTRUCTION }] },
+    systemInstruction: { parts: [{ text: SYSTEM_INSTRUCTION + ragContext }] },
     contents,
     generationConfig: {
       temperature: 0.3,
@@ -146,7 +191,8 @@ export async function onRequest(context) {
             reply,
             model,
             latencyMs: Date.now() - startedAt,
-            citations: resolveCitations(userMessage, reply),
+            groundedFromPages: SEARCH_INDEX.length,
+            citations: resolveCitations(userMessage, reply, ragPages),
           });
         }
       }

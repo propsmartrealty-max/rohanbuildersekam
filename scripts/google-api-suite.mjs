@@ -40,6 +40,7 @@ const runSitemaps = runAll || hasFlag('--sitemaps');
 const runInspect = runAll || hasFlag('--inspect');
 const runAnalytics = runAll || hasFlag('--analytics');
 const runPsi = runAll || hasFlag('--psi');
+const runGemini = runAll || hasFlag('--gemini');
 const runCalibrate = runAll || hasFlag('--calibrate');
 const strictMode = hasFlag('--strict');
 const targetUrlArg = getArgVal('--url');
@@ -301,6 +302,31 @@ function executeCalibrationAudit(urls) {
   console.log('  Calibration Audit: PASSED (All Edge, Gemini, Feed & Google API surfaces aligned).');
 }
 
+async function executeGeminiEdgeCheck() {
+  console.log('\n=== [6] Live Cloudflare Edge Gemini API & AI Search Check ===');
+  try {
+    const health = await fetch(`${BASE_URL}/api/gemini`).then((r) => r.json());
+    console.log(`  GET /api/gemini -> configured=${health.configured} | indexedPages=${health.indexedPages || 'N/A'}`);
+
+    const search = await fetch(`${BASE_URL}/api/search?q=rohan+ekam+balewadi`).then((r) => r.json());
+    console.log(`  GET /api/search -> indexedPages=${search.indexedPages} | total=${search.total}`);
+
+    const chat = await fetch(`${BASE_URL}/api/gemini`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: 'Summarize Rohan Ekam Balewadi Phase 1 MahaRERA and 2 BHK price.' }),
+    });
+    const chatData = await chat.json();
+    if (chat.ok && chatData.reply) {
+      console.log(`  POST /api/gemini -> OK (${chatData.model}, ${chatData.latencyMs}ms, ${chatData.citations?.length || 0} citations)`);
+    } else {
+      console.warn(`  POST /api/gemini -> ${chat.status}: ${chatData?.error || 'Failed'}`);
+    }
+  } catch (err) {
+    console.warn(`  Gemini Edge Check skipped/failed: ${err.message}`);
+  }
+}
+
 async function main() {
   const urls = readSitemapUrls();
   console.log(`Google API Suite initialized for ${SITE_PROPERTY} (${urls.length} canonical URLs in sitemap.xml).`);
@@ -311,6 +337,7 @@ async function main() {
   if (runInspect) await executeUrlInspection(urls);
   if (runAnalytics) await executeSearchAnalytics();
   if (runPsi) await executePageSpeedInsights();
+  if (runGemini) await executeGeminiEdgeCheck();
 }
 
 main().catch((err) => {
