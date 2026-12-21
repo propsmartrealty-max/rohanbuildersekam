@@ -23,7 +23,10 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
-from modules.balewadi_ecosystem_expansion import EXPANSION_PAGES
+from modules.balewadi_ecosystem_expansion import EXPANSION_PAGES as BASE_EXPANSION_PAGES
+from modules.rohan_ekam_internal_expansion import INTERNAL_EXPANSION_PAGES
+
+EXPANSION_PAGES = BASE_EXPANSION_PAGES + INTERNAL_EXPANSION_PAGES
 
 BASE_URL = "https://rohanbuildersekam.com"
 NOW_IST = datetime.now(timezone(timedelta(hours=5, minutes=30))).replace(microsecond=0)

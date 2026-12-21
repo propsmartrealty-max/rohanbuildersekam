@@ -115,6 +115,10 @@ export default function Footer() {
                 <li><a href="/rohan-ekam-balewadi/vasant-nagar-pancard-club-road" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Balewadi vs Pancard Club Road</a></li>
                 <li><a href="/rohan-ekam-balewadi/family-senior-friendly-living" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Family &amp; Senior-Friendly Living</a></li>
                 <li><a href="/rohan-ekam-balewadi/ev-sustainability-green-building" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">EV Readiness &amp; Green Building</a></li>
+                <li><a href="/rohan-ekam-balewadi/phase-1-towers-maharera-p52100052298" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Phase 1 Towers (P52100052298)</a></li>
+                <li><a href="/rohan-ekam-balewadi/phase-2-riverfront-towers" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Phase 2 Riverfront Towers</a></li>
+                <li><a href="/rohan-ekam-balewadi/sky-club-level-14-amenities" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Level 14 Sky Club &amp; Bridges</a></li>
+                <li><a href="/rohan-ekam-balewadi/mula-riverfront-promenade-boardwalk" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">1.2 km Riverfront Promenade</a></li>
               </ul>
             </div>
 
@@ -136,6 +140,10 @@ export default function Footer() {
                 <li><a href="/rohan-ekam-balewadi/rohan-builders" className="inline-block py-1 hover:text-stone-900 font-semibold text-emerald-900">Rohan Builders Pune Projects</a></li>
                 <li><a href="/rohan-ekam-balewadi/new-launch" className="inline-block py-1 hover:text-stone-900 font-medium">New Launch Balewadi Residences</a></li>
                 <li><a href="/rohan-ekam-balewadi/home-loan-emi-calculator" className="inline-block py-1 hover:text-stone-900 font-medium">Home Loan, APF &amp; EMI Guide</a></li>
+                <li><a href="/rohan-ekam-balewadi/rohan-ekam-2-bhk-plus-type-1" className="inline-block py-1 hover:text-stone-900 font-medium">2 BHK PLUS Type 1 Artifact</a></li>
+                <li><a href="/rohan-ekam-balewadi/rohan-ekam-3-bhk-type-1-vs-type-2" className="inline-block py-1 hover:text-stone-900 font-medium">3 BHK Type 1 vs Type 2 Plans</a></li>
+                <li><a href="/rohan-ekam-balewadi/rohan-ekam-penthouses-duplex-artifacts" className="inline-block py-1 hover:text-stone-900 font-medium">4 &amp; 4.5 BHK Penthouse Artifacts</a></li>
+                <li><a href="/rohan-ekam-balewadi/rohan-ekam-parking-ev-security-systems" className="inline-block py-1 hover:text-stone-900 font-medium">Parking, EV &amp; 3-Tier Security</a></li>
               </ul>
             </div>
 
@@ -154,6 +162,10 @@ export default function Footer() {
                 <li><a href="/rohan-ekam-balewadi/guides/balewadi-corporate-tech-parks" className="inline-block py-1 hover:text-stone-900">Balewadi Corporate &amp; Tech Parks</a></li>
                 <li><a href="/rohan-ekam-balewadi/guides/pmc-water-civic-infrastructure" className="inline-block py-1 hover:text-stone-900">PMC Water &amp; Civic Infrastructure</a></li>
                 <li><a href="/rohan-ekam-balewadi/guides/balewadi-dining-retail-social-life" className="inline-block py-1 hover:text-stone-900">Balewadi Dining &amp; Social Life</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/rohan-ekam-vs-kasturi-balmoral-supreme-estia" className="inline-block py-1 hover:text-stone-900">Rohan Ekam vs Kasturi &amp; Supreme</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/rohan-ekam-all-in-cost-breakdown-2026" className="inline-block py-1 hover:text-stone-900">2026 All-In Cost &amp; Tax Breakdown</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/balewadi-property-rates-price-trends-2026" className="inline-block py-1 hover:text-stone-900">Balewadi Property Rates 2021–2027</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/mula-river-rejuvenation-riverfront-value" className="inline-block py-1 hover:text-stone-900">Mula Riverfront Rejuvenation ROI</a></li>
               </ul>
             </div>
 
@@ -171,6 +183,10 @@ export default function Footer() {
                 <li><a href="/rohan-ekam-balewadi/guides/balewadi-stadium-sports-ecosystem" className="inline-block py-1 hover:text-stone-900">Balewadi Stadium Sports Ecosystem</a></li>
                 <li><a href="/rohan-ekam-balewadi/guides/mivan-aluform-construction-quality" className="inline-block py-1 hover:text-stone-900">Mivan ALUFORM Engineering Guide</a></li>
                 <li><a href="/rohan-ekam-balewadi/guides/vastu-sunlight-cross-ventilation" className="inline-block py-1 hover:text-stone-900">Vastu, Sunlight &amp; Ventilation</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/pune-ring-road-metro-line-3-impact" className="inline-block py-1 hover:text-stone-900">Pune Ring Road &amp; Metro Line 3</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/rohan-ekam-nri-tax-fema-checklist" className="inline-block py-1 hover:text-stone-900">NRI Legal, FEMA &amp; PoA Checklist</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/rohan-builders-30-year-legacy-pune" className="inline-block py-1 hover:text-stone-900">Rohan Builders 30-Year Legacy</a></li>
+                <li><a href="/rohan-ekam-balewadi/guides/balewadi-411045-rental-demand-corporate-tenants" className="inline-block py-1 hover:text-stone-900">Balewadi 411045 Corporate Rentals</a></li>
                 <li>
                   <a
                     href="/rohan-ekam-balewadi/rera-possession"

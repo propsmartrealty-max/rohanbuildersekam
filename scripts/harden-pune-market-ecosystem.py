@@ -70,6 +70,70 @@ PUNE_MARKET_BLOCKS: dict[str, tuple[str, str]] = {
         "ESG, EV Mobility & Net-Zero Operating Efficiency in Pune Residential Estates",
         "<p>As Pune leads Maharashtra in electric vehicle adoption and urban sustainability, modern gated societies are evaluated on 15-year utility efficiency. <strong>Rohan Ekam Balewadi</strong> integrates EV-ready parking bays, solar common-area lighting, rainwater recharge pits, and 100% STP greywater recycling—protecting monthly maintenance budgets and future-proofing asset resale value.</p>",
     ),
+    "public/rohan-ekam-balewadi/phase-1-towers-maharera-p52100052298.html": (
+        "Phase 1 (P52100052298) Readiness in Pune's 2027 Possession Cycle",
+        "<p>With ready-to-move supply scarce in West Pune's PMC belt, <strong>Rohan Ekam Phase 1 (P52100052298)</strong> targets December 2027 onwards—bridging the gap for families upgrading from Baner, Aundh, and Kothrud who need predictable MahaRERA slab delivery.</p>",
+    ),
+    "public/rohan-ekam-balewadi/phase-2-riverfront-towers.html": (
+        "Phase 2 (PR1261012502532) Riverfront Horizon & Long-Term Pune Capital Growth",
+        "<p><strong>Rohan Ekam Phase 2</strong> aligns construction-linked disbursements through December 2028 with the commissioning of Pune Metro Line 3 and Pune Ring Road—maximizing capital efficiency for NRI and HNI investors.</p>",
+    ),
+    "public/rohan-ekam-balewadi/sky-club-level-14-amenities.html": (
+        "Elevated Sky-Club Architecture vs Ground-Only Pune Townships",
+        "<p>While most Pune townships crowd amenities onto cramped podiums, <strong>Rohan Ekam's Level 14 Sky Club</strong> introduces a second elevated ground plane 140+ ft overhead—transforming daily work-from-home and senior wellness.</p>",
+    ),
+    "public/rohan-ekam-balewadi/mula-riverfront-promenade-boardwalk.html": (
+        "Waterfront Ecological Capital in West Pune's Urban Core",
+        "<p>Contiguous 1.2 km riverfront access inside PMC limits gives <strong>Rohan Ekam Balewadi</strong> permanent open-sky horizons and evaporative microclimate cooling unmatched by inland highway projects.</p>",
+    ),
+    "public/rohan-ekam-balewadi/rohan-ekam-2-bhk-plus-type-1.html": (
+        "2 BHK PLUS Entry Strategy into Pune's Premier Riverfront Estate",
+        "<p>For young tech couples and investors targeting ₹40k–₹52k/month corporate leases near Balewadi High Street, the <strong>2 BHK PLUS</strong> delivers luxury 13-acre riverfront living from ₹1.45 Cr*.</p>",
+    ),
+    "public/rohan-ekam-balewadi/rohan-ekam-3-bhk-type-1-vs-type-2.html": (
+        "3 BHK Upgrade Demand Across West Pune's Hybrid-Work Households",
+        "<p>Post-2024 Pune homebuyers increasingly trade up from compact 2 BHKs into <strong>1,180–1,450 sq.ft. 3 BHK layouts</strong>—making Type 1 and Type 2 Grand Corner Rohan Ekam's highest-liquidity family stacks.</p>",
+    ),
+    "public/rohan-ekam-balewadi/rohan-ekam-penthouses-duplex-artifacts.html": (
+        "Ultra-Luxury Sky Villa Demand Among Pune Founders & Returning NRIs",
+        "<p>With standalone bungalows in Baner–Balewadi exceeding ₹8–12 Cr, <strong>Rohan Ekam's 4 &amp; 4.5 BHK Sky Suites (₹2.75 Cr*–₹3.55 Cr*+)</strong> capture villa-scale living with lock-and-leave gated security.</p>",
+    ),
+    "public/rohan-ekam-balewadi/rohan-ekam-parking-ev-security-systems.html": (
+        "EV Readiness & Car-Free Podium Standards in Modern Pune Communities",
+        "<p>Sub-podium parking separation and EV charging provisions protect child safety on the 13-acre podium while future-proofing asset appeal for Pune's rapidly electrifying commuter base.</p>",
+    ),
+    "public/rohan-ekam-balewadi/guides/rohan-ekam-vs-kasturi-balmoral-supreme-estia.html": (
+        "Peer Benchmark: Scale & Riverfront Scarcity in Baner–Balewadi",
+        "<p>Evaluating <strong>Rohan Ekam</strong> alongside Kasturi Balmoral, Supreme Estia, and ANP highlights why 13 contiguous riverfront acres and Level 14 Sky Ground command enduring resale strength.</p>",
+    ),
+    "public/rohan-ekam-balewadi/guides/rohan-ekam-all-in-cost-breakdown-2026.html": (
+        "2026 Maharashtra Tax & CLP Cashflow Clarity for Pune Homebuyers",
+        "<p>Factoring 6% PMC stamp duty (5% female buyer), ₹30k registration, 5% GST, and 1% Section 194-IA TDS upfront ensures smooth bank sanction and zero closing surprises.</p>",
+    ),
+    "public/rohan-ekam-balewadi/guides/balewadi-property-rates-price-trends-2026.html": (
+        "5-Year Capital Appreciation Trajectory in Balewadi PIN 411045",
+        "<p>With PMC land behind Balewadi High Street nearly saturated, established riverfront developments continue to outpace peripheral PMRDA supply in per-sq.ft. appreciation.</p>",
+    ),
+    "public/rohan-ekam-balewadi/guides/mula-river-rejuvenation-riverfront-value.html": (
+        "Mula-Mutha Riverfront Transformation & Long-Term Waterfront Premiums",
+        "<p>Compliant SEIAA environmental setbacks and civic riverfront rejuvenation position Balewadi's waterfront estates for multi-decade ecological and valuation resilience.</p>",
+    ),
+    "public/rohan-ekam-balewadi/guides/pune-ring-road-metro-line-3-impact.html": (
+        "Dual Transit Catalyst: Metro Line 3 + MSRDC Pune Ring Road",
+        "<p>Diverting freight onto the Pune Ring Road while launching Hinjawadi–Shivajinagar Metro Line 3 makes Balewadi PIN 411045 West Pune's premier transit-oriented residential hub.</p>",
+    ),
+    "public/rohan-ekam-balewadi/guides/rohan-ekam-nri-tax-fema-checklist.html": (
+        "Global NRI Capital Flows into West Pune's IT & GCC Corridor",
+        "<p>FEMA-compliant NRE/NRO banking, APF NRI loans, and Indian Embassy PoA execution allow overseas Indians to acquire Rohan Ekam assets seamlessly from abroad.</p>",
+    ),
+    "public/rohan-ekam-balewadi/guides/rohan-builders-30-year-legacy-pune.html": (
+        "Why Developer Balance-Sheet & CRISIL DA2+ Track Record Matter",
+        "<p>Rohan Builders' 30+ year Pune execution record across Mithila, Leher, Harita, Nidita, Viti, and Ekam provides institutional peace of mind on delivery and build quality.</p>",
+    ),
+    "public/rohan-ekam-balewadi/guides/balewadi-411045-rental-demand-corporate-tenants.html": (
+        "Executive Leasing Velocity Behind Balewadi High Street",
+        "<p>Proximity to Cummins India, High Street GCCs, and Hinjawadi IT Park keeps gated 2 &amp; 3 BHK vacancy rates low and gross rental yields at 3.5%–4.5%.</p>",
+    ),
 }
 
 PUNE_ENTITIES = [
@@ -111,6 +175,9 @@ def harden_all_pages() -> None:
                 f"              <li><strong>Civic &amp; Transit Multiplier:</strong> Piped Pune Municipal Corporation (PMC) water supply and wide DP roads inside Balewadi 411045 protect monthly society maintenance while Pune Metro Line 3, NH-48 bypass, and the Pune Ring Road anchor 8.5%–11.5% long-term appreciation.</li>\n"
                 f"              <li><strong>Configuration &amp; APF Bankability:</strong> Choose between zero-waste Rohan PLUS 2 BHK (₹1.45 Cr*), 3 BHK Premium/Grand (₹1.95 Cr*–₹2.25 Cr*), and 4 / 4.5 BHK Sky Suites (₹2.75 Cr*–₹3.55 Cr*+) backed by SBI, HDFC, ICICI, Axis, and Kotak APF approvals.</li>\n"
                 f"            </ul>\n"
+                f"            <h3>Connectivity &amp; Social Infrastructure Surrounding {topic_label}</h3>\n"
+                f"            <p>Positioned directly along the Mula Riverfront behind Balewadi High Street (PIN 411045), Rohan Ekam places residents 4 minutes from Pune Metro Line 3 Balewadi Station, 5 minutes from the 140-acre Shree Shiv Chhatrapati Sports Complex (Balewadi Stadium), 6–8 minutes from Jupiter and Manipal Multispeciality Hospitals in Baner, 6–10 minutes from The Orchid School and VIBGYOR High, and 12–15 minutes from Hinjawadi IT Park Phase 1 via the direct riverfront bypass. Built with monolithic Mivan (ALUFORM) RCC shear walls by Rohan Builders (Est. 1993, CRISIL DA2+) and conceptualized by Ar. Sanjay Mohe, the 13-acre estate combines 80%+ open space, EV-ready parking, rooftop solar lighting, and 100% STP greywater recycling.</p>\n"
+                f"            <p>Before finalizing any booking in West Pune, buyers should inspect the <a href=\"/rohan-ekam-balewadi/brochure-floor-plans\">Official Brochure PDF &amp; Floor Plans</a>, review <a href=\"/rohan-ekam-balewadi/rera-possession\">MahaRERA P52100052298 / PR1261012502532 Filings</a>, evaluate <a href=\"/rohan-ekam-balewadi/home-loan-emi-calculator\">APF Bank EMI Scenarios</a>, and verify <a href=\"/rohan-ekam-balewadi/reviews-comparison\">Peer Project Comparisons</a>. Direct Authorised Relationship Desk assistance is available on WhatsApp at +91 7744009295 for live inventory, floor-rise charts, and private riverfront site tours. Every unit configuration combines zero-wastage PLUS spatial planning, Vastu-aligned entry options, acoustic double-glazed windows, digital smart locks, and unobstructed Mula riverfront microclimate ventilation across Balewadi's premier 13-acre gated sanctuary.</p>\n"
                 f'            <p>Compare full unit budgets on our <a href="/rohan-ekam-balewadi/price-cost-sheet">2026 Price &amp; Cost Sheet</a> or schedule a guided walkthrough via <a href="/rohan-ekam-balewadi/site-visit">Rohan Ekam Site Visit</a>.</p>\n'
                 f"          </section>"
             )

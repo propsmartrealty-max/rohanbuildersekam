@@ -250,6 +250,70 @@ SERP_MAP: dict[str, tuple[str, str]] = {
         "Rohan Ekam Green Building, Solar & EV Charging [2026]",
         "Explore sustainable engineering at Rohan Ekam Balewadi: EV-ready parking, rooftop solar lighting, rainwater harvesting, STP recycling & 80% greens →",
     ),
+    "public/rohan-ekam-balewadi/phase-1-towers-maharera-p52100052298.html": (
+        "Rohan Ekam Phase 1 Towers | MahaRERA P52100052298",
+        "Explore Rohan Ekam Phase 1 towers (P52100052298) in Balewadi: Dec 2027 target possession, 2 & 3 BHK PLUS inventory, Mivan progress & CLP schedule →",
+    ),
+    "public/rohan-ekam-balewadi/phase-2-riverfront-towers.html": (
+        "Rohan Ekam Phase 2 Riverfront Towers | PR1261012502532",
+        "Explore Rohan Ekam Phase 2 riverfront towers (PR1261012502532) in Balewadi: Dec 2028 handover, 3 & 4.5 BHK Sky Suites & Mula River vistas →",
+    ),
+    "public/rohan-ekam-balewadi/sky-club-level-14-amenities.html": (
+        "Rohan Ekam Level 14 Sky Club, Bridges & Decks [2026]",
+        "Explore Rohan Ekam's signature Level 14 Sky Club & suspended bridges connecting 9 towers in Balewadi: co-working pods, yoga decks & river views →",
+    ),
+    "public/rohan-ekam-balewadi/mula-riverfront-promenade-boardwalk.html": (
+        "Rohan Ekam 1.2 km Mula Riverfront Promenade & Park",
+        "Explore Rohan Ekam's private 1.2 km Mula Riverfront boardwalk in Balewadi: jogging trails, amphitheatre, native tree canopy & floodline compliance →",
+    ),
+    "public/rohan-ekam-balewadi/rohan-ekam-2-bhk-plus-type-1.html": (
+        "Rohan Ekam 2 BHK PLUS Type 1 Blueprint & Carpet [2026]",
+        "Inspect Rohan Ekam 2 BHK PLUS Type 1 floor plan artifact in Balewadi: 850–920 sq.ft. carpet, 21'×12.5' living salon, Vastu entry & ₹1.45 Cr* cost →",
+    ),
+    "public/rohan-ekam-balewadi/rohan-ekam-3-bhk-type-1-vs-type-2.html": (
+        "Rohan Ekam 3 BHK Type 1 vs Type 2 Grand Plan [2026]",
+        "Compare Rohan Ekam 3 BHK Type 1 (1,180–1,280 sq.ft., ₹1.95 Cr*) vs Type 2 Grand Corner (1,350–1,450 sq.ft., ₹2.25 Cr*) in Balewadi Pune →",
+    ),
+    "public/rohan-ekam-balewadi/rohan-ekam-penthouses-duplex-artifacts.html": (
+        "Rohan Ekam 4 & 4.5 BHK Duplex Penthouses & Sky Villas",
+        "Inspect Rohan Ekam 4 & 4.5 BHK Sky Suites & duplex penthouses in Balewadi (1,850–2,200 sq.ft., ₹2.75 Cr*–₹3.55 Cr*+): 2 units/floor & 270° decks →",
+    ),
+    "public/rohan-ekam-balewadi/rohan-ekam-parking-ev-security-systems.html": (
+        "Rohan Ekam Parking, EV Charging & 3-Tier Security",
+        "Verify Rohan Ekam Balewadi internal infrastructure: multi-level podium parking, EV charging bays, boom barriers, video door phones & stretcher lifts →",
+    ),
+    "public/rohan-ekam-balewadi/guides/rohan-ekam-vs-kasturi-balmoral-supreme-estia.html": (
+        "Rohan Ekam vs Kasturi Balmoral, Supreme Estia [2026]",
+        "Unbiased 2026 comparison of Rohan Ekam Balewadi vs Kasturi Balmoral, Supreme Estia & ANP: 13-acre riverfront, Level 14 Sky Ground, PMC water & ROI →",
+    ),
+    "public/rohan-ekam-balewadi/guides/rohan-ekam-all-in-cost-breakdown-2026.html": (
+        "Rohan Ekam 2026 All-In Cost Breakdown: Tax & GST",
+        "Exact 2026 Rohan Ekam Balewadi all-in cost sheet guide: base price + 6%/5% PMC stamp duty + ₹30k registration + 5% GST + CLP slab milestones →",
+    ),
+    "public/rohan-ekam-balewadi/guides/balewadi-property-rates-price-trends-2026.html": (
+        "Balewadi Property Rates & Price Trends 2021–2027",
+        "Data-backed 2026 Balewadi PIN 411045 property rate analysis: historical 8.5–11.5% appreciation, High Street vs Riverfront pricing & 2030 forecast →",
+    ),
+    "public/rohan-ekam-balewadi/guides/mula-river-rejuvenation-riverfront-value.html": (
+        "Mula Riverfront Rejuvenation & Balewadi Value [2026]",
+        "How Pune's Mula-Mutha riverfront development, floodline engineering & Rohan Ekam's 1.2 km boardwalk elevate Balewadi waterfront home values →",
+    ),
+    "public/rohan-ekam-balewadi/guides/pune-ring-road-metro-line-3-impact.html": (
+        "Pune Ring Road & Metro Line 3 Impact on Balewadi",
+        "How the 170 km Pune Ring Road & 23.2 km Metro Line 3 (Hinjawadi–Shivajinagar) slash commute times & boost Rohan Ekam Balewadi property ROI →",
+    ),
+    "public/rohan-ekam-balewadi/guides/rohan-ekam-nri-tax-fema-checklist.html": (
+        "NRI & OCI Checklist for Rohan Ekam Balewadi: FEMA",
+        "Step-by-step 2026 NRI & OCI buying checklist for Rohan Ekam Balewadi: NRE/NRO banking, Form 15CA/15CB, Embassy PoA & 20% TDS compliance rules →",
+    ),
+    "public/rohan-ekam-balewadi/guides/rohan-builders-30-year-legacy-pune.html": (
+        "Rohan Builders 30+ Year Pune Legacy & CRISIL DA2+",
+        "Evaluate Rohan Builders (Est. 1993, CRISIL DA2+) track record in Pune: Nidita, Harita, Viti, Abhilasha, Mithila, Leher & flagship Rohan Ekam →",
+    ),
+    "public/rohan-ekam-balewadi/guides/balewadi-411045-rental-demand-corporate-tenants.html": (
+        "Balewadi PIN 411045 Corporate Rental & Yield [2026]",
+        "2026 rental yield analysis for Rohan Ekam Balewadi: ₹40k–₹80k+ monthly rents, Cummins/Hinjawadi/GCC tenant profiles & Metro Line 3 demand boost →",
+    ),
     "public/disclaimer.html": (
         "MahaRERA Disclaimer & Partner Disclosure | Rohan Ekam",
         "Official MahaRERA registration details (P52100052298, PR1261012502532), buyer verification steps & Authorised Channel Partner disclosure (A031262401295) →",

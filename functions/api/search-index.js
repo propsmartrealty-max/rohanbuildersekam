@@ -139,6 +139,12 @@ export const SEARCH_INDEX = [
     "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi master plan towers"
   },
   {
+    "title": "Rohan Ekam 1.2 km Mula Riverfront Promenade & Park",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/mula-riverfront-promenade-boardwalk",
+    "summary": "Explore Rohan Ekam's private 1.2 km Mula Riverfront boardwalk in Balewadi: jogging trails, amphitheatre, native tree canopy & floodline compliance →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi mula riverfront promenade boardwalk"
+  },
+  {
     "title": "Riverfront Flats in Pune | Rohan Ekam 13-Acre Sanctuary",
     "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/mula-riverfront",
     "summary": "Rare 13-acre Mula riverfront flats in Balewadi, West Pune with 1.2 km boardwalk & Level 14 Sky Ground by Ar. Sanjay Mohe. 2/3/4 BHK from ₹1.45 Cr* →",
@@ -157,10 +163,22 @@ export const SEARCH_INDEX = [
     "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi payment plan home loan"
   },
   {
+    "title": "Rohan Ekam Phase 1 Towers | MahaRERA P52100052298",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/phase-1-towers-maharera-p52100052298",
+    "summary": "Explore Rohan Ekam Phase 1 towers (P52100052298) in Balewadi: Dec 2027 target possession, 2 & 3 BHK PLUS inventory, Mivan progress & CLP schedule →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi phase 1 towers maharera p52100052298"
+  },
+  {
     "title": "Rohan Ekam Phase 1 vs Phase 2 | RERA, Towers & Possession",
     "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/phase-1-vs-phase-2",
     "summary": "Compare Rohan Ekam Phase 1 (P52100052298) vs Phase 2 (PR1261012502532) in Balewadi: 2/3/4/4.5 BHK mix, riverfront views, CLP slabs & handover dates →",
     "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi phase 1 vs phase 2"
+  },
+  {
+    "title": "Rohan Ekam Phase 2 Riverfront Towers | PR1261012502532",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/phase-2-riverfront-towers",
+    "summary": "Explore Rohan Ekam Phase 2 riverfront towers (PR1261012502532) in Balewadi: Dec 2028 handover, 3 & 4.5 BHK Sky Suites & Mula River vistas →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi phase 2 riverfront towers"
   },
   {
     "title": "Rohan Ekam Price List & Cost Sheet [2026] | ₹1.45 Cr*+",
@@ -199,6 +217,30 @@ export const SEARCH_INDEX = [
     "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi rohan builders"
   },
   {
+    "title": "Rohan Ekam 2 BHK PLUS Type 1 Blueprint & Carpet [2026]",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/rohan-ekam-2-bhk-plus-type-1",
+    "summary": "Inspect Rohan Ekam 2 BHK PLUS Type 1 floor plan artifact in Balewadi: 850–920 sq.ft. carpet, 21'×12.5' living salon, Vastu entry & ₹1.45 Cr* cost →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi rohan ekam 2 bhk plus type 1"
+  },
+  {
+    "title": "Rohan Ekam 3 BHK Type 1 vs Type 2 Grand Plan [2026]",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/rohan-ekam-3-bhk-type-1-vs-type-2",
+    "summary": "Compare Rohan Ekam 3 BHK Type 1 (1,180–1,280 sq.ft., ₹1.95 Cr*) vs Type 2 Grand Corner (1,350–1,450 sq.ft., ₹2.25 Cr*) in Balewadi Pune →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi rohan ekam 3 bhk type 1 vs type 2"
+  },
+  {
+    "title": "Rohan Ekam Parking, EV Charging & 3-Tier Security",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/rohan-ekam-parking-ev-security-systems",
+    "summary": "Verify Rohan Ekam Balewadi internal infrastructure: multi-level podium parking, EV charging bays, boom barriers, video door phones & stretcher lifts →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi rohan ekam parking ev security systems"
+  },
+  {
+    "title": "Rohan Ekam 4 & 4.5 BHK Duplex Penthouses & Sky Villas",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/rohan-ekam-penthouses-duplex-artifacts",
+    "summary": "Inspect Rohan Ekam 4 & 4.5 BHK Sky Suites & duplex penthouses in Balewadi (1,850–2,200 sq.ft., ₹2.75 Cr*–₹3.55 Cr*+): 2 units/floor & 270° decks →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi rohan ekam penthouses duplex artifacts"
+  },
+  {
     "title": "Rohan Ekam Sample Flat, Videos & Site Status [2026]",
     "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/sample-flat-videos",
     "summary": "Watch 6 official Rohan Ekam Balewadi walkthrough videos, verify live construction status & book a guided sample flat tour in Pune 411045 (+91 7744009295) →",
@@ -209,6 +251,12 @@ export const SEARCH_INDEX = [
     "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/site-visit",
     "summary": "Book an official Rohan Ekam Balewadi Experience Centre & sample flat tour (10 AM–7 PM IST, PIN 411045). Direct Priority Desk: +91 7744009295 →",
     "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi site visit"
+  },
+  {
+    "title": "Rohan Ekam Level 14 Sky Club, Bridges & Decks [2026]",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/sky-club-level-14-amenities",
+    "summary": "Explore Rohan Ekam's signature Level 14 Sky Club & suspended bridges connecting 9 towers in Balewadi: co-working pods, yoga decks & river views →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi sky club level 14 amenities"
   },
   {
     "title": "Rohan Ekam Specifications | Interiors & Civil Specs [2026]",
@@ -227,6 +275,12 @@ export const SEARCH_INDEX = [
     "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/vasant-nagar-pancard-club-road",
     "summary": "Hyper-local comparison of Rohan Ekam Mula Riverfront Balewadi vs Pancard Club Road & Baner Hill slopes: flat terrain, PMC water & carpet ROI →",
     "tags": "Rohan Ekam Balewadi Pune Real Estate rohan ekam balewadi vasant nagar pancard club road"
+  },
+  {
+    "title": "Balewadi PIN 411045 Corporate Rental & Yield [2026]",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-411045-rental-demand-corporate-tenants",
+    "summary": "2026 rental yield analysis for Rohan Ekam Balewadi: ₹40k–₹80k+ monthly rents, Cummins/Hinjawadi/GCC tenant profiles & Metro Line 3 demand boost →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides balewadi 411045 rental demand corporate tenants"
   },
   {
     "title": "Balewadi Corporate Ecosystem & High Street MNCs [2026]",
@@ -251,6 +305,12 @@ export const SEARCH_INDEX = [
     "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-luxury-hub",
     "summary": "How Balewadi High Street, PMC civic limits, Metro Line 3 & Mula River proximity transformed Balewadi into West Pune's top luxury growth hub →",
     "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides balewadi luxury hub"
+  },
+  {
+    "title": "Balewadi Property Rates & Price Trends 2021–2027",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/balewadi-property-rates-price-trends-2026",
+    "summary": "Data-backed 2026 Balewadi PIN 411045 property rate analysis: historical 8.5–11.5% appreciation, High Street vs Riverfront pricing & 2030 forecast →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides balewadi property rates price trends 2026"
   },
   {
     "title": "Balewadi Stadium Sports Ecosystem & Rohan Ekam [2026]",
@@ -295,6 +355,12 @@ export const SEARCH_INDEX = [
     "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides mivan aluform construction quality"
   },
   {
+    "title": "Mula Riverfront Rejuvenation & Balewadi Value [2026]",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/mula-river-rejuvenation-riverfront-value",
+    "summary": "How Pune's Mula-Mutha riverfront development, floodline engineering & Rohan Ekam's 1.2 km boardwalk elevate Balewadi waterfront home values →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides mula river rejuvenation riverfront value"
+  },
+  {
     "title": "NRI Guide to Buying Flats in Balewadi Pune | FEMA & Tax",
     "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/nri-investment",
     "summary": "Step-by-step 2026 NRI property manual: NRE/NRO remittance, principal repatriation, Embassy PoA execution & 4% IT-corridor rental yields in Balewadi →",
@@ -307,10 +373,40 @@ export const SEARCH_INDEX = [
     "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides pmc water civic infrastructure"
   },
   {
+    "title": "Pune Ring Road & Metro Line 3 Impact on Balewadi",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/pune-ring-road-metro-line-3-impact",
+    "summary": "How the 170 km Pune Ring Road & 23.2 km Metro Line 3 (Hinjawadi–Shivajinagar) slash commute times & boost Rohan Ekam Balewadi property ROI →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides pune ring road metro line 3 impact"
+  },
+  {
     "title": "Mula Riverfront Living at Rohan Ekam | Flood-Line & Cooling",
     "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/riverfront-microclimate-living",
     "summary": "How Rohan Ekam Balewadi combines Mula Riverfront flood-line setbacks, 1.2 km green riparian buffer & Rohan PLUS cross-ventilation for cooler living →",
     "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides riverfront microclimate living"
+  },
+  {
+    "title": "Rohan Builders 30+ Year Pune Legacy & CRISIL DA2+",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/rohan-builders-30-year-legacy-pune",
+    "summary": "Evaluate Rohan Builders (Est. 1993, CRISIL DA2+) track record in Pune: Nidita, Harita, Viti, Abhilasha, Mithila, Leher & flagship Rohan Ekam →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides rohan builders 30 year legacy pune"
+  },
+  {
+    "title": "Rohan Ekam 2026 All-In Cost Breakdown: Tax & GST",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/rohan-ekam-all-in-cost-breakdown-2026",
+    "summary": "Exact 2026 Rohan Ekam Balewadi all-in cost sheet guide: base price + 6%/5% PMC stamp duty + ₹30k registration + 5% GST + CLP slab milestones →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides rohan ekam all in cost breakdown 2026"
+  },
+  {
+    "title": "NRI & OCI Checklist for Rohan Ekam Balewadi: FEMA",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/rohan-ekam-nri-tax-fema-checklist",
+    "summary": "Step-by-step 2026 NRI & OCI buying checklist for Rohan Ekam Balewadi: NRE/NRO banking, Form 15CA/15CB, Embassy PoA & 20% TDS compliance rules →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides rohan ekam nri tax fema checklist"
+  },
+  {
+    "title": "Rohan Ekam vs Kasturi Balmoral, Supreme Estia [2026]",
+    "url": "https://rohanbuildersekam.com/rohan-ekam-balewadi/guides/rohan-ekam-vs-kasturi-balmoral-supreme-estia",
+    "summary": "Unbiased 2026 comparison of Rohan Ekam Balewadi vs Kasturi Balmoral, Supreme Estia & ANP: 13-acre riverfront, Level 14 Sky Ground, PMC water & ROI →",
+    "tags": "Rohan Ekam Balewadi Pune Real Estate Research Guide rohan ekam balewadi guides rohan ekam vs kasturi balmoral supreme estia"
   },
   {
     "title": "Rohan PLUS Homes Design Science | Zero-Waste Plans",
