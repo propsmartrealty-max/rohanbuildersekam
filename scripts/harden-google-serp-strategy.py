@@ -134,7 +134,7 @@ def inject_serp_strategy() -> None:
         f'<div id="{EEAT_BAR_ID}" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;'
         f'font-size:12px;color:#44403C;background:#FAF8F5;border:1px solid #E5E0D8;border-radius:14px;'
         f'padding:10px 16px;margin-bottom:22px;">'
-        f'<span><strong>Author &amp; Reviewer:</strong> Vikas Yewle (MahaRERA A031262401295)</span>'
+        f'<span><strong>Author &amp; Reviewer:</strong> Rohan Ekam Research &amp; Advisory Desk (MahaRERA A031262401295)</span>'
         f'<span>&bull;</span>'
         f'<span><strong>Developer:</strong> Rohan Builders (CRISIL DA2+)</span>'
         f'<span>&bull;</span>'
@@ -209,6 +209,9 @@ def inject_serp_strategy() -> None:
             errors.append(f"Duplicate <h1> between {h1s[h_val]} and {p}: {h_val}")
         if h_val:
             h1s[h_val] = p
+
+        if re.search(r"vikas|yewle", txt, re.I):
+            errors.append(f"Disallowed personal name reference found in {p}")
 
         if p in content_pages:
             internal_links = set(re.findall(r'href="(/rohan-ekam-balewadi[^"]*)"', txt))

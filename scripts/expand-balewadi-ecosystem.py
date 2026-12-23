@@ -80,15 +80,10 @@ def build_jsonld(page: dict) -> str:
             "lastReviewed": NOW_ISO,
             "inLanguage": "en-IN",
             "author": {
-                "@type": "Person",
-                "name": "Vikas Yewle",
-                "jobTitle": "Principal Real Estate Advisor (MahaRERA A031262401295)",
+                "@type": "Organization",
+                "name": "Rohan Ekam Research & Advisory Desk",
                 "url": f"{BASE_URL}/",
-                "worksFor": {
-                    "@type": "RealEstateAgent",
-                    "name": "Rohan Ekam Authorised Relationship Desk",
-                    "identifier": "A031262401295",
-                },
+                "identifier": "A031262401295",
             },
             "publisher": {
                 "@type": "Organization",

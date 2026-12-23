@@ -12,7 +12,6 @@ import fs from 'node:fs';
 const DEFAULT_SA_PATHS = [
   process.env.GSC_SA_PATH,
   process.env.GOOGLE_APPLICATION_CREDENTIALS,
-  '/Users/vikasyewle/.gemini/antigravity/brain/feba017b-ec21-4592-aa89-9e69d432968d/scratch/gsc-service-account.json',
 ].filter(Boolean);
 
 export function loadServiceAccount() {
