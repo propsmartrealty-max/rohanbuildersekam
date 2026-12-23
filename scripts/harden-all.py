@@ -15,6 +15,7 @@ PIPELINE_STAGES: list[tuple[str, list[str]]] = [
     ("1/7 Keyword Ecosystem & FAQ/Schema Parity", [sys.executable, "scripts/harden-keywords-content.py"]),
     ("2/7 Pune Real Estate Market & Balewadi Ecosystem", [sys.executable, "scripts/harden-pune-market-ecosystem.py"]),
     ("2/6 Content Depth, E-E-A-T, Query Sweep & UI Privacy", [sys.executable, "scripts/harden-content-depth.py"]),
+    ("3/7 Google SERP #1 Content Strategy, Pillars & HowTo", [sys.executable, "scripts/harden-google-serp-strategy.py"]),
     ("3/6 SERP CTR Titles, Descriptions & Rich Results", [sys.executable, "scripts/optimize-serp-ctr.py"]),
     ("4/6 Clean URLs, Breadcrumbs & Structural Integrity", [sys.executable, "scripts/restructure-clean-urls.py"]),
     ("5/6 Enterprise Indexing, Sitemaps, Headers & Redirects", [sys.executable, "scripts/harden-enterprise-indexing.py"]),
