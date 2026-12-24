@@ -218,6 +218,19 @@ def inject_serp_strategy() -> None:
             if len(internal_links) < 12:
                 errors.append(f"Insufficient internal topical links ({len(internal_links)} < 12) in {p}")
 
+    # Cannibalization guard across all titles
+    stop = {"rohan", "ekam", "balewadi", "pune", "in", "the", "of", "and", "for", "to", "a", "with", "at", "by", "flats", "apartments", "luxury"}
+    title_tokens = {
+        p: {w for w in re.findall(r"[a-z0-9]+", t) if w not in stop and len(w) > 2}
+        for t, p in titles.items()
+    }
+    page_list = sorted(title_tokens.keys())
+    for i in range(len(page_list)):
+        for j in range(i + 1, len(page_list)):
+            a, b = title_tokens[page_list[i]], title_tokens[page_list[j]]
+            if a and b and (len(a & b) / len(a | b)) >= 0.70:
+                errors.append(f"Title cannibalization (>=0.70 overlap) between {page_list[i]} and {page_list[j]}")
+
     assert not errors, "Google SERP Strategy Audit Failed:\n" + "\n".join(errors)
     print(
         f"GOOGLE SERP #1 STRATEGY PASSED: {len(all_pages)} unique titles/descriptions | "

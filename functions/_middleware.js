@@ -35,6 +35,11 @@ function normalizeHtmlPath(pathname) {
   if (clean === '/index.html' || clean === '/index' || clean === '/home' || clean === '/home.html') {
     return '/';
   }
+  if (clean.endsWith('/index.html')) {
+    clean = clean.slice(0, -11) || '/';
+  } else if (clean.endsWith('/index')) {
+    clean = clean.slice(0, -6) || '/';
+  }
   if (clean.length > 1 && clean.endsWith('/')) {
     clean = clean.slice(0, -1);
   }
@@ -179,8 +184,8 @@ export async function onRequest(context) {
     });
   }
 
-  // 3. Enforce 404 & internal endpoint noindex
-  if (response.status === 404 || response.status >= 500 || NOINDEX_PATHS.has(url.pathname)) {
+  // 3. Enforce 404, internal endpoint, and machine endpoint noindex
+  if (response.status === 404 || response.status >= 500 || NOINDEX_PATHS.has(url.pathname) || isMachineEndpoint) {
     headers.set('X-Robots-Tag', response.status === 404 || url.pathname.startsWith('/404') ? 'noindex, follow' : 'noindex, nofollow');
     return new Response(response.body, {
       status: response.status,

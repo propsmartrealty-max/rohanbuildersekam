@@ -35,37 +35,37 @@
   Content-Type: application/xml; charset=utf-8
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800
   Access-Control-Allow-Origin: *
-  X-Robots-Tag: all
+  X-Robots-Tag: noindex, follow
 /sitemap-index.xml
   Content-Type: application/xml; charset=utf-8
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800
   Access-Control-Allow-Origin: *
-  X-Robots-Tag: all
+  X-Robots-Tag: noindex, follow
 /sitemap-images.xml
   Content-Type: application/xml; charset=utf-8
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800
   Access-Control-Allow-Origin: *
-  X-Robots-Tag: all
+  X-Robots-Tag: noindex, follow
 /sitemap-videos.xml
   Content-Type: application/xml; charset=utf-8
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800
   Access-Control-Allow-Origin: *
-  X-Robots-Tag: all
+  X-Robots-Tag: noindex, follow
 /feed.xml
   Content-Type: application/rss+xml; charset=utf-8
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800
   Access-Control-Allow-Origin: *
-  X-Robots-Tag: all
+  X-Robots-Tag: noindex, follow
 /feed.json
   Content-Type: application/feed+json; charset=utf-8
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800
   Access-Control-Allow-Origin: *
-  X-Robots-Tag: all
+  X-Robots-Tag: noindex, follow
 /robots.txt
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=3600, stale-while-revalidate=1800
   Access-Control-Allow-Origin: *
-  X-Robots-Tag: all
+  X-Robots-Tag: noindex
 
 # IndexNow Protocol Token
 /89ee1144bc371c5c322b749de98dd2b5.txt
